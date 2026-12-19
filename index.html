@@ -1,0 +1,341 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>BitFunded Head Dashboard</title>
+<style>
+:root{--bg:#09090b;--panel:#111114;--panel2:#18181b;--line:#27272a;--tx:#e4e4e7;--mut:#8b8b96;--em:#10b981;--am:#f59e0b;--ro:#f43f5e;--bl:#38bdf8;--vi:#a78bfa}
+*{box-sizing:border-box}
+body{margin:0;background:radial-gradient(1200px 500px at 70% -10%,#16162a 0,transparent 60%),var(--bg);color:var(--tx);font:14px/1.45 Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+.wrap{max-width:1400px;margin:0 auto;padding:16px 20px 40px}
+h1{font-size:18px;margin:0;letter-spacing:.2px}
+.sub{color:var(--mut);font-size:12px}
+.strip{position:sticky;top:0;z-index:5;display:grid;grid-template-columns:repeat(6,1fr);gap:10px;padding:12px;margin:0 -12px 16px;background:rgba(9,9,11,.88);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.cell{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:10px 12px;min-width:0}
+.cell .k{font-size:10.5px;text-transform:uppercase;letter-spacing:.08em;color:var(--mut)}
+.cell .v{margin-top:4px;font-size:15px;font-weight:600;display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.cell .s{font-size:11.5px;color:var(--mut);margin-top:2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.pill{display:inline-flex;align-items:center;gap:5px;padding:2px 9px;border-radius:999px;font-size:11.5px;font-weight:600;border:1px solid transparent;white-space:nowrap}
+.p-ok{color:#6ee7b7;background:rgba(16,185,129,.14);border-color:rgba(16,185,129,.35)}
+.p-warn{color:#fcd34d;background:rgba(245,158,11,.14);border-color:rgba(245,158,11,.35)}
+.p-bad{color:#fda4af;background:rgba(244,63,94,.14);border-color:rgba(244,63,94,.35)}
+.p-mut{color:#a1a1aa;background:rgba(113,113,122,.16);border-color:rgba(113,113,122,.3)}
+.p-info{color:#7dd3fc;background:rgba(56,189,248,.13);border-color:rgba(56,189,248,.3)}
+.dot{width:8px;height:8px;border-radius:50%;background:currentColor;display:inline-block}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-bottom:16px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:16px;margin-bottom:16px}
+.grid2 .card{margin-bottom:0}
+.card h2{margin:0 0 12px;font-size:12px;text-transform:uppercase;letter-spacing:.1em;color:var(--mut);font-weight:600;display:flex;justify-content:space-between;align-items:center;gap:8px}
+.big{font-size:28px;font-weight:700;letter-spacing:-.02em}
+.row{display:flex;justify-content:space-between;align-items:baseline;gap:10px}
+.bar{height:8px;border-radius:99px;background:var(--panel2);border:1px solid var(--line);overflow:hidden;margin:5px 0 3px;position:relative}
+.bar>i{display:block;height:100%;border-radius:99px;background:var(--em)}
+.bar .tick{position:absolute;top:-1px;bottom:-1px;width:2px;background:var(--am)}
+.lbl{display:flex;justify-content:space-between;font-size:11.5px;color:var(--mut)}
+.meter{margin-top:12px}
+.pos{margin-top:14px}.pos table td,.pos table th{padding:5px 6px;font-size:12px}.trades{margin-top:12px}.trades .t{display:flex;justify-content:space-between;gap:8px;padding:7px 10px;border-radius:8px;background:var(--panel2);border:1px solid var(--line);font-size:12.5px;margin-top:5px;flex-wrap:wrap}.warnbox{margin-top:10px;color:#fcd34d;font-size:12px}.flat{margin-top:14px;padding:10px 12px;border-radius:9px;background:rgba(16,185,129,.08);border:1px dashed rgba(16,185,129,.35);color:#6ee7b7;font-weight:600;font-size:13px}
+table{width:100%;border-collapse:collapse}
+th,td{padding:7px 8px;text-align:left;border-bottom:1px solid var(--line);white-space:nowrap}
+th{font-size:10.5px;text-transform:uppercase;letter-spacing:.08em;color:var(--mut);font-weight:600}
+tr:last-child td{border-bottom:0}
+tr:hover td{background:rgba(255,255,255,.02)}
+.scroll{overflow-x:auto}#telCard .scroll{max-height:640px;overflow-y:auto}#telCard #scan th{position:sticky;top:0;background:var(--panel);z-index:2}
+.bp{display:inline-block;min-width:44px;text-align:center;padding:1px 6px;border-radius:6px;font-size:11px;font-weight:700;margin-right:3px}
+.b-ok{background:rgba(16,185,129,.18);color:#6ee7b7}.b-no{background:rgba(244,63,94,.16);color:#fda4af}
+.blk{color:var(--mut);font-size:12px;white-space:normal;min-width:240px}
+.gc{font-size:11px;font-weight:700;padding:3px 7px;border-radius:6px;display:inline-block;min-width:68px;text-align:center}
+.g-PASS{background:rgba(16,185,129,.18);color:#6ee7b7}.g-HOLD{background:rgba(245,158,11,.18);color:#fcd34d}
+.g-DISCARD{background:rgba(244,63,94,.16);color:#fda4af}.g-WAITING{background:rgba(113,113,122,.2);color:#a1a1aa}
+.up{color:#6ee7b7}.dn{color:#fda4af}
+pre{margin:0;background:#0b0b0d;border:1px solid var(--line);border-radius:8px;padding:10px;color:#b4b4bd;font-size:11.5px;line-height:1.5;overflow-x:auto;white-space:pre}
+.health{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.kv{display:grid;grid-template-columns:auto 1fr;gap:4px 14px;font-size:13px;margin-bottom:10px}
+.kv span:nth-child(odd){color:var(--mut)}
+.health>div{min-width:0}.card{min-width:0}.foot{color:var(--mut);font-size:11.5px;text-align:center;margin-top:20px}
+@media(max-width:1100px){.strip{grid-template-columns:repeat(3,1fr)}.grid2,.health{grid-template-columns:1fr}}
+@media(max-width:560px){.strip{grid-template-columns:repeat(2,1fr)}}
+
+.hint{color:var(--mut);font-size:11.5px}
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-bottom:14px}
+.kpi{background:var(--panel2);border:1px solid var(--line);border-radius:10px;padding:10px 12px;min-width:0}
+.kpi .k{font-size:10.5px;text-transform:uppercase;letter-spacing:.08em;color:var(--mut)}
+.kpi .v{font-size:20px;font-weight:700;margin-top:3px}
+.kpi .s{font-size:11.5px;color:var(--mut);margin-top:2px;line-height:1.4}
+.topo{display:grid;grid-template-columns:minmax(0,1fr) 330px;gap:14px}
+#cv{width:100%;height:440px;display:block;border-radius:10px;background:radial-gradient(600px 300px at 50% 40%,#12122a 0,#0a0a0f 80%);border:1px solid var(--line);touch-action:none;cursor:grab}
+#cv.drag{cursor:grabbing}
+.tools{display:flex;gap:8px;align-items:center;margin-top:8px;flex-wrap:wrap}
+.btn{background:var(--panel2);color:var(--tx);border:1px solid var(--line);border-radius:8px;padding:5px 11px;font-size:12px;cursor:pointer}
+.btn:hover{border-color:#52525b}.btn.on{border-color:rgba(16,185,129,.5);color:#6ee7b7}
+#nodeDetail{background:var(--panel2);border:1px solid var(--line);border-radius:10px;padding:12px;font-size:12.5px;min-height:200px}
+#nodeDetail h3{margin:0 0 6px;font-size:14px;display:flex;justify-content:space-between;gap:8px;align-items:center}
+#nodeDetail ul{margin:8px 0 0;padding-left:16px;color:#c4c4cc}#nodeDetail li{margin:4px 0;word-break:break-word}
+.comps{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;margin-top:12px}
+.comp{background:var(--panel2);border:1px solid var(--line);border-radius:10px;padding:10px;cursor:pointer;min-width:0;font-size:11.5px}
+.comp.sel{border-color:#6366f1}.comp b{font-size:12.5px}.comp .l{color:#b4b4bd;margin-top:4px;word-break:break-word}.comp .t{color:var(--mut);margin-top:6px;font-size:11px}
+.asn{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.asn .box{background:var(--panel2);border:1px solid var(--line);border-radius:10px;padding:12px}
+.asn .n{font-size:22px;font-weight:700;margin:4px 0}
+.asn .kv{margin-bottom:0;font-size:12px}
+.chk{display:grid;grid-template-columns:150px 1fr 64px;gap:4px 10px;align-items:center;margin-bottom:9px}
+.chk .nm{font-weight:600;font-size:12.5px}.chk .rl{grid-column:2/4;color:var(--mut);font-size:11px;margin-top:-4px}
+.rules{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+@media(max-width:1100px){.kpis{grid-template-columns:repeat(2,1fr)}.topo{grid-template-columns:1fr}.comps{grid-template-columns:repeat(2,1fr)}.asn{grid-template-columns:1fr}}
+</style><style id="site-hdr-css">.site-hdr{position:sticky;top:0;z-index:50;background:rgba(9,9,11,.86);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border-bottom:1px solid #27272a}.site-hdr .in{max-width:1400px;margin:0 auto;padding:10px 20px;display:flex;align-items:center;gap:14px;flex-wrap:wrap}.site-hdr .brand{font:700 14px/1 "Inter Tight",ui-sans-serif,system-ui,sans-serif;color:#e4e4e7;letter-spacing:.2px;display:flex;align-items:center;gap:8px;margin-right:auto;text-decoration:none}.site-hdr .brand i{width:8px;height:8px;border-radius:50%;background:#10b981;box-shadow:0 0 8px #10b981;display:inline-block}.site-hdr .brand small{font:500 11px "JetBrains Mono",ui-monospace,monospace;color:#8b8b96}.site-hdr nav{display:flex;gap:6px;flex-wrap:wrap}.site-hdr nav a{font:500 12.5px "Inter Tight",ui-sans-serif,system-ui,sans-serif;color:#a1a1aa;background:#18181b;border:1px solid #27272a;border-radius:8px;padding:6px 13px;text-decoration:none;position:relative}.site-hdr nav a:hover{color:#e4e4e7;border-color:#52525b;text-decoration:none}.site-hdr nav a.on{color:#6ee7b7;border-color:rgba(16,185,129,.55);background:rgba(16,185,129,.1)}.site-hdr nav a.on:after{content:"";position:absolute;left:12px;right:12px;bottom:-11px;height:2px;border-radius:2px;background:#10b981}@media(max-width:640px){.site-hdr .brand{width:100%}.site-hdr nav a.on:after{display:none}}</style></head><body>
+<!--site-hdr--><header class="site-hdr"><div class="in"><a class="brand" href="./"><i></i>BitFunded &middot; Live Head <small>display-only</small></a><nav aria-label="Site"><a href="./" class="on" aria-current="page">Main Dashboard</a><a href="./analysis/">94-Coin Analysis</a><a href="./paper/">Paper Trading</a></nav></div></header><!--/site-hdr-->
+<div class="wrap">
+<div style="display:flex;justify-content:space-between;align-items:baseline;margin:8px 0 12px;flex-wrap:wrap;gap:6px">
+ <div><h1>BitFunded &middot; Head Dashboard</h1><div class="sub">Display-only view of the dual-challenge trading system &middot; read-only, no controls</div></div>
+ <div class="sub mono" id="gen">loading&hellip;</div></div>
+
+<div class="strip" id="strip"></div>
+
+<div class="hint" style="margin:0 0 6px;text-transform:uppercase;letter-spacing:.1em">&#9315; Account balances &amp; open positions</div>
+<div class="grid2" id="accounts"></div>
+
+<div class="card" id="topoCard"><h2><span>&#9313; Live 3D Topology &middot; agents &amp; workers</span><span class="hint" id="topoNote">drag to orbit &middot; click a node</span></h2>
+ <div class="topo"><div><canvas id="cv" aria-label="3D topology of the trading agents"></canvas>
+  <div class="tools"><button class="btn on" id="btnRot">Auto-rotate: on</button><button class="btn" id="btnReset">Reset view</button><span class="hint">Packets flow along edges = data handed from one component to the next &middot; pure canvas, ~24 fps, pauses when hidden</span></div></div>
+  <div id="nodeDetail"></div></div>
+ <div class="comps" id="comps"></div></div>
+
+<div class="card" id="telCard"><h2><span>&#9314; Live Scan Telemetry &middot; from local logs</span><span class="hint"><span id="scanSum"></span> &middot; <a href="./analysis/" style="color:#6ee7b7">full 94-coin analysis &rarr;</a></span></h2>
+ <div class="kpis" id="kpis"></div>
+ <div class="scroll"><table id="scan"></table></div>
+ <div class="hint" style="margin-top:8px">All 94 USDT perpetual pairs (72 crypto + 22 TradFi) in monitor rank order, scrollable; full per-gate breakdown with filters on the <a href="./analysis/" style="color:#6ee7b7">/analysis/</a> page. Price refreshes from OKX every 30s (delta vs last monitor tick); bars, R:R, RSI and volume come from the last 5-minute tick. Gate status: PASS-PRELIM = 5/5 &middot; PARTIAL = 4/5 &middot; WEAK = 3 or fewer &middot; NO-SETUP = no EMA-aligned side.</div></div>
+
+<div class="grid2"><div class="card" id="chkCard"><h2><span>&#9316; Five-Bar Gate Checklist</span><span class="hint" id="chkSum"></span></h2><div id="chk"></div></div>
+ <div class="card" id="asnCard"><h2><span>&#9312; Server &amp; Hosting ASN</span><span class="hint" id="asnNote"></span></h2><div id="asn"></div></div></div>
+
+<div class="card"><h2><span>6-Stage Gate Matrix &middot; SCOUT &rarr; ANALYST &rarr; SKEPTIC &rarr; RISK &rarr; EXECUTOR &rarr; LOGGER</span><span id="gateSum" class="sub"></span></h2>
+ <div class="scroll"><table id="gate"></table></div></div>
+
+<div class="card"><h2><span>Watchdog &amp; Monitor Health</span></h2><div class="health" id="health"></div></div>
+<div class="foot">Auto-refreshes every 30s &middot; republished by the monitor (free-plan upload cap: once per 10 min) &middot; data from local logs only, no AI calls &middot; <span id="okx">OKX live prices: pending</span> &middot; no trading logic is controlled from this page</div>
+</div>
+<script>
+const $=id=>document.getElementById(id);
+const esc=s=>String(s==null?'':s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const fmtN=(n,d=2)=>n==null||isNaN(n)?'—':Number(n).toLocaleString('en-US',{minimumFractionDigits:d,maximumFractionDigits:d});
+const px=n=>n==null?'—':(n>=1000?fmtN(n,1):n>=10?fmtN(n,2):n>=1?fmtN(n,3):fmtN(n,4));
+const BARS=[['b1_momentum','B1 Mom'],['b2_volume','B2 Vol'],['b3_stop','B3 Stop'],['b4_rr','B4 R:R'],['b5_regime','B5 BTC']];
+const STAGES=['SCOUT','ANALYST','SKEPTIC','RISK','EXECUTOR','LOGGER'];
+const REFRESH=30;let S=null,live={},marks={},ctv={},nextAt=Date.now()+REFRESH*1000,lastOk=null,posTick=null;
+const sgn=n=>(n>=0?'+':'')+fmtN(n);
+function openInsts(){const out=new Set();if(S&&S.accounts)Object.values(S.accounts).forEach(a=>(a.open_positions_list||[]).forEach(p=>out.add(p.okx_inst_id||((p.symbol||'').split('-')[0]+'-USDT-SWAP'))));return [...out]}
+function posCalc(p){const inst=p.okx_inst_id||((p.symbol||'').split('-')[0]+'-USDT-SWAP');const mk=marks[inst];const size=Number(p.size)||0;const isCt=p.size_unit==='contracts'||p.size_unit==='ct';const cv=isCt?(p.ct_val!=null?Number(p.ct_val):(ctv[inst]||null)):1;const coins=cv==null?null:size*cv;const dir=String(p.side).toLowerCase()==='short'?-1:1;const upnl=(mk==null||coins==null)?null:(mk-Number(p.entry_price))*coins*dir;const lev=parseFloat(String(p.leverage||'').replace(/[^0-9.]/g,''))||20;const margin=coins==null?null:coins*Number(p.entry_price)/lev;const pct=(upnl==null||!margin)?null:upnl/margin*100;return {inst,mk,coins,upnl,pct,ts:posTick&&posTick[inst]}}
+function istNow(){return new Date().toLocaleTimeString('en-GB',{timeZone:'Asia/Kolkata'})+' IST'}
+function pill(t,c,dot){return '<span class="pill p-'+c+'">'+(dot?'<i class="dot"></i>':'')+esc(t)+'</span>'}
+function ago(s){if(s==null)return '—';if(s<90)return s+'s';if(s<5400)return Math.round(s/60)+'m';return (s/3600).toFixed(1)+'h'}
+function cd(sec){sec=Math.max(0,Math.round(sec));return Math.floor(sec/60)+':'+String(sec%60).padStart(2,'0')}
+function meter(label,val,max,right,color,mark){const p=Math.max(0,Math.min(100,val/max*100));
+ return '<div class="meter"><div class="lbl"><span>'+label+'</span><span class="mono">'+right+'</span></div><div class="bar"><i style="width:'+p+'%;background:'+color+'"></i>'+(mark!=null?'<b class="tick" style="left:'+(mark/max*100)+'%"></b>':'')+'</div></div>'}
+function render(){
+ if(!S)return;
+ const m=S.monitor,w=S.watchdog,r=S.routine,b=S.btc||{};
+ const age=Math.round(Date.now()/1000)-S.generated_epoch;
+ $('gen').textContent='published '+S.generated_ist+' ('+ago(age)+' ago) · balances verified '+(((Object.values(S.accounts||{})[0])||{}).last_verified_ist||'—')+' · scan '+(S.scan_ts_ist||'—');
+ const hOk=S.system_health==='HEALTHY'&&age<900;
+ const reg=b.regime||'?';const regC=reg==='bull'?'ok':reg==='bear'?'bad':'warn';
+ const nextS=r.next_fire_epoch-Date.now()/1000;
+ const tickAge=m.last_tick_age_s==null?null:m.last_tick_age_s+age;
+ $('strip').innerHTML=
+ '<div class="cell"><div class="k">System health</div><div class="v">'+pill(hOk?'HEALTHY':(S.system_health==='HEALTHY'?'STALE SNAPSHOT':'DEGRADED'),hOk?'ok':'bad',1)+'</div><div class="s">'+esc((S.health_reasons||[]).join(', ')||'all checks pass')+'</div></div>'+
+ '<div class="cell"><div class="k">BTC</div><div class="v"><span class="mono">'+px(live.BTC||b.price)+'</span>'+pill(reg.toUpperCase(),regC)+'</div><div class="s mono">1H RSI '+fmtN(b.rsi_1h,1)+' · EMA20 '+px(b.ema20_1h)+'</div></div>'+
+ '<div class="cell"><div class="k">5-min monitor</div><div class="v">'+pill(m.running?'RUNNING':'DOWN',m.running?'ok':'bad',1)+'</div><div class="s mono">last tick '+esc((m.last_tick_ist||'—').slice(11,19))+' IST · '+ago(tickAge)+' ago</div></div>'+
+ '<div class="cell"><div class="k">Watchdog</div><div class="v">'+pill(w.running?'ALIVE':'DOWN',w.running?'ok':'bad',1)+'</div><div class="s mono">restarts '+w.restart_count+' · pid '+(w.pid||'—')+'</div></div>'+
+ '<div class="cell"><div class="k">20-min routine · next run</div><div class="v mono">'+esc(r.next_fire_ist.slice(11,16))+' IST '+'<span id="rcd" class="pill p-info">'+cd(nextS)+'</span>'+'</div><div class="s">'+esc(r.cadence)+' · fires '+esc(r.fires_ist)+'</div></div>'+
+ '<div class="cell"><div class="k">Auto-refresh</div><div class="v mono"><span id="cdn">'+cd((nextAt-Date.now())/1000)+'</span>'+pill(lastOk?'LIVE':'RETRY',lastOk?'ok':'warn')+'</div><div class="s">every '+REFRESH+'s · status.json (cache-busted) + OKX</div></div>';
+
+ $('accounts').innerHTML=Object.entries(S.accounts||{}).map(([id,a])=>{
+  const pnl=a.profit;const pos=a.open_positions_list||[];
+  let upnl=0,upok=true;const rows=pos.map(p=>{const c=posCalc(p);if(c.upnl==null)upok=false;else upnl+=c.upnl;
+   const d=String(p.side).toLowerCase();
+   return '<tr><td><b>'+esc(p.symbol)+'</b></td><td>'+sideP(d)+'</td><td class="mono">'+esc(p.size)+(p.size_unit==='contracts'?' ct':'')+'</td><td class="mono">'+px(Number(p.entry_price))+'</td><td class="mono">'+(c.mk==null?'…':px(c.mk))+'</td><td class="mono">'+px(p.sl)+' / '+px(p.tp)+'</td><td class="mono '+(c.upnl>=0?'up':'dn')+'">'+(c.upnl==null?'…':sgn(c.upnl)+' <span style="font-size:11px">('+sgn(c.pct)+'%)</span>')+'</td><td class="sub">'+esc(p.opened_ist||'')+'</td></tr>'}).join('');
+  const eq=a.balance+(pos.length&&upok?upnl:0);
+  const posHtml=pos.length?'<div class="pos"><div class="scroll"><table><tr><th>Symbol</th><th>Side</th><th>Size</th><th>Entry</th><th>Mark (live)</th><th>SL / TP</th><th>Unrealized P&amp;L</th><th>Opened</th></tr>'+rows+'</table></div>'+
+    '<div class="row" style="margin-top:8px"><span class="sub">'+pos.length+' open position(s) · '+(a.open_orders||0)+' order(s) · mark from OKX every 20s'+(posTick&&posTick._at?' · '+esc(posTick._at):'')+'</span><span class="mono '+(upnl>=0?'up':'dn')+'" style="font-weight:600">Unrealized '+(upok?sgn(upnl):'…')+' USDT</span></div></div>'
+   :'<div class="flat">Flat — 0 open positions (0.00 USDT unrealized)'+(a.open_orders?' · '+a.open_orders+' open order(s)':' · 0 open orders')+'</div>';
+  const trades=(a.recent_trades||[]).map(t=>'<div class="t"><span><b>'+esc(t.symbol)+'</b> '+sideP(String(t.side).toLowerCase())+' '+esc(t.size)+' @ '+px(Number(t.entry_price))+' · '+esc(t.leverage||'')+'</span><span class="mono '+(t.pnl_net>=0?'up':'dn')+'" style="font-weight:700">'+sgn(t.pnl_net)+' net · '+esc(t.result||'')+'</span><span class="sub" style="width:100%">opened '+esc(t.opened_ist||'')+' · closed '+esc(t.closed_ist||'')+(t.exits&&t.exits.length?' · '+t.exits.map(e=>esc(e.type)+' '+e.size+' @ '+px(e.price)).join(', '):'')+(t.pnl_gross!=null?' · gross '+sgn(t.pnl_gross)+(t.fees!=null?' − fees '+fmtN(t.fees):''):'')+'</span></div>').join('');
+  return '<div class="card" data-acct="'+esc(id)+'"><h2><span>Account '+esc(id)+'</span><span style="display:flex;gap:6px">'+pill(a.margin_mode||'','info')+pill(a.status,a.status==='Active'?'ok':'warn',1)+'</span></h2>'+
+  '<div class="row"><div><div class="sub">Balance</div><div class="big mono">'+fmtN(a.balance)+' <span style="font-size:13px;color:var(--mut)">USDT</span></div></div>'+
+  '<div style="text-align:right"><div class="sub">Live equity (balance + unrealized)</div><div class="mono" style="font-size:20px;font-weight:600">'+fmtN(eq)+'</div></div>'+
+  '<div style="text-align:right"><div class="sub">P&amp;L vs 15,000</div><div class="mono '+(pnl>=0?'up':'dn')+'" style="font-size:18px;font-weight:600">'+sgn(pnl)+'</div></div></div>'+
+  '<div class="sub mono" style="margin-top:4px">realized today '+(a.realized_pnl_today==null?'—':sgn(a.realized_pnl_today))+' USDT · total P&amp;L '+(a.total_pnl==null?sgn(pnl):sgn(a.total_pnl))+' USDT</div>'+
+  meter('Profit target +'+fmtN(a.target,0)+' USDT',Math.max(0,pnl),a.target,fmtN(Math.max(0,pnl),2)+' / '+fmtN(a.target,0)+' ('+a.target_pct+'%)','var(--em)')+
+  meter('Daily loss vs '+fmtN(a.daily_limit,0)+' limit (op cap '+a.daily_op_cap+')',a.daily_loss,a.daily_limit,fmtN(a.daily_loss,0)+' / '+fmtN(a.daily_limit,0),a.daily_loss>=a.daily_op_cap?'var(--ro)':a.daily_loss>a.daily_op_cap*.6?'var(--am)':'var(--em)',a.daily_op_cap)+
+  meter('Max loss vs '+fmtN(a.max_limit,0),a.max_loss,a.max_limit,fmtN(a.max_loss,0)+' / '+fmtN(a.max_limit,0),a.max_loss>a.max_limit*.7?'var(--ro)':a.max_loss>a.max_limit*.4?'var(--am)':'var(--em)')+
+  posHtml+
+  (a.note?'<div class="sub" style="margin-top:8px">'+esc(a.note)+'</div>':'')+
+  (trades?'<div class="trades"><div class="sub" style="text-transform:uppercase;letter-spacing:.08em;font-size:10.5px">Recent trades</div>'+trades+'</div>':'')+
+  '<div class="sub mono" style="margin-top:10px">balance last verified '+esc(a.last_verified_ist||'—')+' · live scan '+esc(S.scan_ts_ist||'—')+'</div></div>'}).join('')||'<div class="card">Account state unavailable'+esc(S.accounts_error?': '+S.accounts_error:'')+'</div>';
+
+ const coins=S.coins||[];
+ const pass=coins.filter(c=>c.bars_passed===5).length;
+ $('scanSum').textContent=pass+' of '+coins.length+' clear all 5 bars · latest tick '+((S.scan_ts_ist||'—').slice(11,19))+' IST';
+ const nPass=coins.filter(c=>c.gate.EXECUTOR.s==='PASS').length;
+ $('gateSum').textContent=nPass+' ready for EXECUTOR';
+ $('gate').innerHTML='<tr><th>Coin</th><th>Side</th>'+STAGES.map(s=>'<th>'+s+'</th>').join('')+'</tr>'+coins.map(c=>
+  '<tr><td><b>'+esc(c.coin)+'</b></td><td>'+sideP(c.side)+'</td>'+STAGES.map(s=>{const g=c.gate[s];return '<td title="'+esc(g.note)+'"><span class="gc g-'+g.s+'">'+g.s+'</span><div class="sub" style="font-size:10.5px;max-width:120px;overflow:hidden;text-overflow:ellipsis">'+esc(g.note)+'</div></td>'}).join('')+'</tr>').join('');
+ renderScan(coins,age);
+ renderExtra(age);
+
+ $('health').innerHTML=
+ '<div><div class="kv"><span>Monitor PID</span><span class="mono">'+(m.pid||'—')+' '+pill(m.running?'running':'down',m.running?'ok':'bad')+'</span>'+
+ '<span>Heartbeat age</span><span class="mono">'+ago(m.heartbeat_age_s==null?null:m.heartbeat_age_s+age)+' <span class="sub">('+esc(m.heartbeat_state||'')+')</span></span>'+
+ '<span>Ticks since restart</span><span class="mono">'+(m.tick_count_since_restart==null?'—':m.tick_count_since_restart)+' <span class="sub">· '+m.ticks_logged_total+' logged total</span></span>'+
+ '<span>Interval</span><span class="mono">'+(m.interval_s||'—')+'s</span>'+
+ '<span>Watchdog PID</span><span class="mono">'+(w.pid||'—')+' '+pill(w.running?'running':'down',w.running?'ok':'bad')+'</span>'+
+ '<span>Watchdog restarts</span><span class="mono">'+w.restart_count+'</span></div>'+
+ '<div class="sub" style="margin-bottom:5px">watchdog.log (last 8)</div><pre>'+esc((w.log_tail||[]).join('\n')||'(empty)')+'</pre></div>'+
+ '<div><div class="sub" style="margin-bottom:5px">checks.log (last 10 ticks)</div><pre>'+esc((S.recent_ticks||[]).join('\n'))+'</pre></div>';
+}
+function sideP(s){return s==='long'?pill('LONG','ok'):s==='short'?pill('SHORT','bad'):pill('NONE','mut')}
+async function pull(){
+ try{const r=await fetch('./status.json?t='+Date.now(),{cache:'no-store'});if(!r.ok)throw 0;S=await r.json();lastOk=true}catch(e){lastOk=false}
+ nextAt=Date.now()+REFRESH*1000;render();
+ try{const ctl=new AbortController();const to=setTimeout(()=>ctl.abort(),8000);
+  const r=await fetch('https://www.okx.com/api/v5/market/tickers?instType=SWAP',{signal:ctl.signal});clearTimeout(to);
+  const j=await r.json();const nl={};
+  (j.data||[]).forEach(t=>{const m=/^([A-Z0-9]+)-USDT-SWAP$/.exec(t.instId);if(m)nl[m[1]]=parseFloat(t.last)});
+  if(Object.keys(nl).length){live=nl;$('okx').textContent='OKX live prices: updated '+new Date().toLocaleTimeString('en-GB',{timeZone:'Asia/Kolkata'})+' IST'}
+ }catch(e){$('okx').textContent='OKX live prices unavailable (showing last monitor prices)'}
+ render();
+ await pullMarks();
+}
+async function pullMarks(){
+ const insts=openInsts();if(!insts.length){return}
+ const nm=Object.assign({},marks),nt=Object.assign({},posTick||{});
+ await Promise.all(insts.map(async inst=>{try{const ctl=new AbortController();const to=setTimeout(()=>ctl.abort(),8000);
+  const r=await fetch('https://www.okx.com/api/v5/public/mark-price?instType=SWAP&instId='+encodeURIComponent(inst)+'&t='+Date.now(),{signal:ctl.signal,cache:'no-store'});clearTimeout(to);
+  const j=await r.json();const d=(j.data||[])[0];if(d&&d.markPx){nm[inst]=parseFloat(d.markPx);nt[inst]=d.ts}}catch(e){}
+  if(ctv[inst]==null){try{const r=await fetch('https://www.okx.com/api/v5/public/instruments?instType=SWAP&instId='+encodeURIComponent(inst));const j=await r.json();const d=(j.data||[])[0];if(d&&d.ctVal)ctv[inst]=parseFloat(d.ctVal)}catch(e){}}}));
+ nm && (marks=nm); nt._at=istNow(); posTick=nt; render();
+}
+setInterval(()=>{const e=$('cdn');if(e)e.textContent=cd((nextAt-Date.now())/1000);if(S&&$('rcd'))$('rcd').textContent=cd(S.routine.next_fire_epoch-Date.now()/1000);},1000);
+setInterval(pull,REFRESH*1000);
+setInterval(pullMarks,20000);
+pull();
+
+// ---------------- v2: telemetry, checklist, ASN, 3D topology ----------------
+const COL={ok:'#10b981',warn:'#f59e0b',bad:'#f43f5e',info:'#38bdf8',mut:'#71717a'};
+function renderScan(coins,age){
+ const order=(S.telemetry&&S.telemetry.scan_order)||[];const by={};coins.forEach(c=>by[c.coin]=c);
+ const rows=order.length?order.map(n=>by[n]).filter(Boolean):coins;
+ const gl=c=>{const g=c.gate_prelim||'';if(g==='PASS-PRELIM'||c.bars_passed===5)return ['PASS-PRELIM','ok'];if(!c.side||g==='NO-SETUP')return ['NO-SETUP','mut'];if(c.bars_passed>=4)return ['PARTIAL','warn'];return ['WEAK','bad']};
+ $('scan').innerHTML='<tr><th>Coin</th><th>Price</th><th>24h %</th><th>Side</th><th>B1</th><th>B2</th><th>B3</th><th>B4</th><th>B5</th><th>Bars/5</th><th>Net R:R</th><th>Rel vol</th><th>1H RSI</th><th>Gate status</th><th>Blocker</th></tr>'+rows.map(c=>{
+  const lp=live[c.coin];const d=lp&&c.price?((lp/c.price-1)*100):null;const b=c.bars||{};
+  const bp=k=>c.side?'<td><span class="bp '+(b[k]?'b-ok':'b-no')+'">'+(b[k]?'PASS':'FAIL')+'</span></td>':'<td><span class="bp" style="color:var(--mut)">—</span></td>';
+  const g=gl(c);const ch=c.chg24h_pct;
+  return '<tr><td><b>'+esc(c.coin)+'</b></td><td class="mono">'+px(lp||c.price)+(d!=null?' <span class="'+(d>=0?'up':'dn')+'" style="font-size:11px">'+(d>=0?'+':'')+d.toFixed(2)+'%</span>':'')+'</td>'+
+  '<td class="mono '+(ch>=0?'up':'dn')+'">'+(ch==null?'—':(ch>=0?'+':'')+fmtN(ch))+'%</td><td>'+sideP(c.side)+'</td>'+bp('b1_momentum')+bp('b2_volume')+bp('b3_stop')+bp('b4_rr')+bp('b5_regime')+
+  '<td>'+pill(c.bars_passed+'/5',c.bars_passed===5?'ok':c.bars_passed===4?'warn':c.bars_passed>=3?'info':'mut')+'</td>'+
+  '<td class="mono '+(c.net_rr>=1.8?'up':'')+'">'+fmtN(c.net_rr)+'</td><td class="mono '+(c.rel_vol>=0.8?'up':'dn')+'">'+fmtN(c.rel_vol)+'&times;</td><td class="mono">'+fmtN(c.rsi_1h,1)+'</td>'+
+  '<td>'+pill(g[0],g[1])+'</td><td class="blk">'+esc(c.blocker)+'</td></tr>'}).join('');
+}
+function renderExtra(age){
+ const T=S.telemetry,C=S.checklist,H=S.hosting||{};if(!T)return;
+ const lc=T.last_coin||{};
+ $('kpis').innerHTML=
+ '<div class="kpi"><div class="k">Last coin scanned</div><div class="v mono">'+esc(lc.coin||'—')+' <span style="font-size:13px;color:var(--mut)">'+px(lc.price)+'</span></div><div class="s">'+esc((lc.side||'no side'))+' &middot; '+(lc.bars_passed==null?'—':lc.bars_passed)+'/5 bars &middot; net R:R '+fmtN(lc.net_rr)+'<br>scan order '+esc((T.scan_order||[]).slice(0,4).join(' › '))+' › … ('+(T.scan_order||[]).length+' pairs: '+(T.n_crypto||0)+' crypto + '+(T.n_tradfi||0)+' TradFi)</div></div>'+
+ '<div class="kpi"><div class="k">Coins scanned &middot; this session</div><div class="v mono">'+fmtN(T.session_coins_scanned,0)+'</div><div class="s">'+T.session_ticks+' ticks &times; '+T.coins_per_tick+' coins<br>since monitor restart '+esc(T.session_since_ist||'—')+'</div></div>'+
+ '<div class="kpi"><div class="k">Coins scanned &middot; cumulative</div><div class="v mono">'+fmtN(T.cumulative_coins_scanned,0)+'</div><div class="s">'+T.cumulative_ticks+' ticks logged (12 coins/tick before the 94-pair swap, '+T.coins_per_tick+' since)<br>since '+esc(T.cumulative_since_ist||'—')+' &middot; '+esc((T.log_files||[]).join(' + '))+'</div></div>'+
+ '<div class="kpi"><div class="k">Scan timestamps (IST)</div><div class="s" style="margin-top:6px;font-size:12px;color:var(--tx)">latest scan <b class="mono">'+esc((T.latest_scan_ist||'—').slice(5,19))+'</b><br>accounts synced <b class="mono">'+esc((T.accounts_verified_ist||'—').slice(5,19))+'</b><br>status built <b class="mono">'+esc((T.generated_ist||'—').slice(5,19))+'</b></div></div>';
+ // checklist
+ $('chkSum').innerHTML=C.all_five+' of '+C.total+' coins clear all 5 bars &middot; '+C.four_of_five+' at 4/5';
+ const R=C.rules;
+ $('chk').innerHTML=C.bars.map(b=>{const p=b.passed/Math.max(1,C.total)*100;const c=b.passed===0?'var(--ro)':p>=60?'var(--em)':'var(--am)';
+  return '<div class="chk"><div class="nm">'+esc(b.name)+'</div><div class="bar" style="margin:0"><i style="width:'+p+'%;background:'+c+'"></i></div><div class="mono" style="text-align:right;font-weight:700">'+b.passed+'/'+C.total+'</div><div class="rl">'+esc(b.rule)+'</div></div>'}).join('')+
+  '<div class="rules">'+pill('Daily loss limit '+R.daily_loss,'bad')+pill('Max loss limit '+R.max_loss,'bad')+pill('Op cap '+R.daily_op_cap+'/day','warn')+pill('Risk '+R.risk_per_trade+' USDT/trade','info')+pill('Net R:R ≥ '+R.min_rr,'info')+pill(R.leverage,'mut')+pill('Fees '+R.fees,'mut')+pill('Target +'+fmtN(R.profit_target,0),'ok')+'</div>'+
+  '<div class="hint" style="margin-top:8px">Counts are live across the '+C.total+' coins of the latest 5-minute tick (a bar can pass on a coin that has no tradable side). 5/5 then goes through ANALYST &rarr; SKEPTIC &rarr; RISK &rarr; EXECUTOR in the 20-min routine.</div>';
+ // ASN
+ const box=(t,a,extra)=>{if(!a)return '<div class="box"><div class="hint">'+t+'</div><div class="sub" style="margin-top:8px">lookup unavailable</div></div>';
+  return '<div class="box"><div class="hint" style="text-transform:uppercase;letter-spacing:.08em;font-size:10.5px">'+t+'</div><div class="n mono">AS'+esc(a.asn)+'</div><div style="font-weight:600">'+esc(a.org)+'</div>'+
+  '<div class="kv" style="margin-top:8px"><span>Location</span><span>'+esc([a.city,a.region,a.country].filter(Boolean).join(', '))+'</span><span>Prefix</span><span class="mono">'+esc(a.prefix||'—')+'</span><span>IP</span><span class="mono">'+esc(a.ip_masked||'—')+'</span>'+(extra||'')+'</div></div>'};
+ const ed=H.edge||{};
+ $('asn').innerHTML='<div class="asn">'+box('Hosting / egress server (trading box)',H.egress)+box('Dashboard host &middot; CDN edge',H.edge,(ed.host?'<span>Host</span><span class="mono" style="font-size:11px">'+esc(ed.host)+'</span>':'')+((ed.ips||[]).length?'<span>Edge IPs</span><span class="mono" style="font-size:11px">'+esc(ed.ips.join(', '))+'</span>':''))+'</div>'+
+  '<div class="hint" style="margin-top:8px">Looked up once and cached on disk for '+(H.ttl_h||12)+'h ('+esc(H.cached_ist||'—')+') &middot; no IP API is called on normal refreshes. Egress IP is masked.</div>';
+ $('asnNote').textContent=H.egress||H.edge?'cached':'';
+ renderComps();
+}
+// ---- 3D topology (pure canvas, no libraries)
+const NODES=[
+ {id:'okx',x:-3.6,y:0.5,z:-0.6,r:0.75,ext:1,name:'OKX market data'},
+ {id:'monitor',x:-1.7,y:-0.2,z:0.4,r:1,name:'5-Min Monitor'},
+ {id:'watchdog',x:-1.9,y:1.5,z:-1.3,r:0.9,name:'Watchdog'},
+ {id:'gate',x:0.2,y:-0.7,z:1.6,r:1,name:'Gate Engine'},
+ {id:'routine',x:0.7,y:1.3,z:-1.4,r:1,name:'20-Min Routine'},
+ {id:'publisher',x:2.2,y:-0.3,z:-0.2,r:1,name:'Auto-Publisher'},
+ {id:'edge',x:3.7,y:0.4,z:0.7,r:0.75,ext:1,name:'GitHub Pages'}];
+const EDGES=[['okx','monitor','candles'],['watchdog','monitor','supervise'],['monitor','gate','latest.json'],['gate','routine','5/5 setups'],['routine','publisher','accounts_state'],['monitor','publisher','status tick'],['publisher','edge','upload']].map((e,i)=>({a:e[0],b:e[1],lbl:e[2],off:i*0.37}));
+const TP={yaw:0.2,pitch:-0.22,dir:1,auto:true,sel:'monitor',hover:null,vis:true,drag:null,moved:0,last:0,pos:{}};
+function compOf(id){return ((S&&S.components)||[]).find(c=>c.id===id)}
+function nodeInfo(id){
+ const c=compOf(id);if(c)return c;if(!S)return null;
+ if(id==='okx'){const m=S.monitor||{};return {id:id,name:'OKX public market data',status:'FEED',cls:'info',ts_ist:m.last_tick_ist,lines:['Source the monitor polls each tick: 15m + 1H candles, tickers, funding','Last pull: '+(m.last_tick_ist||'—'),'Coins fetched OK: '+((S.telemetry?S.telemetry.coins_per_tick:94)-((m.errors||[]).length||0))+'/'+(S.telemetry?S.telemetry.coins_per_tick:94)]}}
+ if(id==='edge'){const e=((S.hosting||{}).edge)||{};return {id:id,name:'GitHub Pages',status:'SERVING',cls:'info',ts_ist:S.generated_ist,lines:['Host: '+(e.host||'—'),'AS'+(e.asn||'—')+' '+(e.org||''),'Serves index.html + status.json (this page re-reads status.json every 30s)']}}
+ return null}
+function ageStr(ep){if(!ep)return '—';const s=Math.max(0,Math.round(Date.now()/1000-ep));return ago(s)+' ago'}
+function renderComps(){
+ const cs=S.components||[];
+ $('comps').innerHTML=cs.map(c=>'<div class="comp'+(TP.sel===c.id?' sel':'')+'" data-id="'+esc(c.id)+'"><div style="display:flex;justify-content:space-between;gap:6px;align-items:center"><b>'+esc(c.name)+'</b>'+pill(c.status,c.cls,1)+'</div><div class="l">'+c.lines.slice(0,3).map(l=>esc(l.length>120?l.slice(0,119)+'…':l)).join('<br>')+'</div><div class="t mono">'+esc(c.ts_ist||'—')+(c.ts_epoch?' &middot; '+ageStr(c.ts_epoch):'')+'</div></div>').join('');
+ $('comps').querySelectorAll('.comp').forEach(el=>el.onclick=()=>{TP.sel=el.dataset.id;renderComps();renderDetail()});
+ renderDetail();
+}
+function renderDetail(){
+ const n=nodeInfo(TP.sel);if(!n){$('nodeDetail').innerHTML='<div class="hint">Click a node</div>';return}
+ $('nodeDetail').innerHTML='<h3><span>'+esc(n.name)+'</span>'+pill(n.status,n.cls,1)+'</h3><div class="hint mono">'+esc(n.file||'')+(n.ts_ist?' &middot; '+esc(n.ts_ist):'')+(n.ts_epoch?' &middot; '+ageStr(n.ts_epoch):'')+'</div><ul>'+n.lines.map(l=>'<li>'+esc(l)+'</li>').join('')+'</ul>'}
+(function(){
+ const cv=document.getElementById('cv'),ctx=cv.getContext('2d');let W=0,H=0,dpr=1;
+ function size(){dpr=Math.min(2,window.devicePixelRatio||1);W=cv.clientWidth;H=cv.clientHeight;cv.width=W*dpr;cv.height=H*dpr;ctx.setTransform(dpr,0,0,dpr,0,0)}
+ size();window.addEventListener('resize',size);
+ function P(x,y,z){const cy=Math.cos(TP.yaw),sy=Math.sin(TP.yaw),cx=Math.cos(TP.pitch),sx=Math.sin(TP.pitch);
+  let X=x*cy+z*sy,Z=-x*sy+z*cy;const Y=y*cx-Z*sx;Z=y*sx+Z*cx;const d=9,s=d/(d+Z),U=Math.min(W/10.5,H/4.3);return {x:W/2+X*s*U,y:H/2-Y*s*U,s:s,z:Z}}
+ const nameOf={};NODES.forEach(n=>nameOf[n.id]=n);
+ function rgba(h,a){const n=parseInt(h.slice(1),16);return 'rgba('+(n>>16)+','+((n>>8)&255)+','+(n&255)+','+a+')'}
+ function draw(t){
+  requestAnimationFrame(draw);
+  if(!TP.vis||document.hidden||t-TP.last<41)return;TP.last=t;
+  if(TP.auto&&!TP.drag){TP.yaw+=0.0035*TP.dir;if(TP.yaw>0.95)TP.dir=-1;if(TP.yaw<-0.95)TP.dir=1}
+  ctx.clearRect(0,0,W,H);
+  // floor grid
+  ctx.lineWidth=1;ctx.strokeStyle='rgba(120,120,180,.10)';
+  for(let i=-5;i<=5;i++){let a=P(i,-1.9,-3),b=P(i,-1.9,3);ctx.beginPath();ctx.moveTo(a.x,a.y);ctx.lineTo(b.x,b.y);ctx.stroke();
+   a=P(-5,-1.9,i*0.6);b=P(5,-1.9,i*0.6);ctx.beginPath();ctx.moveTo(a.x,a.y);ctx.lineTo(b.x,b.y);ctx.stroke()}
+  const pp={};NODES.forEach(n=>{pp[n.id]=P(n.x,n.y,n.z)});TP.pos=pp;
+  const st=id=>{const n=nodeInfo(id);return n?n.cls:'mut'};
+  // edges + packets
+  EDGES.forEach(e=>{const a=pp[e.a],b=pp[e.b];const ca=COL[st(e.a)]||COL.mut;
+   ctx.strokeStyle=rgba(ca,.28);ctx.lineWidth=1.4;ctx.beginPath();ctx.moveTo(a.x,a.y);ctx.lineTo(b.x,b.y);ctx.stroke();
+   for(let k=0;k<3;k++){const u=((t/2600)+e.off+k/3)%1;const x=a.x+(b.x-a.x)*u,y=a.y+(b.y-a.y)*u,s=a.s+(b.s-a.s)*u;
+    ctx.fillStyle=rgba(ca,.18);ctx.beginPath();ctx.arc(x,y,7*s,0,6.283);ctx.fill();ctx.fillStyle=rgba('#ffffff',.95);ctx.beginPath();ctx.arc(x,y,2.2*s,0,6.283);ctx.fill()}});
+  // nodes back-to-front
+  const order=NODES.slice().sort((p,q)=>pp[q.id].z-pp[p.id].z);
+  order.forEach(n=>{const p=pp[n.id],info=nodeInfo(n.id),col=COL[(info&&info.cls)||'mut'];const R=(n.ext?15:21)*n.r*p.s;
+   const pulse=1+0.12*Math.sin(t/420+n.x*3);
+   const g=ctx.createRadialGradient(p.x,p.y,R*0.3,p.x,p.y,R*2.4*pulse);g.addColorStop(0,rgba(col,.38));g.addColorStop(1,rgba(col,0));
+   ctx.fillStyle=g;ctx.beginPath();ctx.arc(p.x,p.y,R*2.4*pulse,0,6.283);ctx.fill();
+   const g2=ctx.createRadialGradient(p.x-R*.3,p.y-R*.35,R*.1,p.x,p.y,R);g2.addColorStop(0,rgba('#ffffff',.9));g2.addColorStop(.25,rgba(col,1));g2.addColorStop(1,rgba(col,.55));
+   ctx.fillStyle=g2;ctx.beginPath();ctx.arc(p.x,p.y,R,0,6.283);ctx.fill();
+   if(TP.sel===n.id||TP.hover===n.id){ctx.strokeStyle=TP.sel===n.id?'#a5b4fc':'#e4e4e7';ctx.lineWidth=2;ctx.beginPath();ctx.arc(p.x,p.y,R+5,0,6.283);ctx.stroke()}
+   ctx.font='600 '+Math.max(10,12*p.s)+'px ui-sans-serif,system-ui';ctx.textAlign='center';ctx.fillStyle='#e4e4e7';ctx.fillText(n.name,p.x,p.y+R+14*p.s+2);
+   if(info){ctx.font='700 '+Math.max(9,10*p.s)+'px ui-monospace,monospace';ctx.fillStyle=col;ctx.fillText(info.status,p.x,p.y+R+27*p.s+4)}});
+  // hover tooltip
+  if(TP.hover){const n=nodeInfo(TP.hover),p=pp[TP.hover];if(n){const ls=[n.name+' · '+n.status].concat(n.lines.slice(0,2).map(l=>l.length>64?l.slice(0,63)+'…':l));
+   ctx.font='11px ui-sans-serif,system-ui';const w=Math.max.apply(null,ls.map(l=>ctx.measureText(l).width))+16,h=ls.length*15+10;let x=Math.min(W-w-6,Math.max(6,p.x-w/2)),y=Math.max(6,p.y-60-h);
+   ctx.fillStyle='rgba(17,17,20,.94)';ctx.strokeStyle='#3f3f46';ctx.beginPath();ctx.roundRect(x,y,w,h,8);ctx.fill();ctx.stroke();ctx.fillStyle='#e4e4e7';ctx.textAlign='left';
+   ls.forEach((l,i)=>{ctx.fillStyle=i?'#a1a1aa':'#fff';ctx.fillText(l,x+8,y+16+i*15)})}}
+ }
+ function hit(mx,my){let best=null,bd=1e9;NODES.forEach(n=>{const p=TP.pos[n.id];if(!p)return;const R=(n.ext?15:21)*n.r*p.s+8,d=Math.hypot(mx-p.x,my-p.y);if(d<R&&d<bd){bd=d;best=n.id}});return best}
+ function xy(e){const r=cv.getBoundingClientRect();return [e.clientX-r.left,e.clientY-r.top]}
+ cv.addEventListener('pointerdown',e=>{const q=xy(e);TP.drag={x:q[0],y:q[1]};TP.moved=0;cv.setPointerCapture(e.pointerId);cv.classList.add('drag')});
+ cv.addEventListener('pointermove',e=>{const q=xy(e);if(TP.drag){const dx=q[0]-TP.drag.x,dy=q[1]-TP.drag.y;TP.moved+=Math.abs(dx)+Math.abs(dy);TP.yaw+=dx*0.009;TP.pitch=Math.max(-1.2,Math.min(1.2,TP.pitch+dy*0.009));TP.drag={x:q[0],y:q[1]}}else{TP.hover=hit(q[0],q[1]);cv.style.cursor=TP.hover?'pointer':'grab'}});
+ cv.addEventListener('pointerup',e=>{const q=xy(e);if(TP.moved<5){const h=hit(q[0],q[1]);if(h){TP.sel=h;renderComps()}}TP.drag=null;cv.classList.remove('drag')});
+ cv.addEventListener('pointerleave',()=>{TP.hover=null});
+ document.getElementById('btnRot').onclick=function(){TP.auto=!TP.auto;this.textContent='Auto-rotate: '+(TP.auto?'on':'off');this.classList.toggle('on',TP.auto)};
+ document.getElementById('btnReset').onclick=()=>{TP.yaw=0.2;TP.pitch=-0.22};
+ if('IntersectionObserver' in window)new IntersectionObserver(es=>{TP.vis=es[0].isIntersecting}).observe(cv);
+ requestAnimationFrame(draw);
+})();
+</script></body></html>

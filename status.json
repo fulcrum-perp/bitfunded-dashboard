@@ -1,0 +1,4981 @@
+{
+ "generated_ist": "2026-12-20 03:22:30 IST",
+ "generated_epoch": 1797717150,
+ "system_health": "HEALTHY",
+ "health_reasons": [],
+ "btc": {
+  "price": 47511.8,
+  "regime": "bull",
+  "rsi_1h": 57.7954839511637,
+  "ema20_1h": 46890.77519896756
+ },
+ "accounts": {
+  "200210964": {
+   "status": "Active",
+   "balance": 14929.69,
+   "equity": 14929.69,
+   "starting_balance": 15000.0,
+   "realized_pnl_today": 0.0,
+   "total_pnl": -70.31,
+   "daily_loss": 0.0,
+   "daily_limit": 600.0,
+   "max_loss": 70.0,
+   "max_limit": 900.0,
+   "margin_mode": "Isolated 20X",
+   "open_positions_list": [],
+   "open_positions": 0,
+   "open_orders": 0,
+   "recent_trades": [],
+   "note": "Stayed flat today; no second uncorrelated setup cleared the gates.",
+   "last_verified_ist": "2026-12-14 13:07:00 IST",
+   "profit": -70.31,
+   "target": 1500.0,
+   "daily_op_cap": 400.0,
+   "target_pct": 0.0,
+   "last_ui_sync_ist": "2026-12-14 13:07:00 IST",
+   "flat": true
+  },
+  "200210965": {
+   "status": "Active",
+   "balance": 14947.28,
+   "equity": 14947.28,
+   "starting_balance": 15000.0,
+   "realized_pnl_today": 0.0,
+   "total_pnl": -52.71,
+   "daily_loss": 0.0,
+   "daily_limit": 600.0,
+   "max_loss": 52.0,
+   "max_limit": 900.0,
+   "margin_mode": "Isolated 20X",
+   "open_positions_list": [],
+   "open_positions": 0,
+   "open_orders": 0,
+   "recent_trades": [
+    {
+     "symbol": "COMP-USDT",
+     "okx_inst_id": "COMP-USDT-SWAP",
+     "side": "long",
+     "size": 1200,
+     "size_unit": "COMP",
+     "entry_price": 11.58,
+     "opened_ist": "2026-12-12 17:28 IST",
+     "leverage": "Isolated 20X",
+     "exits": [
+      {
+       "type": "stop loss",
+       "size": 1200,
+       "price": 11.46,
+       "closed_ist": "2026-12-12 18:08:35 IST"
+      }
+     ],
+     "fees": 11.06,
+     "pnl_net": -141.13
+    },
+    {
+     "symbol": "ZEC-USDT",
+     "okx_inst_id": "ZEC-USDT-SWAP",
+     "side": "long",
+     "size": 9.7,
+     "size_unit": "ZEC",
+     "ct_val": 0.01,
+     "entry_price": 723.03,
+     "opened_ist": "2026-12-12 08:50 IST",
+     "leverage": "Isolated 20X",
+     "exits": [
+      {
+       "type": "partial TP 50%",
+       "size": 4.85,
+       "price": 728.15,
+       "pnl_gross": 24.83,
+       "closed_ist": "2026-12-12 09:24:47 IST"
+      },
+      {
+       "type": "runner TP 50%",
+       "size": 4.85,
+       "price": 745.1,
+       "pnl_gross": null,
+       "closed_ist": "2026-12-12 11:51:11 IST"
+      }
+     ],
+     "pnl_gross": 131.87,
+     "fees": 5.66,
+     "pnl_net": 126.2,
+     "result": "WIN",
+     "closed_ist": "2026-12-12 11:51:11 IST",
+     "balance_before": 14973.26,
+     "balance_after": 15099.48
+    }
+   ],
+   "note": null,
+   "last_verified_ist": "2026-12-14 13:07:00 IST",
+   "profit": -52.72,
+   "target": 1500.0,
+   "daily_op_cap": 400.0,
+   "target_pct": 0.0,
+   "last_ui_sync_ist": "2026-12-14 13:07:00 IST",
+   "flat": true
+  }
+ },
+ "accounts_source": "accounts_state.json",
+ "accounts_state_updated_ist": "2026-12-14 13:07:00 IST",
+ "accounts_error": null,
+ "scan_ts_ist": "2026-12-20 03:22:12 IST",
+ "monitor": {
+  "pid": 1630953,
+  "running": true,
+  "last_tick_ist": "2026-12-20 03:22:12 IST",
+  "last_tick_age_s": 18,
+  "heartbeat_age_s": 0,
+  "heartbeat_state": "waiting",
+  "tick_count_since_restart": 2,
+  "ticks_logged_total": 719,
+  "interval_s": 300,
+  "errors": []
+ },
+ "watchdog": {
+  "pid": 514221,
+  "running": true,
+  "restart_count": 236,
+  "log_tail": [
+   "2026-12-19 20:17:04 IST | RESTART #207 monitor pid=1594206 reason: heartbeat stale 986s (> 420s)",
+   "2026-12-19 21:57:25 IST | RESTART #208 monitor pid=1602993 reason: heartbeat stale 809s (> 420s)",
+   "2026-12-19 22:17:16 IST | RESTART #209 monitor pid=1604875 reason: heartbeat stale 947s (> 420s)",
+   "2026-12-19 22:41:26 IST | RESTART #210 monitor pid=1606899 reason: heartbeat stale 1218s (> 420s)",
+   "2026-12-19 22:57:32 IST | RESTART #211 monitor pid=1609284 reason: heartbeat stale 746s (> 420s)",
+   "2026-12-20 01:03:57 IST | RESTART #212 monitor pid=1620361 reason: heartbeat stale 1088s (> 420s)",
+   "2026-12-20 01:45:11 IST | RESTART #213 monitor pid=1623873 reason: heartbeat stale 1513s (> 420s)",
+   "2026-12-20 02:59:20 IST | RESTART #214 monitor pid=1630953 reason: heartbeat stale 972s (> 420s)"
+  ]
+ },
+ "routine": {
+  "name": "BitFunded dual challenge check",
+  "cadence": "Every 20 min, 3/hr cap",
+  "fires_ist": ":16, :36, :56",
+  "next_fire_ist": "2026-12-20 03:36:00 IST",
+  "next_fire_epoch": 1797717960
+ },
+ "full_gate": {
+  "fetched_ist": "2026-12-12 07:32:17 IST",
+  "age_s": 676213
+ },
+ "preliminary_pass": [
+  "APT:long"
+ ],
+ "coins": [
+  {
+   "coin": "APT",
+   "price": 0.3738,
+   "side": "long",
+   "bars": {
+    "b1_momentum": true,
+    "b2_volume": true,
+    "b3_stop": true,
+    "b4_rr": true,
+    "b5_regime": true
+   },
+   "bars_passed": 5,
+   "net_rr": 4.17301768,
+   "rsi_1h": 52.23295954,
+   "rel_vol": 0.91044789,
+   "stop": 0.37071678,
+   "target": 0.3886,
+   "stop_atr_mult": 1.60911718,
+   "chg24h_pct": 3.06038048,
+   "gate_prelim": "PASS-PRELIM",
+   "gate": {
+    "SCOUT": {
+     "s": "PASS",
+     "note": "data 18s old"
+    },
+    "ANALYST": {
+     "s": "PASS",
+     "note": "5/5 bars"
+    },
+    "SKEPTIC": {
+     "s": "HOLD",
+     "note": "HOLD_FOR_DATA"
+    },
+    "RISK": {
+     "s": "PASS",
+     "note": "net R:R 4.17"
+    },
+    "EXECUTOR": {
+     "s": "WAITING",
+     "note": "needs upstream PASS"
+    },
+    "LOGGER": {
+     "s": "PASS",
+     "note": "tick logged"
+    }
+   },
+   "blocker": "Skeptic: HOLD_FOR_DATA"
+  },
+  {
+   "coin": "RIVER",
+   "price": 1.2013,
+   "side": "long",
+   "bars": {
+    "b1_momentum": true,
+    "b2_volume": true,
+    "b3_stop": false,
+    "b4_rr": true,
+    "b5_regime": true
+   },
+   "bars_passed": 4,
+   "net_rr": 3.71016895,
+   "rsi_1h": 52.2058609,
+   "rel_vol": 2.46445903,
+   "stop": 1.13334038,
+   "target": 1.4591,
+   "stop_atr_mult": 3.52157009,
+   "chg24h_pct": 2.22959748,
+   "gate_prelim": "PARTIAL",
+   "gate": {
+    "SCOUT": {
+     "s": "PASS",
+     "note": "data 18s old"
+    },
+    "ANALYST": {
+     "s": "HOLD",
+     "note": "4/5 - near miss"
+    },
+    "SKEPTIC": {
+     "s": "HOLD",
+     "note": "HOLD_FOR_DATA"
+    },
+    "RISK": {
+     "s": "DISCARD",
+     "note": "stop outside ATR band"
+    },
+    "EXECUTOR": {
+     "s": "WAITING",
+     "note": "needs upstream PASS"
+    },
+    "LOGGER": {
+     "s": "PASS",
+     "note": "tick logged"
+    }
+   },
+   "blocker": "B3 Stop (stop 3.52 ATR)"
+  },
+  {
+   "coin": "PEPE",
+   "price": 4.16e-06,
+   "side": "long",
+   "bars": {
+    "b1_momentum": true,
+    "b2_volume": false,
+    "b3_stop": true,
+    "b4_rr": true,
+    "b5_regime": true
+   },
+   "bars_passed": 4,
+   "net_rr": 2.07599177,
+   "rsi_1h": 54.20264756,
+   "rel_vol": 0.42192677,
+   "stop": 4.1e-06,
+   "target": 4.29e-06,
+   "stop_atr_mult": 2.27194046,
+   "chg24h_pct": 8.45455967,
+   "gate_prelim": "PARTIAL",
+   "gate": {
+    "SCOUT": {
+     "s": "PASS",
+     "note": "data 18s old"
+    },
+    "ANALYST": {
+     "s": "HOLD",
+     "note": "4/5 - near miss"
+    },
+    "SKEPTIC": {
+     "s": "HOLD",
+     "note": "HOLD_FOR_DATA"
+    },
+    "RISK": {
+     "s": "PASS",
+     "note": "net R:R 2.08"
+    },
+    "EXECUTOR": {
+     "s": "WAITING",
+     "note": "needs upstream PASS"
+    },
+    "LOGGER": {
+     "s": "PASS",
+     "note": "tick logged"
+    }
+   },
+   "blocker": "B2 Volume (rel vol 0.42<0.8)"
+  },
+  {
+   "coin": "ANT",
+   "price": 154.81,
+   "side": "long",
+   "bars": {
+    "b1_momentum": true,
+    "b2_volume": true,
+    "b3_stop": false,
+    "b4_rr": true,
+    "b5_regime": true
+   },
+   "bars_passed": 4,
+   "net_rr": 1.95640006,
+   "rsi_1h": 65.8442217,
+   "rel_vol": 0.8859919,
+   "stop": 153.00447986,
+   "target": 158.8,
+   "stop_atr_mult": 4.22244434,
+   "chg24h_pct": -0.03874217,
+   "gate_prelim": "PARTIAL",
+   "gate": {
+    "SCOUT": {
+     "s": "PASS",
+     "note": "data 18s old"
+    },
+    "ANALYST": {
+     "s": "HOLD",
+     "note": "4/5 - near miss"
+    },
+    "SKEPTIC": {
+     "s": "HOLD",
+     "note": "HOLD_FOR_DATA"
+    },
+    "RISK": {
+     "s": "DISCARD",
+     "note": "stop outside ATR band"
+    },
+    "EXECUTOR": {
+     "s": "WAITING",
+     "note": "needs upstream PASS"
+    },
+    "LOGGER": {
+     "s": "PASS",
+     "note": "tick logged"
+    }
+   },
+   "blocker": "B3 Stop (stop 4.22 ATR)"
+  },
+  {
+   "coin": "BEAMX",
+   "price": 0.003582,
+   "side": "long",
+   "bars": {
+    "b1_momentum": true,
+    "b2_volume": false,
+    "b3_stop": true,
+    "b4_rr": true,
+    "b5_regime": true
+   },
+   "bars_passed": 4,
+   "net_rr": 1.8478717,
+   "rsi_1h": 51.42630794,
+   "rel_vol": 0.45739586,
+   "stop": 0.00354856,
+   "target": 0.003654,
+   "stop_atr_mult": 1.94251555,
+   "chg24h_pct": -1.59340659,
+   "gate_prelim": "PARTIAL",
+   "gate": {
+    "SCOUT": {
+     "s": "PASS",
+     "note": "data 18s old"
+    },
+    "ANALYST": {
+     "s": "HOLD",
+     "note": "4/5 - near miss"
+    },
+    "SKEPTIC": {
+     "s": "HOLD",
+     "note": "HOLD_FOR_DATA"
+    },
+    "RISK": {
+     "s": "PASS",
+     "note": "net R:R 1.85"
+    },
+    "EXECUTOR": {
+     "s": "WAITING",
+     "note": "needs upstream PASS"
+    },
+    "LOGGER": {
+     "s": "PASS",
+     "note": "tick logged"
+    }
+   },
+   "blocker": "B2 Volume (rel vol 0.46<0.8)"
+  },
+  {
+   "coin": "SUI",
+   "price": 0.6079,
+   "side": "long",
+   "bars": {
+    "b1_momentum": true,
+    "b2_volume": true,
+    "b3_stop": true,
+    "b4_rr": false,
+    "b5_regime": true
+   },
+   "bars_passed": 4,
+   "net_rr": 1.4762878,
+   "rsi_1h": 51.66213784,
+   "rel_vol": 0.94080735,
+   "stop": 0.59760752,
+   "target": 0.6246,
+   "stop_atr_mult": 3.47436462,
+   "chg24h_pct": 3.63109444,
+   "gate_prelim": "PARTIAL",
+   "gate": {
+    "SCOUT": {
+     "s": "PASS",
+     "note": "data 18s old"
+    },
+    "ANALYST": {
+     "s": "HOLD",
+     "note": "4/5 - near miss"
+    },
+    "SKEPTIC": {
+     "s": "HOLD",
+     "note": "HOLD_FOR_DATA"
+    },
+    "RISK": {
+     "s": "DISCARD",
+     "note": "net R:R 1.48 < 1.8"
+    },
+    "EXECUTOR": {
+     "s": "WAITING",
+     "note": "needs upstream PASS"
+    },
+    "LOGGER": {
+     "s": "PASS",
+     "note": "tick logged"
+    }
+   },
+   "blocker": "B4 R:R (net R:R 1.48<1.8)"
+  },
+  {
+   "coin": "ATOM",
+   "price": 0.992,
+   "side": "long",
+   "bars": {
+    "b1_momentum": true,
+    "b2_volume": true,
+    "b3_stop": true,
+    "b4_rr": false,
+    "b5_regime": true
+   },
+   "bars_passed": 4,
+   "net_rr": 0.57745106,
+   "rsi_1h": 60.21850291,
+   "rel_vol": 0.86739872,
+   "stop": 0.97912416,
+   "target": 1.001,
+   "stop_atr_mult": 2.94022047,
+   "chg24h_pct": 3.54906054,
+   "gate_prelim": "PARTIAL",
+   "gate": {
+    "SCOUT": {
+     "s": "PASS",
+     "note": "data 18s old"
+    },
+    "ANALYST": {
+     "s": "HOLD",
+     "note": "4/5 - near miss"
+    },
+    "SKEPTIC": {
+     "s": "HOLD",
+     "note": "HOLD_FOR_DATA"
+    },
+    "RISK": {
+     "s": "DISCARD",
+     "note": "net R:R 0.58 < 1.8"
+    },
+    "EXECUTOR": {
+     "s": "WAITING",
+     "note": "needs upstream PASS"
+    },
+    "LOGGER": {
+     "s": "PASS",
+     "note": "tick logged"
+    }
+   },
+   "blocker": "B4 R:R (net R:R 0.58<1.8)"
+  },
+  {
+   "coin": "LDO",
+   "price": 0.2255,
+   "side": "long",
+   "bars": {
+    "b1_momentum": true,
+    "b2_volume": true,
+    "b3_stop": true,
+    "b4_rr": false,
+    "b5_regime": true
+   },
+   "bars_passed": 4,
+   "net_rr": 0.56315473,
+   "rsi_1h": 60.81847376,
+   "rel_vol": 1.2123227,
+   "stop": 0.22186422,
+   "target": 0.2279,
+   "stop_atr_mult": 3.08400342,
+   "chg24h_pct": 6.66982025,
+   "gate_prelim": "PARTIAL",
+   "gate": {
+    "SCOUT": {
+     "s": "PASS",
+     "note": "data 18s old"
+    },
+    "ANALYST": {
+     "s": "HOLD",
+     "note": "4/5 - near miss"
+    },
+    "SKEPTIC": {
+     "s": "HOLD",
+     "note": "HOLD_FOR_DATA"
+    },
+    "RISK": {
+     "s": "DISCARD",
+     "note": "net R:R 0.56 < 1.8"
+    },
+    "EXECUTOR": {
+     "s": "WAITING",
+     "note": "needs upstream PASS"
+    },
+    "LOGGER": {
+     "s": "PASS",
+     "note": "tick logged"
+    }
+   },
+   "blocker": "B4 R:R (net R:R 0.56<1.8)"
+  },
+  {
+   "coin": "CL",
+   "price": 81.13,
+   "side": "long",
+   "bars": {
+    "b1_momentum": true,
+    "b2_volume": true,
+    "b3_stop": true,
+    "b4_rr": false,
+    "b5_regime": true
+   },
+   "bars_passed": 4,
+   "net_rr": 0.22955853,
+   "rsi_1h": 57.23888333,
+   "rel_vol": 4.64866342,
+   "stop": 81.08536686,
+   "target": 81.24,
+   "stop_atr_mult": 1.92669261,
+   "chg24h_pct": 0.08635579,
+   "gate_prelim": "PARTIAL",
+   "gate": {
+    "SCOUT": {
+     "s": "PASS",
+     "note": "data 18s old"
+    },
+    "ANALYST": {
+     "s": "HOLD",
+     "note": "4/5 - near miss"
+    },
+    "SKEPTIC": {
+     "s": "HOLD",
+     "note": "HOLD_FOR_DATA"
+    },
+    "RISK": {
+     "s": "DISCARD",
+     "note": "net R:R 0.23 < 1.8"
+    },
+    "EXECUTOR": {
+     "s": "WAITING",
+     "note": "needs upstream PASS"
+    },
+    "LOGGER": {
+     "s": "PASS",
+     "note": "tick logged"
+    }
+   },
+   "blocker": "B4 R:R (net R:R 0.23<1.8)"
+  },
+  {
+   "coin": "GALA",
+   "price": 0.000975,
+   "side": "short",
+   "bars": {
+    "b1_momentum": true,
+    "b2_volume": false,
+    "b3_stop": true,
+    "b4_rr": true,
+    "b5_regime": false
+   },
+   "bars_passed": 3,
+   "net_rr": 2.4691344,
+   "rsi_1h": 36.54780505,
+   "rel_vol": 0.54567301,
+   "stop": 0.00098862,
+   "target": 0.000938,
+   "stop_atr_mult": 1.68594549,
+   "chg24h_pct": -2.20661986,
+   "gate_prelim": "PARTIAL",
+   "gate": {
+    "SCOUT": {
+     "s": "PASS",
+     "note": "data 18s old"
+    },
+    "ANALYST": {
+     "s": "DISCARD",
+     "note": "3/5 bars"
+    },
+    "SKEPTIC": {
+     "s": "HOLD",
+     "note": "HOLD_FOR_DATA"
+    },
+    "RISK": {
+     "s": "PASS",
+     "note": "net R:R 2.47"
+    },
+    "EXECUTOR": {
+     "s": "WAITING",
+     "note": "needs upstream PASS"
+    },
+    "LOGGER": {
+     "s": "PASS",
+     "note": "tick logged"
+    }
+   },
+   "blocker": "B2 Volume (rel vol 0.55<0.8); B5 BTC regime (BTC regime)"
+  },
+  {
+   "coin": "TRUMP",
+   "price": 0.7781,
+   "side": "short",
+   "bars": {
+    "b1_momentum": true,
+    "b2_volume": false,
+    "b3_stop": true,
+    "b4_rr": true,
+    "b5_regime": false
+   },
+   "bars_passed": 3,
+   "net_rr": 1.84229132,
+   "rsi_1h": 43.94596936,
+   "rel_vol": 0.25081102,
+   "stop": 0.78715851,
+   "target": 0.7592,
+   "stop_atr_mult": 1.8901244,
+   "chg24h_pct": 1.28872689,
+   "gate_prelim": "PARTIAL",
+   "gate": {
+    "SCOUT": {
+     "s": "PASS",
+     "note": "data 18s old"
+    },
+    "ANALYST": {
+     "s": "DISCARD",
+     "note": "3/5 bars"
+    },
+    "SKEPTIC": {
+     "s": "HOLD",
+     "note": "HOLD_FOR_DATA"
+    },
+    "RISK": {
+     "s": "PASS",
+     "note": "net R:R 1.84"
+    },
+    "EXECUTOR": {
+     "s": "WAITING",
+     "note": "needs upstream PASS"
+    },
+    "LOGGER": {
+     "s": "PASS",
+     "note": "tick logged"
+    }
+   },
+   "blocker": "B2 Volume (rel vol 0.25<0.8); B5 BTC regime (BTC regime)"
+  },
+  {
+   "coin": "GRT",
+   "price": 0.01447,
+   "side": "long",
+   "bars": {
+    "b1_momentum": true,
+    "b2_volume": false,
+    "b3_stop": true,
+    "b4_rr": false,
+    "b5_regime": true
+   },
+   "bars_passed": 3,
+   "net_rr": 1.71985078,
+   "rsi_1h": 52.75687663,
+   "rel_vol": 0.41632204,
+   "stop": 0.01427775,
+   "target": 0.01484,
+   "stop_atr_mult": 3.13843434,
+   "chg24h_pct": 2.33380481,
+   "gate_prelim": "PARTIAL",
+   "gate": {
+    "SCOUT": {
+     "s": "PASS",
+     "note": "data 18s old"
+    },
+    "ANALYST": {
+     "s": "DISCARD",
+     "note": "3/5 bars"
+    },
+    "SKEPTIC": {
+     "s": "HOLD",
+     "note": "HOLD_FOR_DATA"
+    },
+    "RISK": {
+     "s": "DISCARD",
+     "note": "net R:R 1.72 < 1.8"
+    },
+    "EXECUTOR": {
+     "s": "WAITING",
+     "note": "needs upstream PASS"
+    },
+    "LOGGER": {
+     "s": "PASS",
+     "note": "tick logged"
+    }
+   },
+   "blocker": "B2 Volume (rel vol 0.42<0.8); B4 R:R (net R:R 1.72<1.8)"
+  },
+  {
+   "coin": "ADA",
+   "price": 0.1338,
+   "side": "long",
+   "bars": {
+    "b1_momentum": true,
+    "b2_volume": false,
+    "b3_stop": true,
+    "b4_rr": false,
+    "b5_regime": true
+   },
+   "bars_passed": 3,
+   "net_rr": 1.40119797,
+   "rsi_1h": 52.3622588,
+   "rel_vol": 0.42033082,
+   "stop": 0.13238784,
+   "target": 0.1361,
+   "stop_atr_mult": 2.51805812,
+   "chg24h_pct": 2.60736196,
+   "gate_prelim": "PARTIAL",
+   "gate": {
+    "SCOUT": {
+     "s": "PASS",
+     "note": "data 18s old"
+    },
+    "ANALYST": {
+     "s": "DISCARD",
+     "note": "3/5 bars"
+    },
+    "SKEPTIC": {
+     "s": "HOLD",
+     "note": "HOLD_FOR_DATA"
+    },
+    "RISK": {
+     "s": "DISCARD",
+     "note": "net R:R 1.40 < 1.8"
+    },
+    "EXECUTOR": {
+     "s": "WAITING",
+     "note": "needs upstream PASS"
+    },
+    "LOGGER": {
+     "s": "PASS",
+     "note": "tick logged"
+    }
+   },
+   "blocker": "B2 Volume (rel vol 0.42<0.8); B4 R:R (net R:R 1.40<1.8)"
+  },
+  {
+   "coin": "AR",
+   "price": 2.143,
+   "side": "long",
+   "bars": {
+    "b1_momentum": true,
+    "b2_volume": false,
+    "b3_stop": true,
+    "b4_rr": false,
+    "b5_regime": true
+   },
+   "bars_passed": 3,
+   "net_rr": 1.38871882,
+   "rsi_1h": 52.97442816,
+   "rel_vol": 0.29477805,
+   "stop": 2.08907909,
+   "target": 2.223,
+   "stop_atr_mult": 2.75043153,
+   "chg24h_pct": 10.01026694,
+   "gate_prelim": "PARTIAL",
+   "gate": {
+    "SCOUT": {
+     "s": "PASS",
+     "note": "data 18s old"
+    },
+    "ANALYST": {
+     "s": "DISCARD",
+     "note": "3/5 bars"
+    },
+    "SKEPTIC": {
+     "s": "HOLD",
+     "note": "HOLD_FOR_DATA"
+    },
+    "RISK": {
+     "s": "DISCARD",
+     "note": "net R:R 1.39 < 1.8"
+    },
+    "EXECUTOR": {
+     "s": "WAITING",
+     "note": "needs upstream PASS"
+    },
+    "LOGGER": {
+     "s": "PASS",
+     "note": "tick logged"
+    }
+   },
+   "blocker": "B2 Volume (rel vol 0.29<0.8); B4 R:R (net R:R 1.39<1.8)"
+  },
+  {
+   "coin": "TAO",
+   "price": 178.75,
+   "side": "long",
+   "bars": {
+    "b1_momentum": true,
+    "b2_volume": false,
+    "b3_stop": true,
+    "b4_rr": false,
+    "b5_regime": true
+   },
+   "bars_passed": 3,
+   "net_rr": 1.22947359,
+   "rsi_1h": 57.59968252,
+   "rel_vol": 0.73583275,
+   "stop": 175.67430839,
+   "target": 182.93,
+   "stop_atr_mult": 2.50370099,
+   "chg24h_pct": 9.20698925,
+   "gate_prelim": "PARTIAL",
+   "gate": {
+    "SCOUT": {
+     "s": "PASS",
+     "note": "data 18s old"
+    },
+    "ANALYST": {
+     "s": "DISCARD",
+     "note": "3/5 bars"
+    },
+    "SKEPTIC": {
+     "s": "HOLD",
+     "note": "HOLD_FOR_DATA"
+    },
+    "RISK": {
+     "s": "DISCARD",
+     "note": "net R:R 1.23 < 1.8"
+    },
+    "EXECUTOR": {
+     "s": "WAITING",
+     "note": "needs upstream PASS"
+    },
+    "LOGGER": {
+     "s": "PASS",
+     "note": "tick logged"
+    }
+   },
+   "blocker": "B2 Volume (rel vol 0.74<0.8); B4 R:R (net R:R 1.23<1.8)"
+  },
+  {
+   "coin": "WIF",
+   "price": 0.1196,
+   "side": "long",
+   "bars": {
+    "b1_momentum": true,
+    "b2_volume": false,
+    "b3_stop": true,
+    "b4_rr": false,
+    "b5_regime": true
+   },
+   "bars_passed": 3,
+   "net_rr": 1.15699528,
+   "rsi_1h": 52.49911982,
+   "rel_vol": 0.27768287,
+   "stop": 0.11757577,
+   "target": 0.1222,
+   "stop_atr_mult": 3.2588677,
+   "chg24h_pct": 4.09051349,
+   "gate_prelim": "PARTIAL",
+   "gate": {
+    "SCOUT": {
+     "s": "PASS",
+     "note": "data 18s old"
+    },
+    "ANALYST": {
+     "s": "DISCARD",
+     "note": "3/5 bars"
+    },
+    "SKEPTIC": {
+     "s": "HOLD",
+     "note": "HOLD_FOR_DATA"
+    },
+    "RISK": {
+     "s": "DISCARD",
+     "note": "net R:R 1.16 < 1.8"
+    },
+    "EXECUTOR": {
+     "s": "WAITING",
+     "note": "needs upstream PASS"
+    },
+    "LOGGER": {
+     "s": "PASS",
+     "note": "tick logged"
+    }
+   },
+   "blocker": "B2 Volume (rel vol 0.28<0.8); B4 R:R (net R:R 1.16<1.8)"
+  },
+  {
+   "coin": "AVAX",
+   "price": 6.143,
+   "side": "long",
+   "bars": {
+    "b1_momentum": true,
+    "b2_volume": false,
+    "b3_stop": true,
+    "b4_rr": false,
+    "b5_regime": true
+   },
+   "bars_passed": 3,
+   "net_rr": 0.9778382,
+   "rsi_1h": 53.56035235,
+   "rel_vol": 0.41001275,
+   "stop": 6.08383874,
+   "target": 6.213,
+   "stop_atr_mult": 2.84342999,
+   "chg24h_pct": 1.95850622,
+   "gate_prelim": "PARTIAL",
+   "gate": {
+    "SCOUT": {
+     "s": "PASS",
+     "note": "data 18s old"
+    },
+    "ANALYST": {
+     "s": "DISCARD",
+     "note": "3/5 bars"
+    },
+    "SKEPTIC": {
+     "s": "HOLD",
+     "note": "HOLD_FOR_DATA"
+    },
+    "RISK": {
+     "s": "DISCARD",
+     "note": "net R:R 0.98 < 1.8"
+    },
+    "EXECUTOR": {
+     "s": "WAITING",
+     "note": "needs upstream PASS"
+    },
+    "LOGGER": {
+     "s": "PASS",
+     "note": "tick logged"
+    }
+   },
+   "blocker": "B2 Volume (rel vol 0.41<0.8); B4 R:R (net R:R 0.98<1.8)"
+  },
+  {
+   "coin": "ETH",
+   "price": 1562.81,
+   "side": "long",
+   "bars": {
+    "b1_momentum": true,
+    "b2_volume": false,
+    "b3_stop": true,
+    "b4_rr": false,
+    "b5_regime": true
+   },
+   "bars_passed": 3,
+   "net_rr": 0.94778569,
+   "rsi_1h": 56.10623551,
+   "rel_vol": 0.35508157,
+   "stop": 1537.81913829,
+   "target": 1589.54,
+   "stop_atr_mult": 3.49312047,
+   "chg24h_pct": 3.8205009,
+   "gate_prelim": "PARTIAL",
+   "gate": {
+    "SCOUT": {
+     "s": "PASS",
+     "note": "data 18s old"
+    },
+    "ANALYST": {
+     "s": "DISCARD",
+     "note": "3/5 bars"
+    },
+    "SKEPTIC": {
+     "s": "HOLD",
+     "note": "HOLD_FOR_DATA"
+    },
+    "RISK": {
+     "s": "DISCARD",
+     "note": "net R:R 0.95 < 1.8"
+    },
+    "EXECUTOR": {
+     "s": "WAITING",
+     "note": "needs upstream PASS"
+    },
+    "LOGGER": {
+     "s": "PASS",
+     "note": "tick logged"
+    }
+   },
+   "blocker": "B2 Volume (rel vol 0.36<0.8); B4 R:R (net R:R 0.95<1.8)"
+  },
+  {
+   "coin": "DOGE",
+   "price": 0.05001,
+   "side": "long",
+   "bars": {
+    "b1_momentum": true,
+    "b2_volume": false,
+    "b3_stop": true,
+    "b4_rr": false,
+    "b5_regime": true
+   },
+   "bars_passed": 3,
+   "net_rr": 0.83742555,
+   "rsi_1h": 55.76737565,
+   "rel_vol": 0.27937091,
+   "stop": 0.04942713,
+   "target": 0.05059,
+   "stop_atr_mult": 2.71923582,
+   "chg24h_pct": 4.7549225,
+   "gate_prelim": "PARTIAL",
+   "gate": {
+    "SCOUT": {
+     "s": "PASS",
+     "note": "data 18s old"
+    },
+    "ANALYST": {
+     "s": "DISCARD",
+     "note": "3/5 bars"
+    },
+    "SKEPTIC": {
+     "s": "HOLD",
+     "note": "HOLD_FOR_DATA"
+    },
+    "RISK": {
+     "s": "DISCARD",
+     "note": "net R:R 0.84 < 1.8"
+    },
+    "EXECUTOR": {
+     "s": "WAITING",
+     "note": "needs upstream PASS"
+    },
+    "LOGGER": {
+     "s": "PASS",
+     "note": "tick logged"
+    }
+   },
+   "blocker": "B2 Volume (rel vol 0.28<0.8); B4 R:R (net R:R 0.84<1.8)"
+  },
+  {
+   "coin": "XRP",
+   "price": 0.7949,
+   "side": "long",
+   "bars": {
+    "b1_momentum": true,
+    "b2_volume": false,
+    "b3_stop": true,
+    "b4_rr": false,
+    "b5_regime": true
+   },
+   "bars_passed": 3,
+   "net_rr": 0.76777993,
+   "rsi_1h": 52.76080701,
+   "rel_vol": 0.32934169,
+   "stop": 0.78670131,
+   "target": 0.8026,
+   "stop_atr_mult": 2.73886505,
+   "chg24h_pct": 3.19356095,
+   "gate_prelim": "PARTIAL",
+   "gate": {
+    "SCOUT": {
+     "s": "PASS",
+     "note": "data 18s old"
+    },
+    "ANALYST": {
+     "s": "DISCARD",
+     "note": "3/5 bars"
+    },
+    "SKEPTIC": {
+     "s": "HOLD",
+     "note": "HOLD_FOR_DATA"
+    },
+    "RISK": {
+     "s": "DISCARD",
+     "note": "net R:R 0.77 < 1.8"
+    },
+    "EXECUTOR": {
+     "s": "WAITING",
+     "note": "needs upstream PASS"
+    },
+    "LOGGER": {
+     "s": "PASS",
+     "note": "tick logged"
+    }
+   },
+   "blocker": "B2 Volume (rel vol 0.33<0.8); B4 R:R (net R:R 0.77<1.8)"
+  },
+  {
+   "coin": "NFLX",
+   "price": 61.68,
+   "side": "long",
+   "bars": {
+    "b1_momentum": true,
+    "b2_volume": false,
+    "b3_stop": true,
+    "b4_rr": false,
+    "b5_regime": true
+   },
+   "bars_passed": 3,
+   "net_rr": 0.71956719,
+   "rsi_1h": 56.02816609,
+   "rel_vol": 0.6345733,
+   "stop": 61.60504231,
+   "target": 61.84,
+   "stop_atr_mult": 3.02389518,
+   "chg24h_pct": 0.45602606,
+   "gate_prelim": "PARTIAL",
+   "gate": {
+    "SCOUT": {
+     "s": "PASS",
+     "note": "data 18s old"
+    },
+    "ANALYST": {
+     "s": "DISCARD",
+     "note": "3/5 bars"
+    },
+    "SKEPTIC": {
+     "s": "HOLD",
+     "note": "HOLD_FOR_DATA"
+    },
+    "RISK": {
+     "s": "DISCARD",
+     "note": "net R:R 0.72 < 1.8"
+    },
+    "EXECUTOR": {
+     "s": "WAITING",
+     "note": "needs upstream PASS"
+    },
+    "LOGGER": {
+     "s": "PASS",
+     "note": "tick logged"
+    }
+   },
+   "blocker": "B2 Volume (rel vol 0.63<0.8); B4 R:R (net R:R 0.72<1.8)"
+  },
+  {
+   "coin": "XAG",
+   "price": 43.01,
+   "side": "long",
+   "bars": {
+    "b1_momentum": true,
+    "b2_volume": false,
+    "b3_stop": true,
+    "b4_rr": false,
+    "b5_regime": true
+   },
+   "bars_passed": 3,
+   "net_rr": 0.61413612,
+   "rsi_1h": 50.93960982,
+   "rel_vol": 0.06370557,
+   "stop": 42.97649602,
+   "target": 43.1,
+   "stop_atr_mult": 1.91233731,
+   "chg24h_pct": 0.0,
+   "gate_prelim": "PARTIAL",
+   "gate": {
+    "SCOUT": {
+     "s": "PASS",
+     "note": "data 18s old"
+    },
+    "ANALYST": {
+     "s": "DISCARD",
+     "note": "3/5 bars"
+    },
+    "SKEPTIC": {
+     "s": "HOLD",
+     "note": "HOLD_FOR_DATA"
+    },
+    "RISK": {
+     "s": "DISCARD",
+     "note": "net R:R 0.61 < 1.8"
+    },
+    "EXECUTOR": {
+     "s": "WAITING",
+     "note": "needs upstream PASS"
+    },
+    "LOGGER": {
+     "s": "PASS",
+     "note": "tick logged"
+    }
+   },
+   "blocker": "B2 Volume (rel vol 0.06<0.8); B4 R:R (net R:R 0.61<1.8)"
+  },
+  {
+   "coin": "HOOD",
+   "price": 74.94,
+   "side": "long",
+   "bars": {
+    "b1_momentum": true,
+    "b2_volume": true,
+    "b3_stop": false,
+    "b4_rr": false,
+    "b5_regime": true
+   },
+   "bars_passed": 3,
+   "net_rr": 0.60595495,
+   "rsi_1h": 59.87229108,
+   "rel_vol": 0.97652143,
+   "stop": 74.49500036,
+   "target": 75.33,
+   "stop_atr_mult": 3.56004851,
+   "chg24h_pct": 1.68249661,
+   "gate_prelim": "PARTIAL",
+   "gate": {
+    "SCOUT": {
+     "s": "PASS",
+     "note": "data 18s old"
+    },
+    "ANALYST": {
+     "s": "DISCARD",
+     "note": "3/5 bars"
+    },
+    "SKEPTIC": {
+     "s": "HOLD",
+     "note": "HOLD_FOR_DATA"
+    },
+    "RISK": {
+     "s": "DISCARD",
+     "note": "net R:R 0.61 < 1.8"
+    },
+    "EXECUTOR": {
+     "s": "WAITING",
+     "note": "needs upstream PASS"
+    },
+    "LOGGER": {
+     "s": "PASS",
+     "note": "tick logged"
+    }
+   },
+   "blocker": "B3 Stop (stop 3.56 ATR); B4 R:R (net R:R 0.61<1.8)"
+  },
+  {
+   "coin": "META",
+   "price": 715.73,
+   "side": "long",
+   "bars": {
+    "b1_momentum": true,
+    "b2_volume": false,
+    "b3_stop": true,
+    "b4_rr": false,
+    "b5_regime": true
+   },
+   "bars_passed": 3,
+   "net_rr": 0.60162521,
+   "rsi_1h": 61.71627818,
+   "rel_vol": 0.1076915,
+   "stop": 714.84295473,
+   "target": 717.41,
+   "stop_atr_mult": 2.6461085,
+   "chg24h_pct": 0.200196,
+   "gate_prelim": "PARTIAL",
+   "gate": {
+    "SCOUT": {
+     "s": "PASS",
+     "note": "data 18s old"
+    },
+    "ANALYST": {
+     "s": "DISCARD",
+     "note": "3/5 bars"
+    },
+    "SKEPTIC": {
+     "s": "HOLD",
+     "note": "HOLD_FOR_DATA"
+    },
+    "RISK": {
+     "s": "DISCARD",
+     "note": "net R:R 0.60 < 1.8"
+    },
+    "EXECUTOR": {
+     "s": "WAITING",
+     "note": "needs upstream PASS"
+    },
+    "LOGGER": {
+     "s": "PASS",
+     "note": "tick logged"
+    }
+   },
+   "blocker": "B2 Volume (rel vol 0.11<0.8); B4 R:R (net R:R 0.60<1.8)"
+  },
+  {
+   "coin": "OPENAI",
+   "price": 139.25,
+   "side": "long",
+   "bars": {
+    "b1_momentum": true,
+    "b2_volume": false,
+    "b3_stop": true,
+    "b4_rr": false,
+    "b5_regime": true
+   },
+   "bars_passed": 3,
+   "net_rr": 0.53729338,
+   "rsi_1h": 62.03823252,
+   "rel_vol": 0.1538138,
+   "stop": 138.42004021,
+   "target": 139.91,
+   "stop_atr_mult": 2.37267676,
+   "chg24h_pct": 4.07324365,
+   "gate_prelim": "PARTIAL",
+   "gate": {
+    "SCOUT": {
+     "s": "PASS",
+     "note": "data 18s old"
+    },
+    "ANALYST": {
+     "s": "DISCARD",
+     "note": "3/5 bars"
+    },
+    "SKEPTIC": {
+     "s": "HOLD",
+     "note": "HOLD_FOR_DATA"
+    },
+    "RISK": {
+     "s": "DISCARD",
+     "note": "net R:R 0.54 < 1.8"
+    },
+    "EXECUTOR": {
+     "s": "WAITING",
+     "note": "needs upstream PASS"
+    },
+    "LOGGER": {
+     "s": "PASS",
+     "note": "tick logged"
+    }
+   },
+   "blocker": "B2 Volume (rel vol 0.15<0.8); B4 R:R (net R:R 0.54<1.8)"
+  },
+  {
+   "coin": "DOT",
+   "price": 0.5957,
+   "side": "long",
+   "bars": {
+    "b1_momentum": true,
+    "b2_volume": false,
+    "b3_stop": true,
+    "b4_rr": false,
+    "b5_regime": true
+   },
+   "bars_passed": 3,
+   "net_rr": 0.51667801,
+   "rsi_1h": 52.48486211,
+   "rel_vol": 0.3809134,
+   "stop": 0.5871908,
+   "target": 0.601,
+   "stop_atr_mult": 3.34220334,
+   "chg24h_pct": 1.81165613,
+   "gate_prelim": "PARTIAL",
+   "gate": {
+    "SCOUT": {
+     "s": "PASS",
+     "note": "data 18s old"
+    },
+    "ANALYST": {
+     "s": "DISCARD",
+     "note": "3/5 bars"
+    },
+    "SKEPTIC": {
+     "s": "HOLD",
+     "note": "HOLD_FOR_DATA"
+    },
+    "RISK": {
+     "s": "DISCARD",
+     "note": "net R:R 0.52 < 1.8"
+    },
+    "EXECUTOR": {
+     "s": "WAITING",
+     "note": "needs upstream PASS"
+    },
+    "LOGGER": {
+     "s": "PASS",
+     "note": "tick logged"
+    }
+   },
+   "blocker": "B2 Volume (rel vol 0.38<0.8); B4 R:R (net R:R 0.52<1.8)"
+  },
+  {
+   "coin": "NEAR",
+   "price": 2.424,
+   "side": "long",
+   "bars": {
+    "b1_momentum": true,
+    "b2_volume": true,
+    "b3_stop": false,
+    "b4_rr": false,
+    "b5_regime": true
+   },
+   "bars_passed": 3,
+   "net_rr": 0.50337342,
+   "rsi_1h": 52.35753514,
+   "rel_vol": 1.17947859,
+   "stop": 2.35376224,
+   "target": 2.463,
+   "stop_atr_mult": 4.33866023,
+   "chg24h_pct": 3.32480818,
+   "gate_prelim": "PARTIAL",
+   "gate": {
+    "SCOUT": {
+     "s": "PASS",
+     "note": "data 18s old"
+    },
+    "ANALYST": {
+     "s": "DISCARD",
+     "note": "3/5 bars"
+    },
+    "SKEPTIC": {
+     "s": "HOLD",
+     "note": "HOLD_FOR_DATA"
+    },
+    "RISK": {
+     "s": "DISCARD",
+     "note": "net R:R 0.50 < 1.8"
+    },
+    "EXECUTOR": {
+     "s": "WAITING",
+     "note": "needs upstream PASS"
+    },
+    "LOGGER": {
+     "s": "PASS",
+     "note": "tick logged"
+    }
+   },
+   "blocker": "B3 Stop (stop 4.34 ATR); B4 R:R (net R:R 0.50<1.8)"
+  },
+  {
+   "coin": "AAPL",
+   "price": 340.8,
+   "side": "long",
+   "bars": {
+    "b1_momentum": true,
+    "b2_volume": false,
+    "b3_stop": true,
+    "b4_rr": false,
+    "b5_regime": true
+   },
+   "bars_passed": 3,
+   "net_rr": 0.47910676,
+   "rsi_1h": 67.60805189,
+   "rel_vol": 0.08804696,
+   "stop": 340.39107149,
+   "target": 341.5,
+   "stop_atr_mult": 2.8271658,
+   "chg24h_pct": 0.74792326,
+   "gate_prelim": "PARTIAL",
+   "gate": {
+    "SCOUT": {
+     "s": "PASS",
+     "note": "data 18s old"
+    },
+    "ANALYST": {
+     "s": "DISCARD",
+     "note": "3/5 bars"
+    },
+    "SKEPTIC": {
+     "s": "HOLD",
+     "note": "HOLD_FOR_DATA"
+    },
+    "RISK": {
+     "s": "DISCARD",
+     "note": "net R:R 0.48 < 1.8"
+    },
+    "EXECUTOR": {
+     "s": "WAITING",
+     "note": "needs upstream PASS"
+    },
+    "LOGGER": {
+     "s": "PASS",
+     "note": "tick logged"
+    }
+   },
+   "blocker": "B2 Volume (rel vol 0.09<0.8); B4 R:R (net R:R 0.48<1.8)"
+  },
+  {
+   "coin": "BNB",
+   "price": 454.92,
+   "side": "long",
+   "bars": {
+    "b1_momentum": true,
+    "b2_volume": false,
+    "b3_stop": true,
+    "b4_rr": false,
+    "b5_regime": true
+   },
+   "bars_passed": 3,
+   "net_rr": 0.46752035,
+   "rsi_1h": 56.05280754,
+   "rel_vol": 0.38912231,
+   "stop": 450.80810272,
+   "target": 457.51,
+   "stop_atr_mult": 3.02459616,
+   "chg24h_pct": 2.56572124,
+   "gate_prelim": "PARTIAL",
+   "gate": {
+    "SCOUT": {
+     "s": "PASS",
+     "note": "data 18s old"
+    },
+    "ANALYST": {
+     "s": "DISCARD",
+     "note": "3/5 bars"
+    },
+    "SKEPTIC": {
+     "s": "HOLD",
+     "note": "HOLD_FOR_DATA"
+    },
+    "RISK": {
+     "s": "DISCARD",
+     "note": "net R:R 0.47 < 1.8"
+    },
+    "EXECUTOR": {
+     "s": "WAITING",
+     "note": "needs upstream PASS"
+    },
+    "LOGGER": {
+     "s": "PASS",
+     "note": "tick logged"
+    }
+   },
+   "blocker": "B2 Volume (rel vol 0.39<0.8); B4 R:R (net R:R 0.47<1.8)"
+  },
+  {
+   "coin": "ZEC",
+   "price": 686.26,
+   "side": "long",
+   "bars": {
+    "b1_momentum": true,
+    "b2_volume": true,
+    "b3_stop": false,
+    "b4_rr": false,
+    "b5_regime": true
+   },
+   "bars_passed": 3,
+   "net_rr": 0.4138865,
+   "rsi_1h": 56.88676742,
+   "rel_vol": 1.56816932,
+   "stop": 668.62302402,
+   "target": 694.53,
+   "stop_atr_mult": 3.97687795,
+   "chg24h_pct": 2.85054853,
+   "gate_prelim": "PARTIAL",
+   "gate": {
+    "SCOUT": {
+     "s": "PASS",
+     "note": "data 18s old"
+    },
+    "ANALYST": {
+     "s": "DISCARD",
+     "note": "3/5 bars"
+    },
+    "SKEPTIC": {
+     "s": "HOLD",
+     "note": "HOLD_FOR_DATA"
+    },
+    "RISK": {
+     "s": "DISCARD",
+     "note": "net R:R 0.41 < 1.8"
+    },
+    "EXECUTOR": {
+     "s": "WAITING",
+     "note": "needs upstream PASS"
+    },
+    "LOGGER": {
+     "s": "PASS",
+     "note": "tick logged"
+    }
+   },
+   "blocker": "B3 Stop (stop 3.98 ATR); B4 R:R (net R:R 0.41<1.8)"
+  },
+  {
+   "coin": "BTC",
+   "price": 47233.1,
+   "side": "long",
+   "bars": {
+    "b1_momentum": true,
+    "b2_volume": false,
+    "b3_stop": true,
+    "b4_rr": false,
+    "b5_regime": true
+   },
+   "bars_passed": 3,
+   "net_rr": 0.37598807,
+   "rsi_1h": 58.53851391,
+   "rel_vol": 0.45144277,
+   "stop": 46775.88385265,
+   "target": 47470.0,
+   "stop_atr_mult": 2.87411384,
+   "chg24h_pct": 3.25393598,
+   "gate_prelim": "PARTIAL",
+   "gate": {
+    "SCOUT": {
+     "s": "PASS",
+     "note": "data 18s old"
+    },
+    "ANALYST": {
+     "s": "DISCARD",
+     "note": "3/5 bars"
+    },
+    "SKEPTIC": {
+     "s": "HOLD",
+     "note": "HOLD_FOR_DATA"
+    },
+    "RISK": {
+     "s": "DISCARD",
+     "note": "net R:R 0.38 < 1.8"
+    },
+    "EXECUTOR": {
+     "s": "WAITING",
+     "note": "needs upstream PASS"
+    },
+    "LOGGER": {
+     "s": "PASS",
+     "note": "tick logged"
+    }
+   },
+   "blocker": "B2 Volume (rel vol 0.45<0.8); B4 R:R (net R:R 0.38<1.8)"
+  },
+  {
+   "coin": "MSTR",
+   "price": 62.44,
+   "side": "long",
+   "bars": {
+    "b1_momentum": true,
+    "b2_volume": false,
+    "b3_stop": true,
+    "b4_rr": false,
+    "b5_regime": true
+   },
+   "bars_passed": 3,
+   "net_rr": 0.35356909,
+   "rsi_1h": 63.53965068,
+   "rel_vol": 0.30021617,
+   "stop": 61.71741662,
+   "target": 62.78,
+   "stop_atr_mult": 3.39373395,
+   "chg24h_pct": 5.01177262,
+   "gate_prelim": "PARTIAL",
+   "gate": {
+    "SCOUT": {
+     "s": "PASS",
+     "note": "data 18s old"
+    },
+    "ANALYST": {
+     "s": "DISCARD",
+     "note": "3/5 bars"
+    },
+    "SKEPTIC": {
+     "s": "HOLD",
+     "note": "HOLD_FOR_DATA"
+    },
+    "RISK": {
+     "s": "DISCARD",
+     "note": "net R:R 0.35 < 1.8"
+    },
+    "EXECUTOR": {
+     "s": "WAITING",
+     "note": "needs upstream PASS"
+    },
+    "LOGGER": {
+     "s": "PASS",
+     "note": "tick logged"
+    }
+   },
+   "blocker": "B2 Volume (rel vol 0.30<0.8); B4 R:R (net R:R 0.35<1.8)"
+  },
+  {
+   "coin": "BZ",
+   "price": 88.22,
+   "side": "long",
+   "bars": {
+    "b1_momentum": true,
+    "b2_volume": false,
+    "b3_stop": true,
+    "b4_rr": false,
+    "b5_regime": true
+   },
+   "bars_passed": 3,
+   "net_rr": 0.34137788,
+   "rsi_1h": 60.77330063,
+   "rel_vol": 0.75974429,
+   "stop": 88.18583363,
+   "target": 88.35,
+   "stop_atr_mult": 1.64010191,
+   "chg24h_pct": 0.0,
+   "gate_prelim": "PARTIAL",
+   "gate": {
+    "SCOUT": {
+     "s": "PASS",
+     "note": "data 18s old"
+    },
+    "ANALYST": {
+     "s": "DISCARD",
+     "note": "3/5 bars"
+    },
+    "SKEPTIC": {
+     "s": "HOLD",
+     "note": "HOLD_FOR_DATA"
+    },
+    "RISK": {
+     "s": "DISCARD",
+     "note": "net R:R 0.34 < 1.8"
+    },
+    "EXECUTOR": {
+     "s": "WAITING",
+     "note": "needs upstream PASS"
+    },
+    "LOGGER": {
+     "s": "PASS",
+     "note": "tick logged"
+    }
+   },
+   "blocker": "B2 Volume (rel vol 0.76<0.8); B4 R:R (net R:R 0.34<1.8)"
+  },
+  {
+   "coin": "VET",
+   "price": 0.004489,
+   "side": "long",
+   "bars": {
+    "b1_momentum": true,
+    "b2_volume": false,
+    "b3_stop": true,
+    "b4_rr": false,
+    "b5_regime": true
+   },
+   "bars_passed": 3,
+   "net_rr": 0.19070067,
+   "rsi_1h": 64.19831695,
+   "rel_vol": 0.49895355,
+   "stop": 0.00436496,
+   "target": 0.004518,
+   "stop_atr_mult": 3.08475742,
+   "chg24h_pct": 10.78479763,
+   "gate_prelim": "PARTIAL",
+   "gate": {
+    "SCOUT": {
+     "s": "PASS",
+     "note": "data 18s old"
+    },
+    "ANALYST": {
+     "s": "DISCARD",
+     "note": "3/5 bars"
+    },
+    "SKEPTIC": {
+     "s": "HOLD",
+     "note": "HOLD_FOR_DATA"
+    },
+    "RISK": {
+     "s": "DISCARD",
+     "note": "net R:R 0.19 < 1.8"
+    },
+    "EXECUTOR": {
+     "s": "WAITING",
+     "note": "needs upstream PASS"
+    },
+    "LOGGER": {
+     "s": "PASS",
+     "note": "tick logged"
+    }
+   },
+   "blocker": "B2 Volume (rel vol 0.50<0.8); B4 R:R (net R:R 0.19<1.8)"
+  },
+  {
+   "coin": "SPY",
+   "price": 729.77,
+   "side": "long",
+   "bars": {
+    "b1_momentum": true,
+    "b2_volume": false,
+    "b3_stop": true,
+    "b4_rr": false,
+    "b5_regime": true
+   },
+   "bars_passed": 3,
+   "net_rr": 0.17737559,
+   "rsi_1h": 64.94781301,
+   "rel_vol": 0.51842283,
+   "stop": 729.20178984,
+   "target": 730.73,
+   "stop_atr_mult": 2.97413156,
+   "chg24h_pct": 0.19496121,
+   "gate_prelim": "PARTIAL",
+   "gate": {
+    "SCOUT": {
+     "s": "PASS",
+     "note": "data 18s old"
+    },
+    "ANALYST": {
+     "s": "DISCARD",
+     "note": "3/5 bars"
+    },
+    "SKEPTIC": {
+     "s": "HOLD",
+     "note": "HOLD_FOR_DATA"
+    },
+    "RISK": {
+     "s": "DISCARD",
+     "note": "net R:R 0.18 < 1.8"
+    },
+    "EXECUTOR": {
+     "s": "WAITING",
+     "note": "needs upstream PASS"
+    },
+    "LOGGER": {
+     "s": "PASS",
+     "note": "tick logged"
+    }
+   },
+   "blocker": "B2 Volume (rel vol 0.52<0.8); B4 R:R (net R:R 0.18<1.8)"
+  },
+  {
+   "coin": "XMR",
+   "price": 379.26,
+   "side": "long",
+   "bars": {
+    "b1_momentum": true,
+    "b2_volume": false,
+    "b3_stop": true,
+    "b4_rr": false,
+    "b5_regime": true
+   },
+   "bars_passed": 3,
+   "net_rr": 0.13741563,
+   "rsi_1h": 61.13963362,
+   "rel_vol": 0.68402283,
+   "stop": 369.22748917,
+   "target": 381.07,
+   "stop_atr_mult": 3.22324058,
+   "chg24h_pct": 3.6937799,
+   "gate_prelim": "PARTIAL",
+   "gate": {
+    "SCOUT": {
+     "s": "PASS",
+     "note": "data 18s old"
+    },
+    "ANALYST": {
+     "s": "DISCARD",
+     "note": "3/5 bars"
+    },
+    "SKEPTIC": {
+     "s": "HOLD",
+     "note": "HOLD_FOR_DATA"
+    },
+    "RISK": {
+     "s": "DISCARD",
+     "note": "net R:R 0.14 < 1.8"
+    },
+    "EXECUTOR": {
+     "s": "WAITING",
+     "note": "needs upstream PASS"
+    },
+    "LOGGER": {
+     "s": "PASS",
+     "note": "tick logged"
+    }
+   },
+   "blocker": "B2 Volume (rel vol 0.68<0.8); B4 R:R (net R:R 0.14<1.8)"
+  },
+  {
+   "coin": "XPT",
+   "price": 1330.3,
+   "side": "long",
+   "bars": {
+    "b1_momentum": true,
+    "b2_volume": false,
+    "b3_stop": true,
+    "b4_rr": false,
+    "b5_regime": true
+   },
+   "bars_passed": 3,
+   "net_rr": 0.09908077,
+   "rsi_1h": 55.51874252,
+   "rel_vol": 0.03742815,
+   "stop": 1328.90827824,
+   "target": 1331.9,
+   "stop_atr_mult": 3.03465994,
+   "chg24h_pct": 0.1128838,
+   "gate_prelim": "PARTIAL",
+   "gate": {
+    "SCOUT": {
+     "s": "PASS",
+     "note": "data 18s old"
+    },
+    "ANALYST": {
+     "s": "DISCARD",
+     "note": "3/5 bars"
+    },
+    "SKEPTIC": {
+     "s": "HOLD",
+     "note": "HOLD_FOR_DATA"
+    },
+    "RISK": {
+     "s": "DISCARD",
+     "note": "net R:R 0.10 < 1.8"
+    },
+    "EXECUTOR": {
+     "s": "WAITING",
+     "note": "needs upstream PASS"
+    },
+    "LOGGER": {
+     "s": "PASS",
+     "note": "tick logged"
+    }
+   },
+   "blocker": "B2 Volume (rel vol 0.04<0.8); B4 R:R (net R:R 0.10<1.8)"
+  },
+  {
+   "coin": "UNI",
+   "price": 4.515,
+   "side": "long",
+   "bars": {
+    "b1_momentum": true,
+    "b2_volume": false,
+    "b3_stop": true,
+    "b4_rr": false,
+    "b5_regime": true
+   },
+   "bars_passed": 3,
+   "net_rr": -0.07734132,
+   "rsi_1h": 62.8768343,
+   "rel_vol": 0.64057353,
+   "stop": 4.43527801,
+   "target": 4.513,
+   "stop_atr_mult": 3.3766257,
+   "chg24h_pct": 4.39306358,
+   "gate_prelim": "PARTIAL",
+   "gate": {
+    "SCOUT": {
+     "s": "PASS",
+     "note": "data 18s old"
+    },
+    "ANALYST": {
+     "s": "DISCARD",
+     "note": "3/5 bars"
+    },
+    "SKEPTIC": {
+     "s": "HOLD",
+     "note": "HOLD_FOR_DATA"
+    },
+    "RISK": {
+     "s": "DISCARD",
+     "note": "net R:R -0.08 < 1.8"
+    },
+    "EXECUTOR": {
+     "s": "WAITING",
+     "note": "needs upstream PASS"
+    },
+    "LOGGER": {
+     "s": "PASS",
+     "note": "tick logged"
+    }
+   },
+   "blocker": "B2 Volume (rel vol 0.64<0.8); B4 R:R (net R:R -0.08<1.8)"
+  },
+  {
+   "coin": "PYTH",
+   "price": 0.04556,
+   "side": "long",
+   "bars": {
+    "b1_momentum": true,
+    "b2_volume": true,
+    "b3_stop": false,
+    "b4_rr": false,
+    "b5_regime": true
+   },
+   "bars_passed": 3,
+   "net_rr": -0.21796806,
+   "rsi_1h": 68.03120819,
+   "rel_vol": 1.50400475,
+   "stop": 0.04406607,
+   "target": 0.04527,
+   "stop_atr_mult": 3.5598772,
+   "chg24h_pct": 9.88904969,
+   "gate_prelim": "PARTIAL",
+   "gate": {
+    "SCOUT": {
+     "s": "PASS",
+     "note": "data 18s old"
+    },
+    "ANALYST": {
+     "s": "DISCARD",
+     "note": "3/5 bars"
+    },
+    "SKEPTIC": {
+     "s": "HOLD",
+     "note": "HOLD_FOR_DATA"
+    },
+    "RISK": {
+     "s": "DISCARD",
+     "note": "net R:R -0.22 < 1.8"
+    },
+    "EXECUTOR": {
+     "s": "WAITING",
+     "note": "needs upstream PASS"
+    },
+    "LOGGER": {
+     "s": "PASS",
+     "note": "tick logged"
+    }
+   },
+   "blocker": "B3 Stop (stop 3.56 ATR); B4 R:R (net R:R -0.22<1.8)"
+  },
+  {
+   "coin": "STX",
+   "price": 0.2036,
+   "side": "long",
+   "bars": {
+    "b1_momentum": true,
+    "b2_volume": true,
+    "b3_stop": false,
+    "b4_rr": false,
+    "b5_regime": true
+   },
+   "bars_passed": 3,
+   "net_rr": -0.10673004,
+   "rsi_1h": 63.7468243,
+   "rel_vol": 1.25331899,
+   "stop": 0.19814821,
+   "target": 0.2032,
+   "stop_atr_mult": 4.33042844,
+   "chg24h_pct": 4.03679101,
+   "gate_prelim": "PARTIAL",
+   "gate": {
+    "SCOUT": {
+     "s": "PASS",
+     "note": "data 18s old"
+    },
+    "ANALYST": {
+     "s": "DISCARD",
+     "note": "3/5 bars"
+    },
+    "SKEPTIC": {
+     "s": "HOLD",
+     "note": "HOLD_FOR_DATA"
+    },
+    "RISK": {
+     "s": "DISCARD",
+     "note": "net R:R -0.11 < 1.8"
+    },
+    "EXECUTOR": {
+     "s": "WAITING",
+     "note": "needs upstream PASS"
+    },
+    "LOGGER": {
+     "s": "PASS",
+     "note": "tick logged"
+    }
+   },
+   "blocker": "B3 Stop (stop 4.33 ATR); B4 R:R (net R:R -0.11<1.8)"
+  },
+  {
+   "coin": "PENDLE",
+   "price": 0.9694,
+   "side": "long",
+   "bars": {
+    "b1_momentum": true,
+    "b2_volume": true,
+    "b3_stop": false,
+    "b4_rr": false,
+    "b5_regime": true
+   },
+   "bars_passed": 3,
+   "net_rr": -0.3277185,
+   "rsi_1h": 62.23203631,
+   "rel_vol": 2.17914921,
+   "stop": 0.92835346,
+   "target": 0.9566,
+   "stop_atr_mult": 5.30818444,
+   "chg24h_pct": 7.18708536,
+   "gate_prelim": "PARTIAL",
+   "gate": {
+    "SCOUT": {
+     "s": "PASS",
+     "note": "data 18s old"
+    },
+    "ANALYST": {
+     "s": "DISCARD",
+     "note": "3/5 bars"
+    },
+    "SKEPTIC": {
+     "s": "HOLD",
+     "note": "HOLD_FOR_DATA"
+    },
+    "RISK": {
+     "s": "DISCARD",
+     "note": "net R:R -0.33 < 1.8"
+    },
+    "EXECUTOR": {
+     "s": "WAITING",
+     "note": "needs upstream PASS"
+    },
+    "LOGGER": {
+     "s": "PASS",
+     "note": "tick logged"
+    }
+   },
+   "blocker": "B3 Stop (stop 5.31 ATR); B4 R:R (net R:R -0.33<1.8)"
+  },
+  {
+   "coin": "ASTER",
+   "price": 0.4064,
+   "side": "long",
+   "bars": {
+    "b1_momentum": false,
+    "b2_volume": false,
+    "b3_stop": true,
+    "b4_rr": false,
+    "b5_regime": true
+   },
+   "bars_passed": 2,
+   "net_rr": 1.74034521,
+   "rsi_1h": 42.34198171,
+   "rel_vol": 0.45627139,
+   "stop": 0.40083425,
+   "target": 0.4172,
+   "stop_atr_mult": 3.04348409,
+   "chg24h_pct": 0.99403579,
+   "gate_prelim": "WEAK",
+   "gate": {
+    "SCOUT": {
+     "s": "PASS",
+     "note": "data 18s old"
+    },
+    "ANALYST": {
+     "s": "DISCARD",
+     "note": "2/5 bars"
+    },
+    "SKEPTIC": {
+     "s": "HOLD",
+     "note": "HOLD_FOR_DATA"
+    },
+    "RISK": {
+     "s": "DISCARD",
+     "note": "net R:R 1.74 < 1.8"
+    },
+    "EXECUTOR": {
+     "s": "WAITING",
+     "note": "needs upstream PASS"
+    },
+    "LOGGER": {
+     "s": "PASS",
+     "note": "tick logged"
+    }
+   },
+   "blocker": "B1 Momentum (1H RSI 42.3); B2 Volume (rel vol 0.46<0.8) +1"
+  },
+  {
+   "coin": "BRETT",
+   "price": 0.002718,
+   "side": "long",
+   "bars": {
+    "b1_momentum": true,
+    "b2_volume": false,
+    "b3_stop": false,
+    "b4_rr": false,
+    "b5_regime": true
+   },
+   "bars_passed": 2,
+   "net_rr": 1.6435169,
+   "rsi_1h": 50.61010966,
+   "rel_vol": 0.44960356,
+   "stop": 0.00266761,
+   "target": 0.002808,
+   "stop_atr_mult": 4.21867579,
+   "chg24h_pct": 4.53846154,
+   "gate_prelim": "WEAK",
+   "gate": {
+    "SCOUT": {
+     "s": "PASS",
+     "note": "data 18s old"
+    },
+    "ANALYST": {
+     "s": "DISCARD",
+     "note": "2/5 bars"
+    },
+    "SKEPTIC": {
+     "s": "HOLD",
+     "note": "HOLD_FOR_DATA"
+    },
+    "RISK": {
+     "s": "DISCARD",
+     "note": "net R:R 1.64 < 1.8"
+    },
+    "EXECUTOR": {
+     "s": "WAITING",
+     "note": "needs upstream PASS"
+    },
+    "LOGGER": {
+     "s": "PASS",
+     "note": "tick logged"
+    }
+   },
+   "blocker": "B2 Volume (rel vol 0.45<0.8); B3 Stop (stop 4.22 ATR) +1"
+  },
+  {
+   "coin": "LINK",
+   "price": 7.919,
+   "side": "long",
+   "bars": {
+    "b1_momentum": false,
+    "b2_volume": false,
+    "b3_stop": true,
+    "b4_rr": false,
+    "b5_regime": true
+   },
+   "bars_passed": 2,
+   "net_rr": 1.50407253,
+   "rsi_1h": 48.55132923,
+   "rel_vol": 0.553306,
+   "stop": 7.82314674,
+   "target": 8.083,
+   "stop_atr_mult": 3.27521147,
+   "chg24h_pct": 1.93075042,
+   "gate_prelim": "WEAK",
+   "gate": {
+    "SCOUT": {
+     "s": "PASS",
+     "note": "data 18s old"
+    },
+    "ANALYST": {
+     "s": "DISCARD",
+     "note": "2/5 bars"
+    },
+    "SKEPTIC": {
+     "s": "HOLD",
+     "note": "HOLD_FOR_DATA"
+    },
+    "RISK": {
+     "s": "DISCARD",
+     "note": "net R:R 1.50 < 1.8"
+    },
+    "EXECUTOR": {
+     "s": "WAITING",
+     "note": "needs upstream PASS"
+    },
+    "LOGGER": {
+     "s": "PASS",
+     "note": "tick logged"
+    }
+   },
+   "blocker": "B1 Momentum (1H RSI 48.6); B2 Volume (rel vol 0.55<0.8) +1"
+  },
+  {
+   "coin": "FLOKI",
+   "price": 1.62e-05,
+   "side": "long",
+   "bars": {
+    "b1_momentum": false,
+    "b2_volume": false,
+    "b3_stop": true,
+    "b4_rr": false,
+    "b5_regime": true
+   },
+   "bars_passed": 2,
+   "net_rr": 1.45173211,
+   "rsi_1h": 49.29825047,
+   "rel_vol": 0.21000352,
+   "stop": 1.589e-05,
+   "target": 1.669e-05,
+   "stop_atr_mult": 3.07573531,
+   "chg24h_pct": 4.44874275,
+   "gate_prelim": "WEAK",
+   "gate": {
+    "SCOUT": {
+     "s": "PASS",
+     "note": "data 18s old"
+    },
+    "ANALYST": {
+     "s": "DISCARD",
+     "note": "2/5 bars"
+    },
+    "SKEPTIC": {
+     "s": "HOLD",
+     "note": "HOLD_FOR_DATA"
+    },
+    "RISK": {
+     "s": "DISCARD",
+     "note": "net R:R 1.45 < 1.8"
+    },
+    "EXECUTOR": {
+     "s": "WAITING",
+     "note": "needs upstream PASS"
+    },
+    "LOGGER": {
+     "s": "PASS",
+     "note": "tick logged"
+    }
+   },
+   "blocker": "B1 Momentum (1H RSI 49.3); B2 Volume (rel vol 0.21<0.8) +1"
+  },
+  {
+   "coin": "ENS",
+   "price": 3.066,
+   "side": "long",
+   "bars": {
+    "b1_momentum": false,
+    "b2_volume": false,
+    "b3_stop": true,
+    "b4_rr": false,
+    "b5_regime": true
+   },
+   "bars_passed": 2,
+   "net_rr": 1.41113291,
+   "rsi_1h": 49.67759793,
+   "rel_vol": 0.39141792,
+   "stop": 3.01383803,
+   "target": 3.147,
+   "stop_atr_mult": 3.29933795,
+   "chg24h_pct": 2.3706177,
+   "gate_prelim": "WEAK",
+   "gate": {
+    "SCOUT": {
+     "s": "PASS",
+     "note": "data 18s old"
+    },
+    "ANALYST": {
+     "s": "DISCARD",
+     "note": "2/5 bars"
+    },
+    "SKEPTIC": {
+     "s": "HOLD",
+     "note": "HOLD_FOR_DATA"
+    },
+    "RISK": {
+     "s": "DISCARD",
+     "note": "net R:R 1.41 < 1.8"
+    },
+    "EXECUTOR": {
+     "s": "WAITING",
+     "note": "needs upstream PASS"
+    },
+    "LOGGER": {
+     "s": "PASS",
+     "note": "tick logged"
+    }
+   },
+   "blocker": "B1 Momentum (1H RSI 49.7); B2 Volume (rel vol 0.39<0.8) +1"
+  },
+  {
+   "coin": "JASMY",
+   "price": 0.002864,
+   "side": "long",
+   "bars": {
+    "b1_momentum": false,
+    "b2_volume": false,
+    "b3_stop": true,
+    "b4_rr": false,
+    "b5_regime": true
+   },
+   "bars_passed": 2,
+   "net_rr": 1.07406443,
+   "rsi_1h": 49.32453776,
+   "rel_vol": 0.20578776,
+   "stop": 0.00283694,
+   "target": 0.002899,
+   "stop_atr_mult": 2.63191518,
+   "chg24h_pct": 1.88545002,
+   "gate_prelim": "WEAK",
+   "gate": {
+    "SCOUT": {
+     "s": "PASS",
+     "note": "data 18s old"
+    },
+    "ANALYST": {
+     "s": "DISCARD",
+     "note": "2/5 bars"
+    },
+    "SKEPTIC": {
+     "s": "HOLD",
+     "note": "HOLD_FOR_DATA"
+    },
+    "RISK": {
+     "s": "DISCARD",
+     "note": "net R:R 1.07 < 1.8"
+    },
+    "EXECUTOR": {
+     "s": "WAITING",
+     "note": "needs upstream PASS"
+    },
+    "LOGGER": {
+     "s": "PASS",
+     "note": "tick logged"
+    }
+   },
+   "blocker": "B1 Momentum (1H RSI 49.3); B2 Volume (rel vol 0.21<0.8) +1"
+  },
+  {
+   "coin": "ARB",
+   "price": 0.10965,
+   "side": "long",
+   "bars": {
+    "b1_momentum": false,
+    "b2_volume": true,
+    "b3_stop": false,
+    "b4_rr": false,
+    "b5_regime": true
+   },
+   "bars_passed": 2,
+   "net_rr": 1.06363988,
+   "rsi_1h": 39.91807622,
+   "rel_vol": 0.9709925,
+   "stop": 0.10712685,
+   "target": 0.11256,
+   "stop_atr_mult": 3.78996367,
+   "chg24h_pct": 0.39370079,
+   "gate_prelim": "WEAK",
+   "gate": {
+    "SCOUT": {
+     "s": "PASS",
+     "note": "data 18s old"
+    },
+    "ANALYST": {
+     "s": "DISCARD",
+     "note": "2/5 bars"
+    },
+    "SKEPTIC": {
+     "s": "HOLD",
+     "note": "HOLD_FOR_DATA"
+    },
+    "RISK": {
+     "s": "DISCARD",
+     "note": "net R:R 1.06 < 1.8"
+    },
+    "EXECUTOR": {
+     "s": "WAITING",
+     "note": "needs upstream PASS"
+    },
+    "LOGGER": {
+     "s": "PASS",
+     "note": "tick logged"
+    }
+   },
+   "blocker": "B1 Momentum (1H RSI 39.9); B3 Stop (stop 3.79 ATR) +1"
+  },
+  {
+   "coin": "QQQ",
+   "price": 680.4,
+   "side": "long",
+   "bars": {
+    "b1_momentum": true,
+    "b2_volume": false,
+    "b3_stop": false,
+    "b4_rr": false,
+    "b5_regime": true
+   },
+   "bars_passed": 2,
+   "net_rr": 1.03856262,
+   "rsi_1h": 64.64313315,
+   "rel_vol": 0.49691526,
+   "stop": 679.41502136,
+   "target": 682.81,
+   "stop_atr_mult": 4.37976198,
+   "chg24h_pct": 0.32290883,
+   "gate_prelim": "WEAK",
+   "gate": {
+    "SCOUT": {
+     "s": "PASS",
+     "note": "data 18s old"
+    },
+    "ANALYST": {
+     "s": "DISCARD",
+     "note": "2/5 bars"
+    },
+    "SKEPTIC": {
+     "s": "HOLD",
+     "note": "HOLD_FOR_DATA"
+    },
+    "RISK": {
+     "s": "DISCARD",
+     "note": "net R:R 1.04 < 1.8"
+    },
+    "EXECUTOR": {
+     "s": "WAITING",
+     "note": "needs upstream PASS"
+    },
+    "LOGGER": {
+     "s": "PASS",
+     "note": "tick logged"
+    }
+   },
+   "blocker": "B2 Volume (rel vol 0.50<0.8); B3 Stop (stop 4.38 ATR) +1"
+  },
+  {
+   "coin": "VIRTUAL",
+   "price": 0.323,
+   "side": "long",
+   "bars": {
+    "b1_momentum": true,
+    "b2_volume": false,
+    "b3_stop": false,
+    "b4_rr": false,
+    "b5_regime": true
+   },
+   "bars_passed": 2,
+   "net_rr": 0.98131825,
+   "rsi_1h": 56.82735455,
+   "rel_vol": 0.65350643,
+   "stop": 0.31172941,
+   "target": 0.3347,
+   "stop_atr_mult": 3.95051388,
+   "chg24h_pct": 4.1599484,
+   "gate_prelim": "WEAK",
+   "gate": {
+    "SCOUT": {
+     "s": "PASS",
+     "note": "data 18s old"
+    },
+    "ANALYST": {
+     "s": "DISCARD",
+     "note": "2/5 bars"
+    },
+    "SKEPTIC": {
+     "s": "HOLD",
+     "note": "HOLD_FOR_DATA"
+    },
+    "RISK": {
+     "s": "DISCARD",
+     "note": "net R:R 0.98 < 1.8"
+    },
+    "EXECUTOR": {
+     "s": "WAITING",
+     "note": "needs upstream PASS"
+    },
+    "LOGGER": {
+     "s": "PASS",
+     "note": "tick logged"
+    }
+   },
+   "blocker": "B2 Volume (rel vol 0.65<0.8); B3 Stop (stop 3.95 ATR) +1"
+  },
+  {
+   "coin": "NVDA",
+   "price": 141.09,
+   "side": "long",
+   "bars": {
+    "b1_momentum": true,
+    "b2_volume": false,
+    "b3_stop": false,
+    "b4_rr": false,
+    "b5_regime": true
+   },
+   "bars_passed": 2,
+   "net_rr": 0.91933847,
+   "rsi_1h": 57.0280147,
+   "rel_vol": 0.31859717,
+   "stop": 140.23155606,
+   "target": 142.15,
+   "stop_atr_mult": 4.4659521,
+   "chg24h_pct": 0.02126755,
+   "gate_prelim": "WEAK",
+   "gate": {
+    "SCOUT": {
+     "s": "PASS",
+     "note": "data 18s old"
+    },
+    "ANALYST": {
+     "s": "DISCARD",
+     "note": "2/5 bars"
+    },
+    "SKEPTIC": {
+     "s": "HOLD",
+     "note": "HOLD_FOR_DATA"
+    },
+    "RISK": {
+     "s": "DISCARD",
+     "note": "net R:R 0.92 < 1.8"
+    },
+    "EXECUTOR": {
+     "s": "WAITING",
+     "note": "needs upstream PASS"
+    },
+    "LOGGER": {
+     "s": "PASS",
+     "note": "tick logged"
+    }
+   },
+   "blocker": "B2 Volume (rel vol 0.32<0.8); B3 Stop (stop 4.47 ATR) +1"
+  },
+  {
+   "coin": "FET",
+   "price": 0.09042,
+   "side": "long",
+   "bars": {
+    "b1_momentum": false,
+    "b2_volume": false,
+    "b3_stop": true,
+    "b4_rr": false,
+    "b5_regime": true
+   },
+   "bars_passed": 2,
+   "net_rr": 0.82933067,
+   "rsi_1h": 45.79534228,
+   "rel_vol": 0.56656701,
+   "stop": 0.08783407,
+   "target": 0.09273,
+   "stop_atr_mult": 3.11687432,
+   "chg24h_pct": 2.44731475,
+   "gate_prelim": "WEAK",
+   "gate": {
+    "SCOUT": {
+     "s": "PASS",
+     "note": "data 18s old"
+    },
+    "ANALYST": {
+     "s": "DISCARD",
+     "note": "2/5 bars"
+    },
+    "SKEPTIC": {
+     "s": "HOLD",
+     "note": "HOLD_FOR_DATA"
+    },
+    "RISK": {
+     "s": "DISCARD",
+     "note": "net R:R 0.83 < 1.8"
+    },
+    "EXECUTOR": {
+     "s": "WAITING",
+     "note": "needs upstream PASS"
+    },
+    "LOGGER": {
+     "s": "PASS",
+     "note": "tick logged"
+    }
+   },
+   "blocker": "B1 Momentum (1H RSI 45.8); B2 Volume (rel vol 0.57<0.8) +1"
+  },
+  {
+   "coin": "LINEA",
+   "price": 0.00176,
+   "side": "long",
+   "bars": {
+    "b1_momentum": true,
+    "b2_volume": false,
+    "b3_stop": false,
+    "b4_rr": false,
+    "b5_regime": true
+   },
+   "bars_passed": 2,
+   "net_rr": 0.80051738,
+   "rsi_1h": 54.5388527,
+   "rel_vol": 0.6613478,
+   "stop": 0.00172149,
+   "target": 0.001794,
+   "stop_atr_mult": 5.08786326,
+   "chg24h_pct": 2.20673635,
+   "gate_prelim": "WEAK",
+   "gate": {
+    "SCOUT": {
+     "s": "PASS",
+     "note": "data 18s old"
+    },
+    "ANALYST": {
+     "s": "DISCARD",
+     "note": "2/5 bars"
+    },
+    "SKEPTIC": {
+     "s": "HOLD",
+     "note": "HOLD_FOR_DATA"
+    },
+    "RISK": {
+     "s": "DISCARD",
+     "note": "net R:R 0.80 < 1.8"
+    },
+    "EXECUTOR": {
+     "s": "WAITING",
+     "note": "needs upstream PASS"
+    },
+    "LOGGER": {
+     "s": "PASS",
+     "note": "tick logged"
+    }
+   },
+   "blocker": "B2 Volume (rel vol 0.66<0.8); B3 Stop (stop 5.09 ATR) +1"
+  },
+  {
+   "coin": "ONDO",
+   "price": 0.2227,
+   "side": "long",
+   "bars": {
+    "b1_momentum": true,
+    "b2_volume": false,
+    "b3_stop": false,
+    "b4_rr": false,
+    "b5_regime": true
+   },
+   "bars_passed": 2,
+   "net_rr": 0.78061166,
+   "rsi_1h": 55.33356532,
+   "rel_vol": 0.40864365,
+   "stop": 0.21910864,
+   "target": 0.2259,
+   "stop_atr_mult": 3.75350443,
+   "chg24h_pct": 2.72140221,
+   "gate_prelim": "WEAK",
+   "gate": {
+    "SCOUT": {
+     "s": "PASS",
+     "note": "data 18s old"
+    },
+    "ANALYST": {
+     "s": "DISCARD",
+     "note": "2/5 bars"
+    },
+    "SKEPTIC": {
+     "s": "HOLD",
+     "note": "HOLD_FOR_DATA"
+    },
+    "RISK": {
+     "s": "DISCARD",
+     "note": "net R:R 0.78 < 1.8"
+    },
+    "EXECUTOR": {
+     "s": "WAITING",
+     "note": "needs upstream PASS"
+    },
+    "LOGGER": {
+     "s": "PASS",
+     "note": "tick logged"
+    }
+   },
+   "blocker": "B2 Volume (rel vol 0.41<0.8); B3 Stop (stop 3.75 ATR) +1"
+  },
+  {
+   "coin": "COPPER",
+   "price": 5.489,
+   "side": "long",
+   "bars": {
+    "b1_momentum": true,
+    "b2_volume": false,
+    "b3_stop": false,
+    "b4_rr": false,
+    "b5_regime": true
+   },
+   "bars_passed": 2,
+   "net_rr": 0.6826865,
+   "rsi_1h": 56.90167062,
+   "rel_vol": 0.03271657,
+   "stop": 5.48055728,
+   "target": 5.504,
+   "stop_atr_mult": 3.81398793,
+   "chg24h_pct": 0.32900749,
+   "gate_prelim": "WEAK",
+   "gate": {
+    "SCOUT": {
+     "s": "PASS",
+     "note": "data 18s old"
+    },
+    "ANALYST": {
+     "s": "DISCARD",
+     "note": "2/5 bars"
+    },
+    "SKEPTIC": {
+     "s": "HOLD",
+     "note": "HOLD_FOR_DATA"
+    },
+    "RISK": {
+     "s": "DISCARD",
+     "note": "net R:R 0.68 < 1.8"
+    },
+    "EXECUTOR": {
+     "s": "WAITING",
+     "note": "needs upstream PASS"
+    },
+    "LOGGER": {
+     "s": "PASS",
+     "note": "tick logged"
+    }
+   },
+   "blocker": "B2 Volume (rel vol 0.03<0.8); B3 Stop (stop 3.81 ATR) +1"
+  },
+  {
+   "coin": "BONK",
+   "price": 2.04e-06,
+   "side": "long",
+   "bars": {
+    "b1_momentum": true,
+    "b2_volume": false,
+    "b3_stop": false,
+    "b4_rr": false,
+    "b5_regime": true
+   },
+   "bars_passed": 2,
+   "net_rr": 0.62897724,
+   "rsi_1h": 58.2827076,
+   "rel_vol": 0.21193679,
+   "stop": 2.01e-06,
+   "target": 2.07e-06,
+   "stop_atr_mult": 3.52601216,
+   "chg24h_pct": 4.92813142,
+   "gate_prelim": "WEAK",
+   "gate": {
+    "SCOUT": {
+     "s": "PASS",
+     "note": "data 18s old"
+    },
+    "ANALYST": {
+     "s": "DISCARD",
+     "note": "2/5 bars"
+    },
+    "SKEPTIC": {
+     "s": "HOLD",
+     "note": "HOLD_FOR_DATA"
+    },
+    "RISK": {
+     "s": "DISCARD",
+     "note": "net R:R 0.63 < 1.8"
+    },
+    "EXECUTOR": {
+     "s": "WAITING",
+     "note": "needs upstream PASS"
+    },
+    "LOGGER": {
+     "s": "PASS",
+     "note": "tick logged"
+    }
+   },
+   "blocker": "B2 Volume (rel vol 0.21<0.8); B3 Stop (stop 3.53 ATR) +1"
+  },
+  {
+   "coin": "TIA",
+   "price": 0.2578,
+   "side": "long",
+   "bars": {
+    "b1_momentum": true,
+    "b2_volume": false,
+    "b3_stop": false,
+    "b4_rr": false,
+    "b5_regime": true
+   },
+   "bars_passed": 2,
+   "net_rr": 0.52680495,
+   "rsi_1h": 50.8224117,
+   "rel_vol": 0.61505395,
+   "stop": 0.25152369,
+   "target": 0.2615,
+   "stop_atr_mult": 4.54299185,
+   "chg24h_pct": 2.46422893,
+   "gate_prelim": "WEAK",
+   "gate": {
+    "SCOUT": {
+     "s": "PASS",
+     "note": "data 18s old"
+    },
+    "ANALYST": {
+     "s": "DISCARD",
+     "note": "2/5 bars"
+    },
+    "SKEPTIC": {
+     "s": "HOLD",
+     "note": "HOLD_FOR_DATA"
+    },
+    "RISK": {
+     "s": "DISCARD",
+     "note": "net R:R 0.53 < 1.8"
+    },
+    "EXECUTOR": {
+     "s": "WAITING",
+     "note": "needs upstream PASS"
+    },
+    "LOGGER": {
+     "s": "PASS",
+     "note": "tick logged"
+    }
+   },
+   "blocker": "B2 Volume (rel vol 0.62<0.8); B3 Stop (stop 4.54 ATR) +1"
+  },
+  {
+   "coin": "HBAR",
+   "price": 0.04869,
+   "side": "long",
+   "bars": {
+    "b1_momentum": true,
+    "b2_volume": false,
+    "b3_stop": false,
+    "b4_rr": false,
+    "b5_regime": true
+   },
+   "bars_passed": 2,
+   "net_rr": 0.45337798,
+   "rsi_1h": 54.86920849,
+   "rel_vol": 0.25653496,
+   "stop": 0.04787559,
+   "target": 0.04913,
+   "stop_atr_mult": 4.73372098,
+   "chg24h_pct": 2.24695506,
+   "gate_prelim": "WEAK",
+   "gate": {
+    "SCOUT": {
+     "s": "PASS",
+     "note": "data 18s old"
+    },
+    "ANALYST": {
+     "s": "DISCARD",
+     "note": "2/5 bars"
+    },
+    "SKEPTIC": {
+     "s": "HOLD",
+     "note": "HOLD_FOR_DATA"
+    },
+    "RISK": {
+     "s": "DISCARD",
+     "note": "net R:R 0.45 < 1.8"
+    },
+    "EXECUTOR": {
+     "s": "WAITING",
+     "note": "needs upstream PASS"
+    },
+    "LOGGER": {
+     "s": "PASS",
+     "note": "tick logged"
+    }
+   },
+   "blocker": "B2 Volume (rel vol 0.26<0.8); B3 Stop (stop 4.73 ATR) +1"
+  },
+  {
+   "coin": "NATGAS",
+   "price": 3.13,
+   "side": "long",
+   "bars": {
+    "b1_momentum": false,
+    "b2_volume": false,
+    "b3_stop": true,
+    "b4_rr": false,
+    "b5_regime": true
+   },
+   "bars_passed": 2,
+   "net_rr": 0.45327548,
+   "rsi_1h": 48.3182033,
+   "rel_vol": 0.15334398,
+   "stop": 3.12459215,
+   "target": 3.137,
+   "stop_atr_mult": 2.65185605,
+   "chg24h_pct": 0.19206146,
+   "gate_prelim": "WEAK",
+   "gate": {
+    "SCOUT": {
+     "s": "PASS",
+     "note": "data 18s old"
+    },
+    "ANALYST": {
+     "s": "DISCARD",
+     "note": "2/5 bars"
+    },
+    "SKEPTIC": {
+     "s": "HOLD",
+     "note": "HOLD_FOR_DATA"
+    },
+    "RISK": {
+     "s": "DISCARD",
+     "note": "net R:R 0.45 < 1.8"
+    },
+    "EXECUTOR": {
+     "s": "WAITING",
+     "note": "needs upstream PASS"
+    },
+    "LOGGER": {
+     "s": "PASS",
+     "note": "tick logged"
+    }
+   },
+   "blocker": "B1 Momentum (1H RSI 48.3); B2 Volume (rel vol 0.15<0.8) +1"
+  },
+  {
+   "coin": "ETHFI",
+   "price": 0.3894,
+   "side": "long",
+   "bars": {
+    "b1_momentum": false,
+    "b2_volume": true,
+    "b3_stop": false,
+    "b4_rr": false,
+    "b5_regime": true
+   },
+   "bars_passed": 2,
+   "net_rr": 0.44612295,
+   "rsi_1h": 49.98422415,
+   "rel_vol": 1.22257983,
+   "stop": 0.38012704,
+   "target": 0.3941,
+   "stop_atr_mult": 4.97264616,
+   "chg24h_pct": 1.14285714,
+   "gate_prelim": "WEAK",
+   "gate": {
+    "SCOUT": {
+     "s": "PASS",
+     "note": "data 18s old"
+    },
+    "ANALYST": {
+     "s": "DISCARD",
+     "note": "2/5 bars"
+    },
+    "SKEPTIC": {
+     "s": "HOLD",
+     "note": "HOLD_FOR_DATA"
+    },
+    "RISK": {
+     "s": "DISCARD",
+     "note": "net R:R 0.45 < 1.8"
+    },
+    "EXECUTOR": {
+     "s": "WAITING",
+     "note": "needs upstream PASS"
+    },
+    "LOGGER": {
+     "s": "PASS",
+     "note": "tick logged"
+    }
+   },
+   "blocker": "B1 Momentum (1H RSI 50.0); B3 Stop (stop 4.97 ATR) +1"
+  },
+  {
+   "coin": "ORDI",
+   "price": 2.321,
+   "side": "long",
+   "bars": {
+    "b1_momentum": true,
+    "b2_volume": false,
+    "b3_stop": false,
+    "b4_rr": false,
+    "b5_regime": true
+   },
+   "bars_passed": 2,
+   "net_rr": 0.37675137,
+   "rsi_1h": 50.34113807,
+   "rel_vol": 0.79091873,
+   "stop": 2.27374188,
+   "target": 2.342,
+   "stop_atr_mult": 4.18562374,
+   "chg24h_pct": 2.11174659,
+   "gate_prelim": "WEAK",
+   "gate": {
+    "SCOUT": {
+     "s": "PASS",
+     "note": "data 18s old"
+    },
+    "ANALYST": {
+     "s": "DISCARD",
+     "note": "2/5 bars"
+    },
+    "SKEPTIC": {
+     "s": "HOLD",
+     "note": "HOLD_FOR_DATA"
+    },
+    "RISK": {
+     "s": "DISCARD",
+     "note": "net R:R 0.38 < 1.8"
+    },
+    "EXECUTOR": {
+     "s": "WAITING",
+     "note": "needs upstream PASS"
+    },
+    "LOGGER": {
+     "s": "PASS",
+     "note": "tick logged"
+    }
+   },
+   "blocker": "B2 Volume (rel vol 0.79<0.8); B3 Stop (stop 4.19 ATR) +1"
+  },
+  {
+   "coin": "SEI",
+   "price": 0.03149,
+   "side": "long",
+   "bars": {
+    "b1_momentum": true,
+    "b2_volume": false,
+    "b3_stop": false,
+    "b4_rr": false,
+    "b5_regime": true
+   },
+   "bars_passed": 2,
+   "net_rr": 0.33208914,
+   "rsi_1h": 52.6913845,
+   "rel_vol": 0.63826171,
+   "stop": 0.03074305,
+   "target": 0.03178,
+   "stop_atr_mult": 5.54410561,
+   "chg24h_pct": 3.11067453,
+   "gate_prelim": "WEAK",
+   "gate": {
+    "SCOUT": {
+     "s": "PASS",
+     "note": "data 18s old"
+    },
+    "ANALYST": {
+     "s": "DISCARD",
+     "note": "2/5 bars"
+    },
+    "SKEPTIC": {
+     "s": "HOLD",
+     "note": "HOLD_FOR_DATA"
+    },
+    "RISK": {
+     "s": "DISCARD",
+     "note": "net R:R 0.33 < 1.8"
+    },
+    "EXECUTOR": {
+     "s": "WAITING",
+     "note": "needs upstream PASS"
+    },
+    "LOGGER": {
+     "s": "PASS",
+     "note": "tick logged"
+    }
+   },
+   "blocker": "B2 Volume (rel vol 0.64<0.8); B3 Stop (stop 5.54 ATR) +1"
+  },
+  {
+   "coin": "LTC",
+   "price": 44.0,
+   "side": "long",
+   "bars": {
+    "b1_momentum": true,
+    "b2_volume": false,
+    "b3_stop": false,
+    "b4_rr": false,
+    "b5_regime": true
+   },
+   "bars_passed": 2,
+   "net_rr": 0.27437561,
+   "rsi_1h": 68.74225725,
+   "rel_vol": 0.54223726,
+   "stop": 43.03807969,
+   "target": 44.32,
+   "stop_atr_mult": 3.7053721,
+   "chg24h_pct": 5.03700167,
+   "gate_prelim": "WEAK",
+   "gate": {
+    "SCOUT": {
+     "s": "PASS",
+     "note": "data 18s old"
+    },
+    "ANALYST": {
+     "s": "DISCARD",
+     "note": "2/5 bars"
+    },
+    "SKEPTIC": {
+     "s": "HOLD",
+     "note": "HOLD_FOR_DATA"
+    },
+    "RISK": {
+     "s": "DISCARD",
+     "note": "net R:R 0.27 < 1.8"
+    },
+    "EXECUTOR": {
+     "s": "WAITING",
+     "note": "needs upstream PASS"
+    },
+    "LOGGER": {
+     "s": "PASS",
+     "note": "tick logged"
+    }
+   },
+   "blocker": "B2 Volume (rel vol 0.54<0.8); B3 Stop (stop 3.71 ATR) +1"
+  },
+  {
+   "coin": "SOL",
+   "price": 60.4,
+   "side": "long",
+   "bars": {
+    "b1_momentum": true,
+    "b2_volume": false,
+    "b3_stop": false,
+    "b4_rr": false,
+    "b5_regime": true
+   },
+   "bars_passed": 2,
+   "net_rr": 0.22317611,
+   "rsi_1h": 58.24558191,
+   "rel_vol": 0.24922451,
+   "stop": 59.52123137,
+   "target": 60.67,
+   "stop_atr_mult": 3.60382766,
+   "chg24h_pct": 4.97045534,
+   "gate_prelim": "WEAK",
+   "gate": {
+    "SCOUT": {
+     "s": "PASS",
+     "note": "data 18s old"
+    },
+    "ANALYST": {
+     "s": "DISCARD",
+     "note": "2/5 bars"
+    },
+    "SKEPTIC": {
+     "s": "HOLD",
+     "note": "HOLD_FOR_DATA"
+    },
+    "RISK": {
+     "s": "DISCARD",
+     "note": "net R:R 0.22 < 1.8"
+    },
+    "EXECUTOR": {
+     "s": "WAITING",
+     "note": "needs upstream PASS"
+    },
+    "LOGGER": {
+     "s": "PASS",
+     "note": "tick logged"
+    }
+   },
+   "blocker": "B2 Volume (rel vol 0.25<0.8); B3 Stop (stop 3.60 ATR) +1"
+  },
+  {
+   "coin": "LIT",
+   "price": 2.61,
+   "side": "long",
+   "bars": {
+    "b1_momentum": true,
+    "b2_volume": false,
+    "b3_stop": false,
+    "b4_rr": false,
+    "b5_regime": true
+   },
+   "bars_passed": 2,
+   "net_rr": 0.22010129,
+   "rsi_1h": 61.95076158,
+   "rel_vol": 0.41710265,
+   "stop": 2.545868,
+   "target": 2.6273,
+   "stop_atr_mult": 3.63148419,
+   "chg24h_pct": 4.03380102,
+   "gate_prelim": "WEAK",
+   "gate": {
+    "SCOUT": {
+     "s": "PASS",
+     "note": "data 18s old"
+    },
+    "ANALYST": {
+     "s": "DISCARD",
+     "note": "2/5 bars"
+    },
+    "SKEPTIC": {
+     "s": "HOLD",
+     "note": "HOLD_FOR_DATA"
+    },
+    "RISK": {
+     "s": "DISCARD",
+     "note": "net R:R 0.22 < 1.8"
+    },
+    "EXECUTOR": {
+     "s": "WAITING",
+     "note": "needs upstream PASS"
+    },
+    "LOGGER": {
+     "s": "PASS",
+     "note": "tick logged"
+    }
+   },
+   "blocker": "B2 Volume (rel vol 0.42<0.8); B3 Stop (stop 3.63 ATR) +1"
+  },
+  {
+   "coin": "HYPE",
+   "price": 66.916,
+   "side": "long",
+   "bars": {
+    "b1_momentum": true,
+    "b2_volume": false,
+    "b3_stop": false,
+    "b4_rr": false,
+    "b5_regime": true
+   },
+   "bars_passed": 2,
+   "net_rr": 0.17940648,
+   "rsi_1h": 62.03110375,
+   "rel_vol": 0.73568041,
+   "stop": 65.70601674,
+   "target": 67.212,
+   "stop_atr_mult": 3.90422595,
+   "chg24h_pct": 1.4063163,
+   "gate_prelim": "WEAK",
+   "gate": {
+    "SCOUT": {
+     "s": "PASS",
+     "note": "data 18s old"
+    },
+    "ANALYST": {
+     "s": "DISCARD",
+     "note": "2/5 bars"
+    },
+    "SKEPTIC": {
+     "s": "HOLD",
+     "note": "HOLD_FOR_DATA"
+    },
+    "RISK": {
+     "s": "DISCARD",
+     "note": "net R:R 0.18 < 1.8"
+    },
+    "EXECUTOR": {
+     "s": "WAITING",
+     "note": "needs upstream PASS"
+    },
+    "LOGGER": {
+     "s": "PASS",
+     "note": "tick logged"
+    }
+   },
+   "blocker": "B2 Volume (rel vol 0.74<0.8); B3 Stop (stop 3.90 ATR) +1"
+  },
+  {
+   "coin": "BOME",
+   "price": 0.000454,
+   "side": "long",
+   "bars": {
+    "b1_momentum": true,
+    "b2_volume": false,
+    "b3_stop": false,
+    "b4_rr": false,
+    "b5_regime": true
+   },
+   "bars_passed": 2,
+   "net_rr": 0.13392724,
+   "rsi_1h": 54.46032765,
+   "rel_vol": 0.60449554,
+   "stop": 0.00044366,
+   "target": 0.0004559,
+   "stop_atr_mult": 4.67045848,
+   "chg24h_pct": 2.62206148,
+   "gate_prelim": "WEAK",
+   "gate": {
+    "SCOUT": {
+     "s": "PASS",
+     "note": "data 18s old"
+    },
+    "ANALYST": {
+     "s": "DISCARD",
+     "note": "2/5 bars"
+    },
+    "SKEPTIC": {
+     "s": "HOLD",
+     "note": "HOLD_FOR_DATA"
+    },
+    "RISK": {
+     "s": "DISCARD",
+     "note": "net R:R 0.13 < 1.8"
+    },
+    "EXECUTOR": {
+     "s": "WAITING",
+     "note": "needs upstream PASS"
+    },
+    "LOGGER": {
+     "s": "PASS",
+     "note": "tick logged"
+    }
+   },
+   "blocker": "B2 Volume (rel vol 0.60<0.8); B3 Stop (stop 4.67 ATR) +1"
+  },
+  {
+   "coin": "INJ",
+   "price": 5.197,
+   "side": "long",
+   "bars": {
+    "b1_momentum": false,
+    "b2_volume": true,
+    "b3_stop": false,
+    "b4_rr": false,
+    "b5_regime": true
+   },
+   "bars_passed": 2,
+   "net_rr": -0.61152034,
+   "rsi_1h": 64.72520392,
+   "rel_vol": 4.6050965,
+   "stop": 5.03834799,
+   "target": 5.102,
+   "stop_atr_mult": 4.77004931,
+   "chg24h_pct": 6.14787582,
+   "gate_prelim": "WEAK",
+   "gate": {
+    "SCOUT": {
+     "s": "PASS",
+     "note": "data 18s old"
+    },
+    "ANALYST": {
+     "s": "DISCARD",
+     "note": "2/5 bars"
+    },
+    "SKEPTIC": {
+     "s": "HOLD",
+     "note": "HOLD_FOR_DATA"
+    },
+    "RISK": {
+     "s": "DISCARD",
+     "note": "net R:R -0.61 < 1.8"
+    },
+    "EXECUTOR": {
+     "s": "WAITING",
+     "note": "needs upstream PASS"
+    },
+    "LOGGER": {
+     "s": "PASS",
+     "note": "tick logged"
+    }
+   },
+   "blocker": "B1 Momentum (1H RSI 64.7); B3 Stop (stop 4.77 ATR) +1"
+  },
+  {
+   "coin": "ICP",
+   "price": 1.578,
+   "side": "long",
+   "bars": {
+    "b1_momentum": false,
+    "b2_volume": true,
+    "b3_stop": false,
+    "b4_rr": false,
+    "b5_regime": true
+   },
+   "bars_passed": 2,
+   "net_rr": -0.31760084,
+   "rsi_1h": 66.96090405,
+   "rel_vol": 1.96634339,
+   "stop": 1.52108319,
+   "target": 1.561,
+   "stop_atr_mult": 5.9387075,
+   "chg24h_pct": 7.20108696,
+   "gate_prelim": "WEAK",
+   "gate": {
+    "SCOUT": {
+     "s": "PASS",
+     "note": "data 18s old"
+    },
+    "ANALYST": {
+     "s": "DISCARD",
+     "note": "2/5 bars"
+    },
+    "SKEPTIC": {
+     "s": "HOLD",
+     "note": "HOLD_FOR_DATA"
+    },
+    "RISK": {
+     "s": "DISCARD",
+     "note": "net R:R -0.32 < 1.8"
+    },
+    "EXECUTOR": {
+     "s": "WAITING",
+     "note": "needs upstream PASS"
+    },
+    "LOGGER": {
+     "s": "PASS",
+     "note": "tick logged"
+    }
+   },
+   "blocker": "B1 Momentum (1H RSI 67.0); B3 Stop (stop 5.94 ATR) +1"
+  },
+  {
+   "coin": "ENA",
+   "price": 0.13734,
+   "side": "long",
+   "bars": {
+    "b1_momentum": false,
+    "b2_volume": true,
+    "b3_stop": false,
+    "b4_rr": false,
+    "b5_regime": true
+   },
+   "bars_passed": 2,
+   "net_rr": -0.61202775,
+   "rsi_1h": 73.20325567,
+   "rel_vol": 2.6540488,
+   "stop": 0.12592992,
+   "target": 0.13041,
+   "stop_atr_mult": 6.33756697,
+   "chg24h_pct": 13.80510441,
+   "gate_prelim": "WEAK",
+   "gate": {
+    "SCOUT": {
+     "s": "PASS",
+     "note": "data 18s old"
+    },
+    "ANALYST": {
+     "s": "DISCARD",
+     "note": "2/5 bars"
+    },
+    "SKEPTIC": {
+     "s": "HOLD",
+     "note": "HOLD_FOR_DATA"
+    },
+    "RISK": {
+     "s": "DISCARD",
+     "note": "net R:R -0.61 < 1.8"
+    },
+    "EXECUTOR": {
+     "s": "WAITING",
+     "note": "needs upstream PASS"
+    },
+    "LOGGER": {
+     "s": "PASS",
+     "note": "tick logged"
+    }
+   },
+   "blocker": "B1 Momentum (1H RSI 73.2); B3 Stop (stop 6.34 ATR) +1"
+  },
+  {
+   "coin": "PUMP",
+   "price": 0.002923,
+   "side": "long",
+   "bars": {
+    "b1_momentum": true,
+    "b2_volume": false,
+    "b3_stop": false,
+    "b4_rr": false,
+    "b5_regime": true
+   },
+   "bars_passed": 2,
+   "net_rr": -0.26068223,
+   "rsi_1h": 71.2147727,
+   "rel_vol": 0.79098706,
+   "stop": 0.00285333,
+   "target": 0.002907,
+   "stop_atr_mult": 3.79938249,
+   "chg24h_pct": 7.10883107,
+   "gate_prelim": "WEAK",
+   "gate": {
+    "SCOUT": {
+     "s": "PASS",
+     "note": "data 18s old"
+    },
+    "ANALYST": {
+     "s": "DISCARD",
+     "note": "2/5 bars"
+    },
+    "SKEPTIC": {
+     "s": "HOLD",
+     "note": "HOLD_FOR_DATA"
+    },
+    "RISK": {
+     "s": "DISCARD",
+     "note": "net R:R -0.26 < 1.8"
+    },
+    "EXECUTOR": {
+     "s": "WAITING",
+     "note": "needs upstream PASS"
+    },
+    "LOGGER": {
+     "s": "PASS",
+     "note": "tick logged"
+    }
+   },
+   "blocker": "B2 Volume (rel vol 0.79<0.8); B3 Stop (stop 3.80 ATR) +1"
+  },
+  {
+   "coin": "GOOGL",
+   "price": 286.8,
+   "side": "long",
+   "bars": {
+    "b1_momentum": true,
+    "b2_volume": false,
+    "b3_stop": false,
+    "b4_rr": false,
+    "b5_regime": true
+   },
+   "bars_passed": 2,
+   "net_rr": -0.18621869,
+   "rsi_1h": 69.69826228,
+   "rel_vol": 0.12011806,
+   "stop": 285.81517683,
+   "target": 286.85,
+   "stop_atr_mult": 5.65613664,
+   "chg24h_pct": 1.23901303,
+   "gate_prelim": "WEAK",
+   "gate": {
+    "SCOUT": {
+     "s": "PASS",
+     "note": "data 18s old"
+    },
+    "ANALYST": {
+     "s": "DISCARD",
+     "note": "2/5 bars"
+    },
+    "SKEPTIC": {
+     "s": "HOLD",
+     "note": "HOLD_FOR_DATA"
+    },
+    "RISK": {
+     "s": "DISCARD",
+     "note": "net R:R -0.19 < 1.8"
+    },
+    "EXECUTOR": {
+     "s": "WAITING",
+     "note": "needs upstream PASS"
+    },
+    "LOGGER": {
+     "s": "PASS",
+     "note": "tick logged"
+    }
+   },
+   "blocker": "B2 Volume (rel vol 0.12<0.8); B3 Stop (stop 5.66 ATR) +1"
+  },
+  {
+   "coin": "MSFT",
+   "price": 455.62,
+   "side": "long",
+   "bars": {
+    "b1_momentum": true,
+    "b2_volume": false,
+    "b3_stop": false,
+    "b4_rr": false,
+    "b5_regime": true
+   },
+   "bars_passed": 2,
+   "net_rr": -0.06029829,
+   "rsi_1h": 68.93281867,
+   "rel_vol": 0.06186478,
+   "stop": 454.82152137,
+   "target": 456.0,
+   "stop_atr_mult": 5.6075626,
+   "chg24h_pct": 0.68727763,
+   "gate_prelim": "WEAK",
+   "gate": {
+    "SCOUT": {
+     "s": "PASS",
+     "note": "data 18s old"
+    },
+    "ANALYST": {
+     "s": "DISCARD",
+     "note": "2/5 bars"
+    },
+    "SKEPTIC": {
+     "s": "HOLD",
+     "note": "HOLD_FOR_DATA"
+    },
+    "RISK": {
+     "s": "DISCARD",
+     "note": "net R:R -0.06 < 1.8"
+    },
+    "EXECUTOR": {
+     "s": "WAITING",
+     "note": "needs upstream PASS"
+    },
+    "LOGGER": {
+     "s": "PASS",
+     "note": "tick logged"
+    }
+   },
+   "blocker": "B2 Volume (rel vol 0.06<0.8); B3 Stop (stop 5.61 ATR) +1"
+  },
+  {
+   "coin": "MINA",
+   "price": 0.03846,
+   "side": "long",
+   "bars": {
+    "b1_momentum": false,
+    "b2_volume": false,
+    "b3_stop": false,
+    "b4_rr": false,
+    "b5_regime": true
+   },
+   "bars_passed": 1,
+   "net_rr": 1.71439185,
+   "rsi_1h": 49.82626179,
+   "rel_vol": 0.43062429,
+   "stop": 0.03770428,
+   "target": 0.03986,
+   "stop_atr_mult": 4.23107312,
+   "chg24h_pct": 3.80566802,
+   "gate_prelim": "WEAK",
+   "gate": {
+    "SCOUT": {
+     "s": "PASS",
+     "note": "data 18s old"
+    },
+    "ANALYST": {
+     "s": "DISCARD",
+     "note": "1/5 bars"
+    },
+    "SKEPTIC": {
+     "s": "HOLD",
+     "note": "HOLD_FOR_DATA"
+    },
+    "RISK": {
+     "s": "DISCARD",
+     "note": "net R:R 1.71 < 1.8"
+    },
+    "EXECUTOR": {
+     "s": "WAITING",
+     "note": "needs upstream PASS"
+    },
+    "LOGGER": {
+     "s": "PASS",
+     "note": "tick logged"
+    }
+   },
+   "blocker": "B1 Momentum (1H RSI 49.8); B2 Volume (rel vol 0.43<0.8) +2"
+  },
+  {
+   "coin": "SHIB",
+   "price": 3.29e-06,
+   "side": "long",
+   "bars": {
+    "b1_momentum": false,
+    "b2_volume": false,
+    "b3_stop": false,
+    "b4_rr": false,
+    "b5_regime": true
+   },
+   "bars_passed": 1,
+   "net_rr": 1.61138321,
+   "rsi_1h": 46.29124507,
+   "rel_vol": 0.30664767,
+   "stop": 3.25e-06,
+   "target": 3.37e-06,
+   "stop_atr_mult": 3.73636148,
+   "chg24h_pct": 2.20291654,
+   "gate_prelim": "WEAK",
+   "gate": {
+    "SCOUT": {
+     "s": "PASS",
+     "note": "data 18s old"
+    },
+    "ANALYST": {
+     "s": "DISCARD",
+     "note": "1/5 bars"
+    },
+    "SKEPTIC": {
+     "s": "HOLD",
+     "note": "HOLD_FOR_DATA"
+    },
+    "RISK": {
+     "s": "DISCARD",
+     "note": "net R:R 1.61 < 1.8"
+    },
+    "EXECUTOR": {
+     "s": "WAITING",
+     "note": "needs upstream PASS"
+    },
+    "LOGGER": {
+     "s": "PASS",
+     "note": "tick logged"
+    }
+   },
+   "blocker": "B1 Momentum (1H RSI 46.3); B2 Volume (rel vol 0.31<0.8) +2"
+  },
+  {
+   "coin": "BCH",
+   "price": 183.61,
+   "side": "long",
+   "bars": {
+    "b1_momentum": false,
+    "b2_volume": false,
+    "b3_stop": false,
+    "b4_rr": false,
+    "b5_regime": true
+   },
+   "bars_passed": 1,
+   "net_rr": 1.54981126,
+   "rsi_1h": 47.04786872,
+   "rel_vol": 0.76831872,
+   "stop": 180.6471688,
+   "target": 188.67,
+   "stop_atr_mult": 3.63914434,
+   "chg24h_pct": 2.31249303,
+   "gate_prelim": "WEAK",
+   "gate": {
+    "SCOUT": {
+     "s": "PASS",
+     "note": "data 18s old"
+    },
+    "ANALYST": {
+     "s": "DISCARD",
+     "note": "1/5 bars"
+    },
+    "SKEPTIC": {
+     "s": "HOLD",
+     "note": "HOLD_FOR_DATA"
+    },
+    "RISK": {
+     "s": "DISCARD",
+     "note": "net R:R 1.55 < 1.8"
+    },
+    "EXECUTOR": {
+     "s": "WAITING",
+     "note": "needs upstream PASS"
+    },
+    "LOGGER": {
+     "s": "PASS",
+     "note": "tick logged"
+    }
+   },
+   "blocker": "B1 Momentum (1H RSI 47.0); B2 Volume (rel vol 0.77<0.8) +2"
+  },
+  {
+   "coin": "JTO",
+   "price": 0.1571,
+   "side": "long",
+   "bars": {
+    "b1_momentum": false,
+    "b2_volume": false,
+    "b3_stop": false,
+    "b4_rr": false,
+    "b5_regime": true
+   },
+   "bars_passed": 1,
+   "net_rr": 1.30441047,
+   "rsi_1h": 43.6534128,
+   "rel_vol": 0.56017099,
+   "stop": 0.15300775,
+   "target": 0.1628,
+   "stop_atr_mult": 4.25716258,
+   "chg24h_pct": 2.07927225,
+   "gate_prelim": "WEAK",
+   "gate": {
+    "SCOUT": {
+     "s": "PASS",
+     "note": "data 18s old"
+    },
+    "ANALYST": {
+     "s": "DISCARD",
+     "note": "1/5 bars"
+    },
+    "SKEPTIC": {
+     "s": "HOLD",
+     "note": "HOLD_FOR_DATA"
+    },
+    "RISK": {
+     "s": "DISCARD",
+     "note": "net R:R 1.30 < 1.8"
+    },
+    "EXECUTOR": {
+     "s": "WAITING",
+     "note": "needs upstream PASS"
+    },
+    "LOGGER": {
+     "s": "PASS",
+     "note": "tick logged"
+    }
+   },
+   "blocker": "B1 Momentum (1H RSI 43.7); B2 Volume (rel vol 0.56<0.8) +2"
+  },
+  {
+   "coin": "MELANIA",
+   "price": 0.04469,
+   "side": "long",
+   "bars": {
+    "b1_momentum": false,
+    "b2_volume": false,
+    "b3_stop": false,
+    "b4_rr": false,
+    "b5_regime": true
+   },
+   "bars_passed": 1,
+   "net_rr": 1.28577978,
+   "rsi_1h": 41.5123134,
+   "rel_vol": 0.78867961,
+   "stop": 0.04395282,
+   "target": 0.04574,
+   "stop_atr_mult": 3.96567289,
+   "chg24h_pct": -0.90909091,
+   "gate_prelim": "WEAK",
+   "gate": {
+    "SCOUT": {
+     "s": "PASS",
+     "note": "data 18s old"
+    },
+    "ANALYST": {
+     "s": "DISCARD",
+     "note": "1/5 bars"
+    },
+    "SKEPTIC": {
+     "s": "HOLD",
+     "note": "HOLD_FOR_DATA"
+    },
+    "RISK": {
+     "s": "DISCARD",
+     "note": "net R:R 1.29 < 1.8"
+    },
+    "EXECUTOR": {
+     "s": "WAITING",
+     "note": "needs upstream PASS"
+    },
+    "LOGGER": {
+     "s": "PASS",
+     "note": "tick logged"
+    }
+   },
+   "blocker": "B1 Momentum (1H RSI 41.5); B2 Volume (rel vol 0.79<0.8) +2"
+  },
+  {
+   "coin": "CHZ",
+   "price": 0.006793,
+   "side": "long",
+   "bars": {
+    "b1_momentum": false,
+    "b2_volume": false,
+    "b3_stop": false,
+    "b4_rr": false,
+    "b5_regime": true
+   },
+   "bars_passed": 1,
+   "net_rr": 1.17479141,
+   "rsi_1h": 43.64645258,
+   "rel_vol": 0.38814761,
+   "stop": 0.00669492,
+   "target": 0.006923,
+   "stop_atr_mult": 3.85951636,
+   "chg24h_pct": 1.64596738,
+   "gate_prelim": "WEAK",
+   "gate": {
+    "SCOUT": {
+     "s": "PASS",
+     "note": "data 18s old"
+    },
+    "ANALYST": {
+     "s": "DISCARD",
+     "note": "1/5 bars"
+    },
+    "SKEPTIC": {
+     "s": "HOLD",
+     "note": "HOLD_FOR_DATA"
+    },
+    "RISK": {
+     "s": "DISCARD",
+     "note": "net R:R 1.17 < 1.8"
+    },
+    "EXECUTOR": {
+     "s": "WAITING",
+     "note": "needs upstream PASS"
+    },
+    "LOGGER": {
+     "s": "PASS",
+     "note": "tick logged"
+    }
+   },
+   "blocker": "B1 Momentum (1H RSI 43.6); B2 Volume (rel vol 0.39<0.8) +2"
+  },
+  {
+   "coin": "IMX",
+   "price": 0.07559,
+   "side": "long",
+   "bars": {
+    "b1_momentum": false,
+    "b2_volume": false,
+    "b3_stop": false,
+    "b4_rr": false,
+    "b5_regime": true
+   },
+   "bars_passed": 1,
+   "net_rr": 0.78627446,
+   "rsi_1h": 45.95517999,
+   "rel_vol": 0.71187595,
+   "stop": 0.07415923,
+   "target": 0.07685,
+   "stop_atr_mult": 4.70902938,
+   "chg24h_pct": 2.48101952,
+   "gate_prelim": "WEAK",
+   "gate": {
+    "SCOUT": {
+     "s": "PASS",
+     "note": "data 18s old"
+    },
+    "ANALYST": {
+     "s": "DISCARD",
+     "note": "1/5 bars"
+    },
+    "SKEPTIC": {
+     "s": "HOLD",
+     "note": "HOLD_FOR_DATA"
+    },
+    "RISK": {
+     "s": "DISCARD",
+     "note": "net R:R 0.79 < 1.8"
+    },
+    "EXECUTOR": {
+     "s": "WAITING",
+     "note": "needs upstream PASS"
+    },
+    "LOGGER": {
+     "s": "PASS",
+     "note": "tick logged"
+    }
+   },
+   "blocker": "B1 Momentum (1H RSI 46.0); B2 Volume (rel vol 0.71<0.8) +2"
+  },
+  {
+   "coin": "APE",
+   "price": 0.05226,
+   "side": "long",
+   "bars": {
+    "b1_momentum": false,
+    "b2_volume": false,
+    "b3_stop": false,
+    "b4_rr": false,
+    "b5_regime": true
+   },
+   "bars_passed": 1,
+   "net_rr": 0.71863399,
+   "rsi_1h": 49.56091363,
+   "rel_vol": 0.69923615,
+   "stop": 0.05102128,
+   "target": 0.05324,
+   "stop_atr_mult": 5.08535113,
+   "chg24h_pct": 0.73245952,
+   "gate_prelim": "WEAK",
+   "gate": {
+    "SCOUT": {
+     "s": "PASS",
+     "note": "data 18s old"
+    },
+    "ANALYST": {
+     "s": "DISCARD",
+     "note": "1/5 bars"
+    },
+    "SKEPTIC": {
+     "s": "HOLD",
+     "note": "HOLD_FOR_DATA"
+    },
+    "RISK": {
+     "s": "DISCARD",
+     "note": "net R:R 0.72 < 1.8"
+    },
+    "EXECUTOR": {
+     "s": "WAITING",
+     "note": "needs upstream PASS"
+    },
+    "LOGGER": {
+     "s": "PASS",
+     "note": "tick logged"
+    }
+   },
+   "blocker": "B1 Momentum (1H RSI 49.6); B2 Volume (rel vol 0.70<0.8) +2"
+  },
+  {
+   "coin": "JUP",
+   "price": 0.2028,
+   "side": "long",
+   "bars": {
+    "b1_momentum": false,
+    "b2_volume": false,
+    "b3_stop": false,
+    "b4_rr": false,
+    "b5_regime": true
+   },
+   "bars_passed": 1,
+   "net_rr": 0.70682874,
+   "rsi_1h": 48.58101458,
+   "rel_vol": 0.7509639,
+   "stop": 0.19791359,
+   "target": 0.2066,
+   "stop_atr_mult": 5.24264407,
+   "chg24h_pct": 0.99601594,
+   "gate_prelim": "WEAK",
+   "gate": {
+    "SCOUT": {
+     "s": "PASS",
+     "note": "data 18s old"
+    },
+    "ANALYST": {
+     "s": "DISCARD",
+     "note": "1/5 bars"
+    },
+    "SKEPTIC": {
+     "s": "HOLD",
+     "note": "HOLD_FOR_DATA"
+    },
+    "RISK": {
+     "s": "DISCARD",
+     "note": "net R:R 0.71 < 1.8"
+    },
+    "EXECUTOR": {
+     "s": "WAITING",
+     "note": "needs upstream PASS"
+    },
+    "LOGGER": {
+     "s": "PASS",
+     "note": "tick logged"
+    }
+   },
+   "blocker": "B1 Momentum (1H RSI 48.6); B2 Volume (rel vol 0.75<0.8) +2"
+  },
+  {
+   "coin": "XAU",
+   "price": 3663.7,
+   "side": "long",
+   "bars": {
+    "b1_momentum": false,
+    "b2_volume": false,
+    "b3_stop": false,
+    "b4_rr": false,
+    "b5_regime": true
+   },
+   "bars_passed": 1,
+   "net_rr": -0.23742494,
+   "rsi_1h": 46.70658832,
+   "rel_vol": 0.32391306,
+   "stop": 3661.6199901,
+   "target": 3666.0,
+   "stop_atr_mult": 5.19938131,
+   "chg24h_pct": -0.01091673,
+   "gate_prelim": "WEAK",
+   "gate": {
+    "SCOUT": {
+     "s": "PASS",
+     "note": "data 18s old"
+    },
+    "ANALYST": {
+     "s": "DISCARD",
+     "note": "1/5 bars"
+    },
+    "SKEPTIC": {
+     "s": "HOLD",
+     "note": "HOLD_FOR_DATA"
+    },
+    "RISK": {
+     "s": "DISCARD",
+     "note": "net R:R -0.24 < 1.8"
+    },
+    "EXECUTOR": {
+     "s": "WAITING",
+     "note": "needs upstream PASS"
+    },
+    "LOGGER": {
+     "s": "PASS",
+     "note": "tick logged"
+    }
+   },
+   "blocker": "B1 Momentum (1H RSI 46.7); B2 Volume (rel vol 0.32<0.8) +2"
+  },
+  {
+   "coin": "TRX",
+   "price": 0.28302,
+   "side": null,
+   "bars": {
+    "b1_momentum": false,
+    "b2_volume": false,
+    "b3_stop": false,
+    "b4_rr": false,
+    "b5_regime": false
+   },
+   "bars_passed": 0,
+   "net_rr": null,
+   "rsi_1h": 62.74970137,
+   "rel_vol": 4.05626843,
+   "stop": null,
+   "target": null,
+   "stop_atr_mult": null,
+   "chg24h_pct": 0.63648971,
+   "gate_prelim": "NO-SETUP",
+   "gate": {
+    "SCOUT": {
+     "s": "DISCARD",
+     "note": "no side vs 15m/1H EMA20"
+    },
+    "ANALYST": {
+     "s": "DISCARD",
+     "note": "no directional setup"
+    },
+    "SKEPTIC": {
+     "s": "WAITING",
+     "note": "no side"
+    },
+    "RISK": {
+     "s": "WAITING",
+     "note": "no side"
+    },
+    "EXECUTOR": {
+     "s": "WAITING",
+     "note": "needs upstream PASS"
+    },
+    "LOGGER": {
+     "s": "PASS",
+     "note": "tick logged"
+    }
+   },
+   "blocker": "No side: price between 15m/1H EMA20"
+  },
+  {
+   "coin": "FIL",
+   "price": 0.4606,
+   "side": null,
+   "bars": {
+    "b1_momentum": false,
+    "b2_volume": false,
+    "b3_stop": false,
+    "b4_rr": false,
+    "b5_regime": false
+   },
+   "bars_passed": 0,
+   "net_rr": null,
+   "rsi_1h": 47.28584161,
+   "rel_vol": 0.3631833,
+   "stop": null,
+   "target": null,
+   "stop_atr_mult": null,
+   "chg24h_pct": -0.06509004,
+   "gate_prelim": "NO-SETUP",
+   "gate": {
+    "SCOUT": {
+     "s": "DISCARD",
+     "note": "no side vs 15m/1H EMA20"
+    },
+    "ANALYST": {
+     "s": "DISCARD",
+     "note": "no directional setup"
+    },
+    "SKEPTIC": {
+     "s": "WAITING",
+     "note": "no side"
+    },
+    "RISK": {
+     "s": "WAITING",
+     "note": "no side"
+    },
+    "EXECUTOR": {
+     "s": "WAITING",
+     "note": "needs upstream PASS"
+    },
+    "LOGGER": {
+     "s": "PASS",
+     "note": "tick logged"
+    }
+   },
+   "blocker": "No side: price between 15m/1H EMA20"
+  },
+  {
+   "coin": "OP",
+   "price": 0.06416,
+   "side": null,
+   "bars": {
+    "b1_momentum": false,
+    "b2_volume": false,
+    "b3_stop": false,
+    "b4_rr": false,
+    "b5_regime": false
+   },
+   "bars_passed": 0,
+   "net_rr": null,
+   "rsi_1h": 34.11738323,
+   "rel_vol": 1.00068473,
+   "stop": null,
+   "target": null,
+   "stop_atr_mult": null,
+   "chg24h_pct": -1.48932903,
+   "gate_prelim": "NO-SETUP",
+   "gate": {
+    "SCOUT": {
+     "s": "DISCARD",
+     "note": "no side vs 15m/1H EMA20"
+    },
+    "ANALYST": {
+     "s": "DISCARD",
+     "note": "no directional setup"
+    },
+    "SKEPTIC": {
+     "s": "WAITING",
+     "note": "no side"
+    },
+    "RISK": {
+     "s": "WAITING",
+     "note": "no side"
+    },
+    "EXECUTOR": {
+     "s": "WAITING",
+     "note": "needs upstream PASS"
+    },
+    "LOGGER": {
+     "s": "PASS",
+     "note": "tick logged"
+    }
+   },
+   "blocker": "No side: price between 15m/1H EMA20"
+  },
+  {
+   "coin": "WLD",
+   "price": 0.2594,
+   "side": null,
+   "bars": {
+    "b1_momentum": false,
+    "b2_volume": false,
+    "b3_stop": false,
+    "b4_rr": false,
+    "b5_regime": false
+   },
+   "bars_passed": 0,
+   "net_rr": null,
+   "rsi_1h": 67.44010977,
+   "rel_vol": 0.42402654,
+   "stop": null,
+   "target": null,
+   "stop_atr_mult": null,
+   "chg24h_pct": 10.76003416,
+   "gate_prelim": "NO-SETUP",
+   "gate": {
+    "SCOUT": {
+     "s": "DISCARD",
+     "note": "no side vs 15m/1H EMA20"
+    },
+    "ANALYST": {
+     "s": "DISCARD",
+     "note": "no directional setup"
+    },
+    "SKEPTIC": {
+     "s": "WAITING",
+     "note": "no side"
+    },
+    "RISK": {
+     "s": "WAITING",
+     "note": "no side"
+    },
+    "EXECUTOR": {
+     "s": "WAITING",
+     "note": "needs upstream PASS"
+    },
+    "LOGGER": {
+     "s": "PASS",
+     "note": "tick logged"
+    }
+   },
+   "blocker": "No side: price between 15m/1H EMA20"
+  },
+  {
+   "coin": "COMP",
+   "price": 10.35,
+   "side": null,
+   "bars": {
+    "b1_momentum": false,
+    "b2_volume": false,
+    "b3_stop": false,
+    "b4_rr": false,
+    "b5_regime": false
+   },
+   "bars_passed": 0,
+   "net_rr": null,
+   "rsi_1h": 36.2244952,
+   "rel_vol": 0.32050235,
+   "stop": null,
+   "target": null,
+   "stop_atr_mult": null,
+   "chg24h_pct": 0.0,
+   "gate_prelim": "NO-SETUP",
+   "gate": {
+    "SCOUT": {
+     "s": "DISCARD",
+     "note": "no side vs 15m/1H EMA20"
+    },
+    "ANALYST": {
+     "s": "DISCARD",
+     "note": "no directional setup"
+    },
+    "SKEPTIC": {
+     "s": "WAITING",
+     "note": "no side"
+    },
+    "RISK": {
+     "s": "WAITING",
+     "note": "no side"
+    },
+    "EXECUTOR": {
+     "s": "WAITING",
+     "note": "needs upstream PASS"
+    },
+    "LOGGER": {
+     "s": "PASS",
+     "note": "tick logged"
+    }
+   },
+   "blocker": "No side: price between 15m/1H EMA20"
+  },
+  {
+   "coin": "CFX",
+   "price": 0.03045,
+   "side": null,
+   "bars": {
+    "b1_momentum": false,
+    "b2_volume": false,
+    "b3_stop": false,
+    "b4_rr": false,
+    "b5_regime": false
+   },
+   "bars_passed": 0,
+   "net_rr": null,
+   "rsi_1h": 35.86953099,
+   "rel_vol": 0.54360424,
+   "stop": null,
+   "target": null,
+   "stop_atr_mult": null,
+   "chg24h_pct": -1.93236715,
+   "gate_prelim": "NO-SETUP",
+   "gate": {
+    "SCOUT": {
+     "s": "DISCARD",
+     "note": "no side vs 15m/1H EMA20"
+    },
+    "ANALYST": {
+     "s": "DISCARD",
+     "note": "no directional setup"
+    },
+    "SKEPTIC": {
+     "s": "WAITING",
+     "note": "no side"
+    },
+    "RISK": {
+     "s": "WAITING",
+     "note": "no side"
+    },
+    "EXECUTOR": {
+     "s": "WAITING",
+     "note": "needs upstream PASS"
+    },
+    "LOGGER": {
+     "s": "PASS",
+     "note": "tick logged"
+    }
+   },
+   "blocker": "No side: price between 15m/1H EMA20"
+  },
+  {
+   "coin": "WLFI",
+   "price": 0.007048,
+   "side": null,
+   "bars": {
+    "b1_momentum": false,
+    "b2_volume": false,
+    "b3_stop": false,
+    "b4_rr": false,
+    "b5_regime": false
+   },
+   "bars_passed": 0,
+   "net_rr": null,
+   "rsi_1h": 54.21081219,
+   "rel_vol": 0.3506036,
+   "stop": null,
+   "target": null,
+   "stop_atr_mult": null,
+   "chg24h_pct": 5.90533434,
+   "gate_prelim": "NO-SETUP",
+   "gate": {
+    "SCOUT": {
+     "s": "DISCARD",
+     "note": "no side vs 15m/1H EMA20"
+    },
+    "ANALYST": {
+     "s": "DISCARD",
+     "note": "no directional setup"
+    },
+    "SKEPTIC": {
+     "s": "WAITING",
+     "note": "no side"
+    },
+    "RISK": {
+     "s": "WAITING",
+     "note": "no side"
+    },
+    "EXECUTOR": {
+     "s": "WAITING",
+     "note": "needs upstream PASS"
+    },
+    "LOGGER": {
+     "s": "PASS",
+     "note": "tick logged"
+    }
+   },
+   "blocker": "No side: price between 15m/1H EMA20"
+  },
+  {
+   "coin": "PIPPIN",
+   "price": 0.009612,
+   "side": null,
+   "bars": {
+    "b1_momentum": false,
+    "b2_volume": false,
+    "b3_stop": false,
+    "b4_rr": false,
+    "b5_regime": false
+   },
+   "bars_passed": 0,
+   "net_rr": null,
+   "rsi_1h": 37.04112979,
+   "rel_vol": 0.25458045,
+   "stop": null,
+   "target": null,
+   "stop_atr_mult": null,
+   "chg24h_pct": 0.72304307,
+   "gate_prelim": "NO-SETUP",
+   "gate": {
+    "SCOUT": {
+     "s": "DISCARD",
+     "note": "no side vs 15m/1H EMA20"
+    },
+    "ANALYST": {
+     "s": "DISCARD",
+     "note": "no directional setup"
+    },
+    "SKEPTIC": {
+     "s": "WAITING",
+     "note": "no side"
+    },
+    "RISK": {
+     "s": "WAITING",
+     "note": "no side"
+    },
+    "EXECUTOR": {
+     "s": "WAITING",
+     "note": "needs upstream PASS"
+    },
+    "LOGGER": {
+     "s": "PASS",
+     "note": "tick logged"
+    }
+   },
+   "blocker": "No side: price between 15m/1H EMA20"
+  },
+  {
+   "coin": "TSLA",
+   "price": 393.94,
+   "side": null,
+   "bars": {
+    "b1_momentum": false,
+    "b2_volume": false,
+    "b3_stop": false,
+    "b4_rr": false,
+    "b5_regime": false
+   },
+   "bars_passed": 0,
+   "net_rr": null,
+   "rsi_1h": 63.65352641,
+   "rel_vol": 0.0461391,
+   "stop": null,
+   "target": null,
+   "stop_atr_mult": null,
+   "chg24h_pct": 0.02539102,
+   "gate_prelim": "NO-SETUP",
+   "gate": {
+    "SCOUT": {
+     "s": "DISCARD",
+     "note": "no side vs 15m/1H EMA20"
+    },
+    "ANALYST": {
+     "s": "DISCARD",
+     "note": "no directional setup"
+    },
+    "SKEPTIC": {
+     "s": "WAITING",
+     "note": "no side"
+    },
+    "RISK": {
+     "s": "WAITING",
+     "note": "no side"
+    },
+    "EXECUTOR": {
+     "s": "WAITING",
+     "note": "needs upstream PASS"
+    },
+    "LOGGER": {
+     "s": "PASS",
+     "note": "tick logged"
+    }
+   },
+   "blocker": "No side: price between 15m/1H EMA20"
+  },
+  {
+   "coin": "AMZN",
+   "price": 267.18,
+   "side": null,
+   "bars": {
+    "b1_momentum": false,
+    "b2_volume": false,
+    "b3_stop": false,
+    "b4_rr": false,
+    "b5_regime": false
+   },
+   "bars_passed": 0,
+   "net_rr": null,
+   "rsi_1h": 64.78315552,
+   "rel_vol": 0.12130802,
+   "stop": null,
+   "target": null,
+   "stop_atr_mult": null,
+   "chg24h_pct": 0.70863174,
+   "gate_prelim": "NO-SETUP",
+   "gate": {
+    "SCOUT": {
+     "s": "DISCARD",
+     "note": "no side vs 15m/1H EMA20"
+    },
+    "ANALYST": {
+     "s": "DISCARD",
+     "note": "no directional setup"
+    },
+    "SKEPTIC": {
+     "s": "WAITING",
+     "note": "no side"
+    },
+    "RISK": {
+     "s": "WAITING",
+     "note": "no side"
+    },
+    "EXECUTOR": {
+     "s": "WAITING",
+     "note": "needs upstream PASS"
+    },
+    "LOGGER": {
+     "s": "PASS",
+     "note": "tick logged"
+    }
+   },
+   "blocker": "No side: price between 15m/1H EMA20"
+  },
+  {
+   "coin": "SPCX",
+   "price": 156.42,
+   "side": null,
+   "bars": {
+    "b1_momentum": false,
+    "b2_volume": false,
+    "b3_stop": false,
+    "b4_rr": false,
+    "b5_regime": false
+   },
+   "bars_passed": 0,
+   "net_rr": null,
+   "rsi_1h": 62.46099878,
+   "rel_vol": 1.10652373,
+   "stop": null,
+   "target": null,
+   "stop_atr_mult": null,
+   "chg24h_pct": 1.14451988,
+   "gate_prelim": "NO-SETUP",
+   "gate": {
+    "SCOUT": {
+     "s": "DISCARD",
+     "note": "no side vs 15m/1H EMA20"
+    },
+    "ANALYST": {
+     "s": "DISCARD",
+     "note": "no directional setup"
+    },
+    "SKEPTIC": {
+     "s": "WAITING",
+     "note": "no side"
+    },
+    "RISK": {
+     "s": "WAITING",
+     "note": "no side"
+    },
+    "EXECUTOR": {
+     "s": "WAITING",
+     "note": "needs upstream PASS"
+    },
+    "LOGGER": {
+     "s": "PASS",
+     "note": "tick logged"
+    }
+   },
+   "blocker": "No side: price between 15m/1H EMA20"
+  }
+ ],
+ "recent_ticks": [
+  "2026-12-20 00:21:15 IST | tick=5 | BTC=46878.5 regime=mixed | ok=94/94 err=- | PASS=none | top3: GALA short 4/5 rr=3.5, VIRTUAL long 3/5 rr=2.5, SUI short 3/5 rr=2.3 | 17.7s",
+  "2026-12-20 00:41:54 IST | tick=6 | BTC=46888.7 regime=mixed | ok=94/94 err=- | PASS=none | top3: GALA short 3/5 rr=4.4, ONDO short 3/5 rr=3.4, VIRTUAL long 3/5 rr=2.6 | 17.8s",
+  "2026-12-20 01:03:57 IST | tick=1 | BTC=47013.1 regime=bull | ok=94/94 err=- | PASS=ANT:long | top3: ANT long 5/5 rr=2.6, VIRTUAL long 4/5 rr=2.4, ATOM long 4/5 rr=1.0 | 17.8s",
+  "2026-12-20 01:16:09 IST | tick=2 | BTC=47004.8 regime=bull | ok=94/94 err=- | PASS=none | top3: ANT long 4/5 rr=4.2, LDO long 4/5 rr=1.1, JASMY long 4/5 rr=1.0 | 17.8s",
+  "2026-12-20 01:45:11 IST | tick=1 | BTC=46898.1 regime=mixed | ok=94/94 err=- | PASS=none | top3: ANT long 3/5 rr=3.7, BONK short 3/5 rr=3.6, JASMY short 3/5 rr=2.4 | 17.8s",
+  "2026-12-20 01:59:30 IST | tick=2 | BTC=46982.6 regime=bull | ok=94/94 err=- | PASS=none | top3: ANT long 4/5 rr=4.1, WLD long 4/5 rr=2.4, BEAMX long 4/5 rr=1.8 | 17.7s",
+  "2026-12-20 02:23:41 IST | tick=3 | BTC=47009.9 regime=bull | ok=94/94 err=- | PASS=BEAMX:long | top3: BEAMX long 5/5 rr=2.0, FIL short 4/5 rr=2.5, NFLX long 4/5 rr=2.5 | 17.5s",
+  "2026-12-20 02:39:12 IST | tick=4 | BTC=47248.5 regime=bull | ok=94/94 err=- | PASS=none | top3: RIVER long 4/5 rr=6.6, MINA long 4/5 rr=2.6, VIRTUAL long 4/5 rr=2.2 | 17.8s",
+  "2026-12-20 02:59:20 IST | tick=1 | BTC=47163.9 regime=bull | ok=94/94 err=- | PASS=SUI:long,ONDO:long,VIRTUAL:long | top3: SUI long 5/5 rr=2.6, ONDO long 5/5 rr=2.2, VIRTUAL long 5/5 rr=2.1 | 17.7s",
+  "2026-12-20 03:22:12 IST | tick=2 | BTC=47233.1 regime=bull | ok=94/94 err=- | PASS=APT:long | top3: APT long 5/5 rr=4.2, RIVER long 4/5 rr=3.7, PEPE long 4/5 rr=2.1 | 18.2s"
+ ],
+ "hosting": {
+  "egress": {
+   "asn": 55577,
+   "org": "Atria Convergence Technologies Ltd.",
+   "city": "Serilingampalle",
+   "region": "Telangana",
+   "country": "IN",
+   "ip_masked": "124.123.x.x",
+   "prefix": "124.123.136.0/22",
+   "source": "ipinfo.io + RIPEstat"
+  },
+  "edge": {
+   "asn": 13335,
+   "org": "Cloudflare, Inc.",
+   "city": "San Francisco",
+   "region": "California",
+   "country": "US",
+   "ip_masked": "172.67.165.132",
+   "prefix": "172.67.160.0/20",
+   "source": "ipinfo.io + RIPEstat",
+   "host": "bitfunded-head-5178e256.deed.page",
+   "ips": [
+    "172.67.165.132",
+    "104.21.49.179"
+   ]
+  },
+  "cached_ist": "2026-12-19 19:04:48 IST",
+  "cache_age_s": 29862,
+  "ttl_h": 12
+ },
+ "telemetry": {
+  "coins_per_tick": 94,
+  "scan_order": [
+   "APT",
+   "RIVER",
+   "PEPE",
+   "ANT",
+   "BEAMX",
+   "SUI",
+   "ATOM",
+   "LDO",
+   "CL",
+   "GALA",
+   "TRUMP",
+   "GRT",
+   "ADA",
+   "AR",
+   "TAO",
+   "WIF",
+   "AVAX",
+   "ETH",
+   "DOGE",
+   "XRP",
+   "NFLX",
+   "XAG",
+   "HOOD",
+   "META",
+   "OPENAI",
+   "DOT",
+   "NEAR",
+   "AAPL",
+   "BNB",
+   "ZEC",
+   "BTC",
+   "MSTR",
+   "BZ",
+   "VET",
+   "SPY",
+   "XMR",
+   "XPT",
+   "UNI",
+   "PYTH",
+   "STX",
+   "PENDLE",
+   "ASTER",
+   "BRETT",
+   "LINK",
+   "FLOKI",
+   "ENS",
+   "JASMY",
+   "ARB",
+   "QQQ",
+   "VIRTUAL",
+   "NVDA",
+   "FET",
+   "LINEA",
+   "ONDO",
+   "COPPER",
+   "BONK",
+   "TIA",
+   "HBAR",
+   "NATGAS",
+   "ETHFI",
+   "ORDI",
+   "SEI",
+   "LTC",
+   "SOL",
+   "LIT",
+   "HYPE",
+   "BOME",
+   "INJ",
+   "ICP",
+   "ENA",
+   "PUMP",
+   "GOOGL",
+   "MSFT",
+   "MINA",
+   "SHIB",
+   "BCH",
+   "JTO",
+   "MELANIA",
+   "CHZ",
+   "IMX",
+   "APE",
+   "JUP",
+   "XAU",
+   "TRX",
+   "FIL",
+   "OP",
+   "WLD",
+   "COMP",
+   "CFX",
+   "WLFI",
+   "PIPPIN",
+   "TSLA",
+   "AMZN",
+   "SPCX"
+  ],
+  "n_crypto": 72,
+  "n_tradfi": 22,
+  "session_ticks": 2,
+  "session_coins_scanned": 188,
+  "session_since_ist": "2026-12-20 02:59:20",
+  "cumulative_ticks": 719,
+  "cumulative_coins_scanned": 58812,
+  "cumulative_since_ist": "2026-12-11 20:16:37",
+  "log_files": [
+   "checks.log"
+  ],
+  "last_coin": {
+   "coin": "SPCX",
+   "price": 156.42,
+   "side": null,
+   "bars_passed": 0,
+   "net_rr": null
+  },
+  "latest_scan_ist": "2026-12-20 03:22:12 IST",
+  "latest_scan_epoch": 1797717132,
+  "accounts_verified_ist": "2026-12-14 13:07:00 IST",
+  "generated_ist": "2026-12-20 03:22:30 IST",
+  "pass_prelim": 1,
+  "near_miss": 8
+ },
+ "checklist": {
+  "total": 94,
+  "bars": [
+   {
+    "key": "b1_momentum",
+    "name": "Bar 1 \u00b7 Momentum",
+    "rule": "Long: 15m RSI 45\u201372 & 1H RSI 50\u201375 \u00b7 Short: 15m RSI 28\u201355 & 1H RSI 25\u201350 (price on same side of 15m + 1H EMA20)",
+    "passed": 61
+   },
+   {
+    "key": "b2_volume",
+    "name": "Bar 2 \u00b7 Volume",
+    "rule": "Relative 15m volume \u2265 0.8\u00d7 the 20-bar average",
+    "passed": 18
+   },
+   {
+    "key": "b3_stop",
+    "name": "Bar 3 \u00b7 Structural stop",
+    "rule": "Stop beyond 12\u00d715m swing \u00b1 0.2 ATR, distance 1.2\u20133.5\u00d7 15m ATR",
+    "passed": 40
+   },
+   {
+    "key": "b4_rr",
+    "name": "Bar 4 \u00b7 Net R:R",
+    "rule": "Net R:R \u2265 1.8 to the 24-bar 1H swing after 0.08% round-trip fees",
+    "passed": 7
+   },
+   {
+    "key": "b5_regime",
+    "name": "Bar 5 \u00b7 BTC regime",
+    "rule": "Trade direction matches BTC regime; accounts stay uncorrelated (no mirrored coin, no cross-hedge)",
+    "passed": 81
+   }
+  ],
+  "all_five": 1,
+  "four_of_five": 8,
+  "rules": {
+   "daily_loss": 600.0,
+   "max_loss": 900.0,
+   "daily_op_cap": 400.0,
+   "risk_per_trade": "100\u2013150",
+   "min_rr": 1.8,
+   "fees": "0.08% round trip",
+   "leverage": "20\u00d7 isolated",
+   "start_balance": 15000.0,
+   "profit_target": 1500.0
+  }
+ },
+ "components": [
+  {
+   "id": "monitor",
+   "name": "5-Min Background Monitor",
+   "file": "monitor.py",
+   "status": "ACTIVE",
+   "cls": "ok",
+   "ts_ist": "2026-12-20 03:22:12 IST",
+   "ts_epoch": 1797717132,
+   "lines": [
+    "PID 1630953 \u00b7 running \u00b7 RSS 33.9 MB",
+    "Up 4m since last restart \u00b7 interval 300s",
+    "Latest tick 2026-12-20 03:22:12 IST (#2 this session)",
+    "BTC 47,233.1 \u00b7 regime BULL",
+    "94/94 coins ok \u00b7 errors: none",
+    "Top candidate: APT long 5/5 \u00b7 net R:R 4.17"
+   ]
+  },
+  {
+   "id": "watchdog",
+   "name": "Watchdog Supervisor",
+   "file": "watchdog.py",
+   "status": "HEALTHY",
+   "cls": "ok",
+   "ts_ist": "2026-12-20 02:59:20 IST",
+   "ts_epoch": 1797715760,
+   "lines": [
+    "PID 514221 \u00b7 running \u00b7 RSS 10.8 MB",
+    "Restart count: 236 (stale > 420s, checks every 15s)",
+    "Last restart: 2026-12-20 02:59:20 IST | RESTART #214 monitor pid=1630953 reason: heartbeat stale 972s (> 420s)",
+    "Monitor heartbeat age: 0s (waiting)"
+   ]
+  },
+  {
+   "id": "routine",
+   "name": "20-Min Challenge Routine",
+   "file": "bitfunded-dual-challenge-check",
+   "status": "LATE",
+   "cls": "warn",
+   "ts_ist": "2026-12-13 03:19 IST",
+   "ts_epoch": 1797112140,
+   "lines": [
+    "Last journal run: 2026-12-13 03:19 IST (168.1h ago)",
+    "Conclusion: Routine check: no entry. Monitor last tick 02:58:27 (stale ~21 min; watchdog pid 514221 + monitor pid 583023 alive). BTC regime \"bull\". PASS-PRELIM: PENDLE long (5/5 prelim). PENDLE: DISCARD. Rel vol 0.99 (<1.5) fails Pillar B. 1H RSI is 50.3 and price is fla\u2026",
+    "Cadence: every 20 min at :16 :36 :56 \u00b7 next 2026-12-20 03:36:00 IST",
+    "Last account UI sync: 2026-12-14 13:07:00 IST"
+   ]
+  },
+  {
+   "id": "publisher",
+   "name": "Dashboard Auto-Publisher",
+   "file": "publish.sh",
+   "status": "HEALTHY",
+   "cls": "ok",
+   "ts_ist": "2026-12-20 03:22:30 IST",
+   "ts_epoch": 1797717150,
+   "lines": [
+    "Last publish: 2026-12-20 03:22:30 IST (this build)",
+    "Last exit code: 0",
+    "Uploads last hour: 4 / 6 \u00b7 throttled skips: 0",
+    "Rebuilds status.json every tick; uploads at most once per 10 min (free-plan cap)"
+   ]
+  },
+  {
+   "id": "gate",
+   "name": "5-Bar + 6-Stage Gate Engine",
+   "file": "gate pipeline",
+   "status": "ACTIVE",
+   "cls": "ok",
+   "ts_ist": "2026-12-20 03:22:12 IST",
+   "ts_epoch": 1797717132,
+   "lines": [
+    "Live: 1 of 94 coins pass 5/5 \u00b7 8 at 4/5",
+    "Bar passes: B1 61/94 \u00b7 B2 18/94 \u00b7 B3 40/94 \u00b7 B4 7/94 \u00b7 B5 81/94",
+    "Pipeline: SCOUT \u2192 ANALYST \u2192 SKEPTIC \u2192 RISK \u2192 EXECUTOR \u2192 LOGGER",
+    "Vetted 02:59: COMP: DISCARD. The 02:36 gate rejected it: TP 12.22 sits on a faded spike wick, and the realistic 6h range-top 11.5 gives net R:R 0.43. 4H bias is bearish, price is below VWAP 11.65 and below the 1H EMA20, 1H rel vol is 0.31, and\u2026",
+    "Vetted 03:19: PENDLE: DISCARD. Rel vol 0.99 (<1.5) fails Pillar B. 1H RSI is 50.3 and price is flat versus the 1H EMA20 (0.9316), so 1H momentum isn't confirmed. Net R:R is 1.88, barely over 1.8. Prelim risk of 120 USDT is above the 85\u2013100 cap\u2026"
+   ]
+  }
+ ],
+ "vetted": [
+  {
+   "ist": "2026-12-13 02:59",
+   "text": "COMP: DISCARD. The 02:36 gate rejected it: TP 12.22 sits on a faded spike wick, and the realistic 6h range-top 11.5 gives net R:R 0.43. 4H bias is bearish, price is below VWAP 11.65 and below the 1H EMA20, 1H rel vol is 0.31, and\u2026"
+  },
+  {
+   "ist": "2026-12-13 03:19",
+   "text": "PENDLE: DISCARD. Rel vol 0.99 (<1.5) fails Pillar B. 1H RSI is 50.3 and price is flat versus the 1H EMA20 (0.9316), so 1H momentum isn't confirmed. Net R:R is 1.88, barely over 1.8. Prelim risk of 120 USDT is above the 85\u2013100 cap\u2026"
+  }
+ ]
+}
