@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>BitFunded &middot; 94-Coin Analysis</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#09090b;--panel:#111114;--panel2:#18181b;--line:#27272a;--tx:#e4e4e7;--mut:#8b8b96;--em:#10b981;--am:#f59e0b;--ro:#f43f5e;--bl:#38bdf8;--vi:#a78bfa}
+*{box-sizing:border-box}
+body{margin:0;background:radial-gradient(1200px 500px at 70% -10%,#16162a 0,transparent 60%),var(--bg);color:var(--tx);font:14px/1.45 "Inter Tight",Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.mono{font-family:"JetBrains Mono",ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+.wrap{max-width:1400px;margin:0 auto;padding:16px 20px 40px}
+h1{font-size:18px;margin:0;letter-spacing:.2px}
+.sub,.hint{color:var(--mut);font-size:12px}
+a{color:#7dd3fc;text-decoration:none}a:hover{text-decoration:underline}
+.nav{display:flex;gap:8px;margin:0 0 10px}
+.nav a{background:var(--panel2);border:1px solid var(--line);border-radius:8px;padding:5px 12px;font-size:12px;color:var(--tx)}
+.nav a.on{border-color:rgba(16,185,129,.5);color:#6ee7b7}.nav a:hover{border-color:#52525b;text-decoration:none}
+.strip{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:0 0 16px}
+.cell{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:10px 12px;min-width:0}
+.cell .k,.kpi .k{font-size:10.5px;text-transform:uppercase;letter-spacing:.08em;color:var(--mut)}
+.cell .v{margin-top:4px;font-size:15px;font-weight:600;display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.cell .s{font-size:11.5px;color:var(--mut);margin-top:2px}
+.pill{display:inline-flex;align-items:center;gap:5px;padding:2px 9px;border-radius:999px;font-size:11.5px;font-weight:600;border:1px solid transparent;white-space:nowrap}
+.p-ok{color:#6ee7b7;background:rgba(16,185,129,.14);border-color:rgba(16,185,129,.35)}
+.p-warn{color:#fcd34d;background:rgba(245,158,11,.14);border-color:rgba(245,158,11,.35)}
+.p-bad{color:#fda4af;background:rgba(244,63,94,.14);border-color:rgba(244,63,94,.35)}
+.p-mut{color:#a1a1aa;background:rgba(113,113,122,.16);border-color:rgba(113,113,122,.3)}
+.p-info{color:#7dd3fc;background:rgba(56,189,248,.13);border-color:rgba(56,189,248,.3)}
+.dot{width:8px;height:8px;border-radius:50%;background:currentColor;display:inline-block}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:16px;margin-bottom:16px;min-width:0}
+.card h2{margin:0 0 12px;font-size:12px;text-transform:uppercase;letter-spacing:.1em;color:var(--mut);font-weight:600;display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap}
+.kpis{display:grid;grid-template-columns:repeat(7,1fr);gap:10px}
+.kpi{background:var(--panel2);border:1px solid var(--line);border-radius:10px;padding:10px 12px;min-width:0}
+.kpi .v{font-size:22px;font-weight:700;margin-top:3px}.kpi .s{font-size:11.5px;color:var(--mut);margin-top:2px}
+.bar{height:6px;border-radius:99px;background:var(--bg);border:1px solid var(--line);overflow:hidden;margin-top:6px}.bar>i{display:block;height:100%;background:var(--em)}
+.tools{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-bottom:12px}
+.btn{background:var(--panel2);color:var(--tx);border:1px solid var(--line);border-radius:8px;padding:5px 11px;font-size:12px;cursor:pointer;font-family:inherit}
+.btn:hover{border-color:#52525b}.btn.on{border-color:rgba(16,185,129,.5);color:#6ee7b7}
+input[type=search]{background:var(--panel2);color:var(--tx);border:1px solid var(--line);border-radius:8px;padding:6px 11px;font-size:12px;min-width:200px;margin-left:auto;font-family:"JetBrains Mono",monospace;outline:none}
+input[type=search]:focus{border-color:#52525b}
+table{width:100%;border-collapse:collapse}
+th,td{padding:7px 8px;text-align:left;border-bottom:1px solid var(--line);white-space:nowrap}
+th{font-size:10.5px;text-transform:uppercase;letter-spacing:.08em;color:var(--mut);font-weight:600;position:sticky;top:0;background:var(--panel)}
+tr:last-child td{border-bottom:0}tr:hover td{background:rgba(255,255,255,.02)}
+.scroll{overflow:auto;max-height:78vh}
+.bp{display:inline-block;min-width:34px;text-align:center;padding:1px 6px;border-radius:6px;font-size:11px;font-weight:700;margin-right:3px}
+.b-ok{background:rgba(16,185,129,.18);color:#6ee7b7}.b-no{background:rgba(244,63,94,.16);color:#fda4af}.b-na{background:rgba(113,113,122,.2);color:#a1a1aa}
+.gc{font-size:11px;font-weight:700;padding:3px 7px;border-radius:6px;display:inline-block;min-width:84px;text-align:center}
+.g-PASS{background:rgba(16,185,129,.18);color:#6ee7b7}.g-NEAR{background:rgba(245,158,11,.18);color:#fcd34d}
+.g-FAIL{background:rgba(244,63,94,.16);color:#fda4af}.g-NA{background:rgba(113,113,122,.2);color:#a1a1aa}
+.up{color:#6ee7b7}.dn{color:#fda4af}
+.foot{color:var(--mut);font-size:11.5px;text-align:center;margin-top:20px}
+@media(max-width:1100px){.strip{grid-template-columns:repeat(2,1fr)}.kpis{grid-template-columns:repeat(4,1fr)}}
+@media(max-width:560px){.kpis{grid-template-columns:repeat(2,1fr)}input[type=search]{margin-left:0;width:100%}}
+</style><style id="site-hdr-css">.site-hdr{position:sticky;top:0;z-index:50;background:rgba(9,9,11,.86);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border-bottom:1px solid #27272a}.site-hdr .in{max-width:1400px;margin:0 auto;padding:10px 20px;display:flex;align-items:center;gap:14px;flex-wrap:wrap}.site-hdr .brand{font:700 14px/1 "Inter Tight",ui-sans-serif,system-ui,sans-serif;color:#e4e4e7;letter-spacing:.2px;display:flex;align-items:center;gap:8px;margin-right:auto;text-decoration:none}.site-hdr .brand i{width:8px;height:8px;border-radius:50%;background:#10b981;box-shadow:0 0 8px #10b981;display:inline-block}.site-hdr .brand small{font:500 11px "JetBrains Mono",ui-monospace,monospace;color:#8b8b96}.site-hdr nav{display:flex;gap:6px;flex-wrap:wrap}.site-hdr nav a{font:500 12.5px "Inter Tight",ui-sans-serif,system-ui,sans-serif;color:#a1a1aa;background:#18181b;border:1px solid #27272a;border-radius:8px;padding:6px 13px;text-decoration:none;position:relative}.site-hdr nav a:hover{color:#e4e4e7;border-color:#52525b;text-decoration:none}.site-hdr nav a.on{color:#6ee7b7;border-color:rgba(16,185,129,.55);background:rgba(16,185,129,.1)}.site-hdr nav a.on:after{content:"";position:absolute;left:12px;right:12px;bottom:-11px;height:2px;border-radius:2px;background:#10b981}@media(max-width:640px){.site-hdr .brand{width:100%}.site-hdr nav a.on:after{display:none}}</style></head><body>
+<!--site-hdr--><header class="site-hdr"><div class="in"><a class="brand" href="../"><i></i>BitFunded &middot; Live Head <small>display-only</small></a><nav aria-label="Site"><a href="../">Main Dashboard</a><a href="./" class="on" aria-current="page">94-Coin Analysis</a><a href="../paper/">Paper Trading</a></nav></div></header><!--/site-hdr-->
+<div class="wrap">
+<div style="display:flex;justify-content:space-between;align-items:baseline;margin:8px 0 12px;flex-wrap:wrap;gap:6px">
+ <div><h1>BitFunded &middot; 94-Coin Analysis</h1><div class="sub">Five-bar gate results for the full tradeable universe &middot; display-only, read-only, no controls</div></div>
+ <div class="sub mono" id="gen">loading&hellip;</div></div>
+
+<div class="strip">
+ <div class="cell"><div class="k">Analysis completed</div><div class="v mono" id="cTs">&mdash;</div><div class="s" id="cAge">&nbsp;</div></div>
+ <div class="cell"><div class="k">Analysis date</div><div class="v mono" id="cDate">&mdash;</div><div class="s" id="cRegime">&nbsp;</div></div>
+ <div class="cell"><div class="k">Next scheduled round</div><div class="v mono" id="cNext">&mdash;</div><div class="s" id="cInt">&nbsp;</div></div>
+ <div class="cell"><div class="k">Countdown</div><div class="v mono" id="cCd" style="font-size:22px">&mdash;</div><div class="s" id="cCov">&nbsp;</div></div>
+</div>
+
+<div class="card"><h2><span>Gate summary</span><span class="hint" id="sumNote"></span></h2><div class="kpis" id="kpis"></div></div>
+
+<div class="card"><h2><span>Full results &middot; ranked</span><span class="hint" id="tblNote"></span></h2>
+ <div class="tools" id="tools">
+  <button class="btn on" data-f="all">All</button><button class="btn" data-f="crypto">Crypto</button><button class="btn" data-f="tradfi">TradFi</button><button class="btn" data-f="passed">Passed</button><button class="btn" data-f="near">Near-Miss</button>
+  <input type="search" id="q" placeholder="Search symbol&hellip;" autocomplete="off"></div>
+ <div class="scroll"><table id="tbl"></table></div>
+ <div class="hint" style="margin-top:8px">Rank = bars passed, then score, then net R:R. PASS = 5/5 &middot; NEAR-MISS = 4/5 &middot; FAIL = fewer &middot; NO-SETUP = no directional setup &middot; NOT RANKED = no gate data. Min net R:R gate = 1.8. B1 Momentum &middot; B2 Volume &middot; B3 Stop &middot; B4 R:R &middot; B5 BTC regime.</div></div>
+<div class="foot">Auto-refreshes every 30s &middot; republished with the main dashboard (free-plan upload cap: once per 10 min) &middot; data from local monitor logs only, no AI calls</div>
+</div>
+<script>
+const $=id=>document.getElementById(id);
+const esc=s=>String(s==null?'':s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const fmtN=(n,d=2)=>n==null||isNaN(n)?'—':Number(n).toLocaleString('en-US',{minimumFractionDigits:d,maximumFractionDigits:d});
+const IST=e=>new Date(e*1000).toLocaleString('sv-SE',{timeZone:'Asia/Kolkata',year:'numeric',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit',second:'2-digit',hour12:false}).replace(',','')+' IST';
+let A=null,filter='all',query='';
+function nextEpoch(){if(!A||!A.completed_epoch)return null;const iv=A.interval_s||300,now=Date.now()/1000;let n=A.completed_epoch+iv;if(n<=now)n+=Math.ceil((now-n)/iv+1e-9)*iv;return n}
+function cd(sec){sec=Math.max(0,Math.round(sec));return Math.floor(sec/60)+':'+String(sec%60).padStart(2,'0')}
+function ago(s){if(s<90)return Math.max(0,Math.round(s))+'s ago';if(s<5400)return Math.round(s/60)+'m ago';return (s/3600).toFixed(1)+'h ago'}
+function tick(){if(!A)return;const n=nextEpoch();const now=Date.now()/1000;
+ if(n){$('cNext').textContent=IST(n);$('cCd').textContent=cd(n-now)}
+ if(A.completed_epoch)$('cAge').textContent=ago(now-A.completed_epoch)+(now-A.completed_epoch>A.interval_s*3?' · scan looks stale':'')}
+const fmtP=n=>{n=Number(n);if(!isFinite(n))return '—';const a=Math.abs(n);const d=a<1?6:a<100?4:2;return n.toLocaleString('en-US',{minimumFractionDigits:d,maximumFractionDigits:d})};
+function bp(v,l){return '<span class="bp '+(v===true?'b-ok':v===false?'b-no':'b-na')+'" title="'+l+'">'+(v===true?'✓':v===false?'✗':'–')+'</span>'}
+const RES={'PASS':['PASS','g-PASS'],'NEAR-MISS':['NEAR-MISS','g-NEAR'],'FAIL':['FAIL','g-FAIL'],'NO-SETUP':['NO-SETUP','g-NA'],'NOT RANKED':['NOT RANKED','g-NA']};
+function match(r){if(filter==='crypto'&&r.category!=='Crypto')return false;if(filter==='tradfi'&&r.category!=='TradFi')return false;
+ if(filter==='passed'&&r.result!=='PASS')return false;if(filter==='near'&&r.result!=='NEAR-MISS')return false;
+ if(query&&r.symbol.toLowerCase().indexOf(query)<0)return false;return true}
+function renderTable(){if(!A)return;const rows=A.rows.filter(match);
+ let h='<tr><th>Rank</th><th>Symbol</th><th>Category</th><th>Price</th><th>Side</th><th>Bars</th><th>B1</th><th>B2</th><th>B3</th><th>B4</th><th>B5</th><th>Net R:R</th><th>Result</th><th>Why / notes</th></tr>';
+ const L=['B1','B2','B3','B4','B5'];
+ rows.forEach(r=>{const rr=RES[r.result]||RES['NOT RANKED'];const sd=r.side?'<span class="'+(r.side==='long'?'up':'dn')+'">'+esc(r.side.toUpperCase())+'</span>':'<span class="hint">—</span>';
+  h+='<tr><td class="mono">'+r.rank+'</td><td><b>'+esc(r.symbol)+'</b></td><td>'+esc(r.category)+'</td><td class="mono">'+(r.last==null?'—':fmtP(r.last))+'</td><td class="mono">'+sd+'</td><td class="mono">'+(r.passed==null?'—':r.passed+'/5')+'</td>'+
+   r.bars.map((b,i)=>'<td>'+bp(b,L[i])+'</td>').join('')+'<td class="mono '+(r.net_rr!=null&&r.net_rr>=1.8?'up':'')+'">'+fmtN(r.net_rr)+'</td><td><span class="gc '+rr[1]+'">'+rr[0]+'</span></td><td class="hint" style="white-space:normal;min-width:260px">'+esc(r.note||'')+'</td></tr>'});
+ if(!rows.length)h+='<tr><td colspan="14" class="hint" style="padding:18px">No coins match this filter.</td></tr>';
+ $('tbl').innerHTML=h;$('tblNote').textContent='showing '+rows.length+' of '+A.rows.length+' scanned coins'}
+function render(){if(!A)return;
+ $('gen').textContent='published '+A.generated_ist;
+ $('cTs').textContent=A.completed_ist||'—';$('cDate').textContent=A.analysis_date||'—';
+ $('cRegime').innerHTML=A.btc_regime?'BTC regime: <b>'+esc(A.btc_regime)+'</b> · tick #'+esc(A.tick):'&nbsp;';
+ $('cInt').textContent='every '+Math.round((A.interval_s||300)/60)+' min scan interval';
+ const full=A.scanned>=A.universe;
+ $('cCov').innerHTML=full?'full universe scanned':'<span style="color:#fcd34d">'+A.scanned+' of '+A.universe+' pairs in this pass (expansion pending)</span>';
+ const names=['B1 Momentum','B2 Volume','B3 Stop','B4 R:R','B5 BTC regime'];
+ const pc=x=>A.scanned?Math.round(x/A.scanned*100):0;
+ let k='<div class="kpi"><div class="k">Coins scanned</div><div class="v mono">'+A.scanned+'<span class="hint"> / '+A.universe+'</span></div><div class="s">'+A.crypto+' crypto · '+A.tradfi+' TradFi</div><div class="bar"><i style="width:'+Math.round(A.scanned/A.universe*100)+'%;background:var(--bl)"></i></div></div>';
+ names.forEach((n,i)=>{k+='<div class="kpi"><div class="k">'+n+'</div><div class="v mono '+(A.gate_pass[i]?'up':'')+'">'+A.gate_pass[i]+'</div><div class="s">'+pc(A.gate_pass[i])+'% pass · '+A.gate_fail[i]+' fail</div><div class="bar"><i style="width:'+pc(A.gate_pass[i])+'%"></i></div></div>'});
+ k+='<div class="kpi"><div class="k">Passing 5/5</div><div class="v mono '+(A.all5?'up':'')+'">'+A.all5+'</div><div class="s">'+A.near+' near-miss (4/5)</div><div class="bar"><i style="width:'+pc(A.all5)+'%"></i></div></div>';
+ $('kpis').innerHTML=k;$('sumNote').textContent=A.entries&&A.entries.length?'entries: '+A.entries.join(', '):'no trade entries in this pass';
+ renderTable();tick()}
+async function load(){try{const r=await fetch('analysis.json?t='+Date.now(),{cache:'no-store'});if(!r.ok)throw 0;A=await r.json();render()}catch(e){$('gen').textContent='data unavailable — retrying'}}
+document.querySelectorAll('#tools .btn').forEach(b=>b.onclick=()=>{filter=b.dataset.f;document.querySelectorAll('#tools .btn').forEach(x=>x.classList.toggle('on',x===b));renderTable()});
+$('q').oninput=e=>{query=e.target.value.trim().toLowerCase();renderTable()};
+load();setInterval(load,30000);setInterval(tick,1000);
+</script></body></html>
